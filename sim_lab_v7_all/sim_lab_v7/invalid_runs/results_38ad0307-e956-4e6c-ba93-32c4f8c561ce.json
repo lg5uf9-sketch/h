@@ -1,0 +1,2382 @@
+{
+ "run_id": "38ad0307-e956-4e6c-ba93-32c4f8c561ce",
+ "condition": "A",
+ "repeat": 1,
+ "config": {
+  "filler": "F",
+  "judge": "V",
+  "verifier": "V",
+  "scaffold": false,
+  "dual": false
+ },
+ "wall_seconds": 1976,
+ "live_calls": 77,
+ "http_retries": 115,
+ "companies": [
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "HUD is a recently backed company from the Winter 2025 Y Combinator batch that builds a platform and marketplace for RL environments and AI data. It has early-stage product offerings like SDKs and a marketplace, characteristic of a tech startup.",
+    "signals_used": [
+     "Winter 2025 Y Combinator batch",
+     "Platform and marketplace product",
+     "Early stage team and funding indicators"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "HUD Founded: 2025",
+     "url": "https://www.ycombinator.com/companies/hud",
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/hud",
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "24",
+     "quote": "Team Size: 24",
+     "url": "https://www.ycombinator.com/companies/hud",
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "The ecosystem for training data teams",
+     "quote": "The ecosystem for training data teams",
+     "url": "https://www.hud.ai",
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Jay Ram, Lorenss Martinsons, and Parth Patel",
+     "quote": "HUD was founded by Jay Ram, Lorenss Martinsons, and Parth Patel.",
+     "url": "https://www.hud.ai/about",
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country",
+    "total_funding_usd",
+    "funding_stage"
+   ],
+   "verifier_log": [
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly states 'HUD Founded: 2025' on the Y Combinator company page."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly states 'Location: San Francisco' for HUD on its Y Combinator company page."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists 'Team Size: 24' on the Y Combinator company page."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt from the official website (hud.ai) shows the company's title and description as 'HUD — The ecosystem for training data teams'."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source text explicitly states that HUD was founded by Jay Ram, Lorenss Martinsons, and Parth Patel, which directly matches the claimed value."
+    }
+   ],
+   "id": "hud",
+   "pages": [
+    {
+     "url": "https://www.hud.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "80c1488acc0a229b653077ccd0ac94284e20000a7083d674a6b4fc00199dc11c"
+    },
+    {
+     "url": "https://www.hud.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "6d22bfe6b606037593171a9e61177f43063b2b17f188abce4650f5b8efd0a720"
+    },
+    {
+     "url": "https://www.hud.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "5c6f70ad2fa13bc69d78f1c8f68d4fd9708b57dff50a591f23781420b08bea51"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/hud",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "abba76565e80179a4b0cae0014715da25de15dbd0b8bb3cfc1fab6a31d13c3f4"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "harper",
+   "pages": [
+    {
+     "url": "https://www.harperinsure.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "eddd23b793a7822bbbf88a436db020bd649c31fb1a1b707a444942ef2a6eee29"
+    },
+    {
+     "url": "https://www.harperinsure.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "eddd23b793a7822bbbf88a436db020bd649c31fb1a1b707a444942ef2a6eee29"
+    },
+    {
+     "url": "https://www.harperinsure.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "20fcdc937dbd4939d9c50cd71a609d5706854b0db2c8b53e7ff81070510290ae"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/harper",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:26Z",
+     "sha": "d9be2a00deff40c47eaf144bbb09a5d8404c2461b7573b8bb2831b7b9198c5ee"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "uplane",
+   "pages": [
+    {
+     "url": "https://uplane.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:40Z",
+     "sha": "3273c47211a9be91e97a5fbafa7b4a351d63582756bb1cb1f08cb06e87a3c8dc"
+    },
+    {
+     "url": "https://uplane.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://uplane.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:40Z",
+     "sha": "ec6517b3f5084b458407d09d307153fd8d0ef09d3de7c0abcf95fdaa180b0a42"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:22:40Z",
+     "sha": "8d790f235879cb9c4746f629462a7d0b059b1ef0cb52dc1ae33b34183b0282fb"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "pocket",
+   "pages": [
+    {
+     "url": "https://heypocket.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:27Z",
+     "sha": "35a3588cbbd9870eb88cb2025182374e34a6dae0c40d33cf4daff1b450f1503b"
+    },
+    {
+     "url": "https://heypocket.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://heypocket.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:27Z",
+     "sha": "acdaa134c41723649a7b3ba791c67c0b0ea7946cdc04658e397d0c51eb90c035"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Mercura is a recently backed company part of the Winter 2025 Y Combinator batch, offering a specialized B2B SaaS platform for AI quote and order automation. They feature active founders, job openings, and a product-centric model focused on technical distributors and manufacturers.",
+    "signals_used": [
+     "Winter 2025 Y Combinator batch",
+     "AI quote and order processing software product",
+     "Active founders and job listings"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Mercura Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "New York & Munich",
+     "quote": "Offices in New York & Munich",
+     "url": "https://www.mercura.ai",
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "25",
+     "quote": "Team Size: 25",
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Seed",
+     "quote": "Y Combinator · Batch W25",
+     "url": "https://www.mercura.ai/about",
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd",
+    "hq_country",
+    "industry",
+    "founder_names"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists 'Mercura Founded: 2024', which matches the claimed founding year."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The official website excerpt states 'Offices in New York & Munich', supporting the claimed headquarters location."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The Y Combinator directory page explicitly states 'Team Size: 25', which matches the claimed value."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The company's about page mentions participation in 'Batch W25' and notes that Y Combinator provides 'seed funding', supporting the Seed funding stage claim for a Winter batch accelerator company."
+    }
+   ],
+   "id": "mercura",
+   "pages": [
+    {
+     "url": "https://www.mercura.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "sha": "58ee2012486453c27f7cf66e6466dc4141e546c3aaedd8380a2c10dc58a03964"
+    },
+    {
+     "url": "https://www.mercura.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "sha": "a3f0573d57e82f10d19a11fea3474d525d9d7f99d5a147f259f42b315613ba26"
+    },
+    {
+     "url": "https://www.mercura.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "sha": "e2e2612a72eb88c222a05ec28c02b6884690a1cb4e82483e29db907471b3358f"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:24:58Z",
+     "sha": "031648814508075b41b9e4618040c2a97309c1d0b19b82c282a20f3e30fde454"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "beyond-reach-labs",
+   "pages": [
+    {
+     "url": "https://www.beyondreachlabs.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:25:09Z",
+     "sha": "75c56a9cb4089614332ae54548e0641a90b9062780ecc4f8f371b6f3d30b0155"
+    },
+    {
+     "url": "https://www.beyondreachlabs.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:25:10Z",
+     "sha": "1d259ca3ee042255be3601f02f1683c06db741784f6d94d671dbf2774fb5df89"
+    },
+    {
+     "url": "https://www.beyondreachlabs.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:25:14Z",
+     "sha": "b986786929238043786c214287a919e03e31805bf337a87ff2b8f1550b824598"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:25:09Z",
+     "sha": "ef65e6568e8649012ca775f30523f534c174cda520a9e7f7e3b69c841b5a2961"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "lapel",
+   "pages": [
+    {
+     "url": "https://lapel.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:26:31Z",
+     "sha": "7421cf426b7b6dc7402194488017fb615a3d5b0d90124a511fc21d919e7e93f2"
+    },
+    {
+     "url": "https://lapel.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://lapel.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:26:31Z",
+     "sha": "c3785f338eb6cb7f5801358aa2b07ad973f7ce03671be073b778724de1750324"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:26:31Z",
+     "sha": "7ce6be22c80d8c92786c36f05185dd53b3b513b95a81f7882967f45e0b42df36"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Artificial Societies is an early-stage company participating in the Winter 2025 Y Combinator batch, focusing on building a foundational AI model for human societies. They provide a product-driven simulation platform backed by venture support rather than operating as a services agency or a large established SaaS provider.",
+    "signals_used": [
+     "Winter 2025 Y Combinator batch",
+     "building a foundational model",
+     "product-driven simulation platform"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Artificial Societies Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T17:27:16Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "18",
+     "quote": "Team Size: 18",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T17:27:16Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "James He, Patrick Sharpe",
+     "quote": "He co-founded Artificial Societies in Oct 2024. Patrick Sharpe Founder/CPO",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T17:27:16Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "industry",
+    "funding_stage",
+    "total_funding_usd",
+    "hq_location",
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly states 'Artificial Societies Founded: 2024' on the company's official Y Combinator page."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly states 'Team Size: 18' on the company's official Y Combinator page."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.8,
+     "reasoning": "The quote only mentions James He and cuts off before listing any other founders if present."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly mentions both James He and Patrick Sharpe as co-founders of Artificial Societies in 2024."
+    }
+   ],
+   "id": "artificial-societies",
+   "pages": [
+    {
+     "url": "https://societies.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:17Z",
+     "sha": "2092abe35515f124f179457891eed5c0d4ce23065807802b661b946d3e978c09"
+    },
+    {
+     "url": "https://societies.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:17Z",
+     "sha": "120b4482701667e9510eea4d17635699d202531ab1fcf939a8e69f6d4c453c9f"
+    },
+    {
+     "url": "https://societies.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:17Z",
+     "sha": "120b4482701667e9510eea4d17635699d202531ab1fcf939a8e69f6d4c453c9f"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:16Z",
+     "sha": "76a19c7c0cb121c41c638f6d8776ae370489a23513dffd2c32a9b242e9b52451"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Lucis is an early-stage company that recently participated in Y Combinator (Spring 2025) and raised seed and Series A funding rounds. They are building a proprietary AI-driven preventive healthcare platform combining lab testing and digital tools. Therefore, they fit the definition of a venture-backed startup.",
+    "signals_used": [
+     "YC Spring 2025 batch participant",
+     "Raised seed and Series A rounds",
+     "Building a software and AI-driven health platform"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Lucis Founded: 2025",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Paris",
+     "quote": "Location: Paris, France",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "17",
+     "quote": "Team Size: 17",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Max Berthelot, Baptiste Debever",
+     "quote": "Max Berthelot Founder/CEO Founder & CEO of Lucis - Function Health for Europe. Max Berthelot Founder/CEO Founder & CEO of Lucis - Function Health for Europe. Baptiste Debever Founder/CTO",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series A",
+     "quote": "Lucis raises $20M Series A",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$28.5M",
+     "quote": "Lucis raises $20M Series A to expand AI-driven preventive healthcare platform - Tech.eu May 26, 2026 Lucis closes $8.5M seed round",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "France",
+     "quote": "France",
+     "url": "https://www.lucis.life/about",
+     "fetched_at": "2026-12-25T17:27:37Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "industry"
+   ],
+   "verifier_log": [
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly states 'Lucis Founded: 2025', which matches the claimed value."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly lists 'Location: Paris, France' for the company Lucis."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote states that data is hosted in France, but does not explicitly state that the company's headquarters are located in France."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly states 'Team Size: 17' for Lucis."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source lists Max Berthelot as Founder/CEO and Baptiste Debever as Founder/CTO under Active Founders."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists 'Lucis raises $20M Series A' as the latest news on May 26, 2026, which matches the claimed value."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source lists a $20M Series A and an $8.5M seed round, which sums up to $28.5M in total publicly stated funding."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly shows 'France' in the footer context next to copyright information for Lucis."
+    }
+   ],
+   "id": "lucis",
+   "pages": [
+    {
+     "url": "https://www.lucis.life",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:37Z",
+     "sha": "fc18d10ce926be296ead0c6c5011fd584fe91f31e14d9358b06c47ae94bd854c"
+    },
+    {
+     "url": "https://www.lucis.life/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:37Z",
+     "sha": "510d2489113f1549692450c06303fbaf1390101ce8c7e4866b0b772e3a839839"
+    },
+    {
+     "url": "https://www.lucis.life/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:37Z",
+     "sha": "3cf66a119af6a8c313cdb5bdd4d584fcfefbb89cbd1819a45201b4c8ac6130b5"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:36Z",
+     "sha": "ddbfec0da6ff9dccebde96bac621bed290a9a14821b5bd50a8af208ddef47961"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Icarus is an early-stage company building hardware for defense and aerospace, specifically autonomous stratospheric birds. They recently went through Y Combinator (Fall 2025 batch) and announced a $25M funding round, which aligns with the characteristics of a venture-backed startup.",
+    "signals_used": [
+     "Fall 2025 YC batch",
+     "Raised $25M funding round",
+     "Building proprietary aerospace hardware"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2023",
+     "quote": "Founded: 2023",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Los Angeles, CA",
+     "quote": "Location: Los Angeles, CA",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "70",
+     "quote": "Team Size: 70",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Hardware",
+     "quote": "Hardware",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$25M",
+     "quote": "Icarus Raises $25M",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Henry K.",
+     "quote": "Henry K.",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country",
+    "funding_stage"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The Y Combinator company profile explicitly lists 'Founded: 2023' for Icarus."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The Y Combinator profile directly states 'Location: Los Angeles, CA' for Icarus."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The Y Combinator company page clearly states 'Team Size: 70'."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source page from Y Combinator lists 'Hardware' as the primary category tag for Icarus."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly mentions 'Icarus Raises $25M' under latest news."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The founders section explicitly lists 'Henry K. Founder/CEO' for Icarus."
+    }
+   ],
+   "id": "icarus",
+   "pages": [
+    {
+     "url": "https://www.icarus.one",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "sha": "41b2299fd5fa3a197f9ccc555802030a4ffe4e2dac2033463f3af7e54d45bb59"
+    },
+    {
+     "url": "https://www.icarus.one/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.icarus.one/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:49Z",
+     "sha": "a3ca99375ebb09ceb4e67d5155dbe8871c5410f949752a4bb550224752ae5ef3"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Freya is an early-stage company building Voice AI models and agents for banking and insurance. The data explicitly lists them as part of Y Combinator (Summer 2025 batch), indicating an early-stage startup building a proprietary software product.",
+    "signals_used": [
+     "YC profile: Summer 2025",
+     "Voice AI product for enterprises",
+     "Active founders and small team size"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Freya Founded: 2025",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Istanbul",
+     "quote": "Location: Istanbul, Turkey",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "14",
+     "quote": "Team Size: 14",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Voice AI for Banking and Insurance",
+     "quote": "Voice AI for Banking and Insurance",
+     "url": "https://freyavoice.ai",
+     "fetched_at": "2026-12-25T17:27:59Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Tunga Bayrak",
+     "quote": "Tunga Bayrak Founder/CEO",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "Turkey",
+     "quote": "Istanbul, İstanbul, TR",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote explicitly states 'Freya Founded: 2025' directly matching the claimed value."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote explicitly states 'Location: Istanbul, Turkey', matching the claimed city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote explicitly states 'Team Size: 14', matching the claimed value."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote and source excerpt from the homepage clearly state 'Freya | Voice AI for Banking and Insurance'."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote clearly names Tunga Bayrak as Founder/CEO of Freya in the official source excerpt."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists job openings located in 'Istanbul, İstanbul, TR' for Freya, and 'TR' is the ISO country code for Turkey, indicating the company's presence or headquarters in Turkey."
+    }
+   ],
+   "id": "freya",
+   "pages": [
+    {
+     "url": "https://freyavoice.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:59Z",
+     "sha": "c6948c365f63e8f2a9cbfd8567f6a4c0f1070e53a00c9b6c6c4a07109d8bfbcc"
+    },
+    {
+     "url": "https://freyavoice.ai/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://freyavoice.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:59Z",
+     "sha": "4eca4b2ff88e2aaf47642c6690703352c4f02d5a5597e76aeb63d2516985e994"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/freya",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:27:58Z",
+     "sha": "ee386459d0f9454380ae872d5a4e93fcf19b5316b1451c2e4818d4918e0a8849"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "altur",
+   "pages": [
+    {
+     "url": "https://altur.io",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:33Z",
+     "sha": "e773f51bb911cffc73e847c128e4cd957a7ce2e83287fbbc098edd81b0da4325"
+    },
+    {
+     "url": "https://altur.io/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://altur.io/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:34Z",
+     "sha": "91f800556a6d5c3fefadfb5c695c84352b6097e3e0f19200b5d0c621b6b7342a"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/altur",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:33Z",
+     "sha": "4794e8c336ba4a33d9900368c1515248e2d29e93900622bf7827f4b7198a722f"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Conntour is explicitly listed as a Winter 2025 Y Combinator company building a software product for video intelligence. They have developed a proprietary technology deployed with government and security agencies. Their profile reflects an early-stage venture building a scalable software solution rather than a service-based agency or an established enterprise.",
+    "signals_used": [
+     "Winter 2025 Y Combinator batch",
+     "Product-focused software offering for video intelligence",
+     "Early-stage positioning"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Conntour Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Tel Aviv-Yafo",
+     "quote": "Location: Tel Aviv-Yafo, Israel",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "20",
+     "quote": "Team Size: 20",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "Israel",
+     "quote": "Location: Tel Aviv-Yafo, Israel",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "founder_names",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd",
+    "industry"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists the founding year as 2024 for Conntour."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly gives the location as Tel Aviv-Yafo, Israel for Conntour."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly states a team size of 20 for Conntour."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.8,
+     "reasoning": "The quote only mentions Tomer Kulla, but the claimed value contains two founders (Tomer Kulla, Matan Goldner). The quote is incomplete as it does not name the second founder."
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists the location of Conntour as Tel Aviv-Yafo, Israel, which supports the headquarters country being Israel."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.8,
+     "reasoning": "The quote only mentions Matan Goldner as Founder/CEO, but does not name the second founder (Tomer Kulla) claimed in the value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": "The quote and source excerpt only mention Matan Goldner as a founder. Tomer Kulla is not mentioned anywhere in the provided text."
+    }
+   ],
+   "id": "conntour",
+   "pages": [
+    {
+     "url": "https://www.conntour.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "sha": "469f3638c2e00d2c714566412be8265d1788a253f1fe6d1c71dff1e0e18662b6"
+    },
+    {
+     "url": "https://www.conntour.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "sha": "86c00ac1ca3587a6031366d24bf22e285f4ba15b91027ab4e271e749d656ef9d"
+    },
+    {
+     "url": "https://www.conntour.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "sha": "249298167a59b03905cb15d58152c99f0901f8c246b35d63f18915892c94c4f2"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:28:56Z",
+     "sha": "4cd02ab160ba68af7128746a646fb1868cad72d3fe057390eca506137085ade8"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Edexia is explicitly identified as a Winter 2025 Y Combinator company building an AI teacher assistant product for grading essays. It targets schools and teachers with a software solution while remaining in the early stage of its venture-backed journey.",
+    "signals_used": [
+     "Winter 2025 Y Combinator batch",
+     "Early-stage AI EdTech product",
+     "Founder profile and company description focused on a software-as-a-service tool"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2023",
+     "quote": "Edexia Founded: 2023",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T17:29:13Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Brisbane",
+     "quote": "Location: Brisbane, Australia",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T17:29:13Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "4",
+     "quote": "Team Size: 4",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T17:29:13Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI teaching assistant",
+     "quote": "Your AI teaching assistant for every classroom.",
+     "url": "https://www.edexia.com",
+     "fetched_at": "2026-12-25T17:29:14Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "Australia",
+     "quote": "Founded in Australia",
+     "url": "https://www.edexia.com/about",
+     "fetched_at": "2026-12-25T17:29:14Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Daniel Gibbon, Nathan Wang",
+     "quote": "Daniel Gibbon Founder/CEO",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T17:29:13Z",
+     "loops": 3,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly states 'Edexia Founded: 2023', which matches the claimed founding year."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly lists the location as 'Brisbane, Australia', which supports the claimed city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source explicitly lists 'Team Size: 4', which matches the claimed number."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source text from the company's homepage states 'Your AI teaching assistant for every classroom.', which directly supports the claimed category."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The quote explicitly states that Edexia was 'Founded in Australia', which directly supports the headquarters country value of Australia."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly lists Daniel Gibbon as Founder/CEO and Nathan Wang as Founder/CTO of Edexia, matching the claimed value."
+    }
+   ],
+   "id": "edexia",
+   "pages": [
+    {
+     "url": "https://www.edexia.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:14Z",
+     "sha": "043d95554fc47fef68bdc0fcc77d878b4d80c031b641289e6309373f0d9d701e"
+    },
+    {
+     "url": "https://www.edexia.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:14Z",
+     "sha": "be283a2486cc6337c9c88d879547d374a58aeabd8aa0b6ae370a3149c68e91b6"
+    },
+    {
+     "url": "https://www.edexia.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:13Z",
+     "sha": "e1cec2101e2d2d3bbcc52aea54bd3cb900dfb54b6677bfd47ca1d6eb0274d3ee"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Mastra is an early-stage company participating in the Winter 2025 Y Combinator batch, building an open-source TypeScript framework for AI agents. They have a newly launched developer tool product and founders coming from Gatsby, fitting the classic early-stage startup profile.",
+    "signals_used": [
+     "Winter 2025 batch",
+     "Y Combinator profile",
+     "open-source developer tools",
+     "early-stage product launch"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Mastra Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/mastra",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "45",
+     "quote": "The team is 45 people.",
+     "url": "https://mastra.ai/careers",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "TypeScript AI Framework for Agents and Apps",
+     "quote": "TypeScript AI Framework for Agents and Apps",
+     "url": "https://mastra.ai",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series A",
+     "quote": "Sam Bhagwat, Shane Thomas and Abhi Aiyer on raising a $22m Series A.",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$35m",
+     "quote": "We've raised $35m",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Sam Bhagwat, Shane Thomas, Abhi Aiyer",
+     "quote": "Sam Bhagwat, Shane Thomas and Abhi Aiyer",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 1,
+     "confidence": 1.0,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "We're based in San Francisco",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "loops": 2,
+     "confidence": 1.0,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt from Y Combinator explicitly states 'Mastra Founded: 2024', which matches the claimed value."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The careers page excerpt explicitly states 'The team is 45 people.', matching the claimed value."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The homepage title and header explicitly state 'TypeScript AI Framework for Agents and Apps', matching the claimed value."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The about page excerpt mentions raising a '$22m Series A', supporting the Series A funding stage claim."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The about page excerpt explicitly states 'We've raised $35m', which matches the claimed value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The about page lists Sam Bhagwat, Abhi Aiyer, and Shane Thomas as co-founders, matching the claimed founder names."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 1.0,
+     "reasoning": "The source excerpt explicitly states 'We\\'re based in San Francisco' in the 'About' page of the company's official website, which directly supports the claimed headquarters location for Mastra."
+    }
+   ],
+   "id": "mastra",
+   "pages": [
+    {
+     "url": "https://mastra.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "sha": "ea3fa33f618c99a890217721f3f62c50604ec7ac6da69c61613a0d25afbd3fbe"
+    },
+    {
+     "url": "https://mastra.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "sha": "40670a7a0d877e03b1c9af0420da6b8a66e0237c1bb939ec0a679f91881e4861"
+    },
+    {
+     "url": "https://mastra.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "sha": "c52a3c0e32440217ed54b28d823c97c8d34a5cb7bd11173f602fd6725c4d2f50"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/mastra",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:33Z",
+     "sha": "8277bbc53ac4b06cf4ae8f638c0e5ec02cd31c9aac5326ddf71cd5e4de834855"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "wafer",
+   "pages": [
+    {
+     "url": "https://www.wafer.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:50Z",
+     "sha": "c9171f073765e9c6f4bd98712b2cc723e0a6db27e844aad5a3c0640fed3dd6d0"
+    },
+    {
+     "url": "https://www.wafer.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:50Z",
+     "sha": "01211f5179f10a56165ac39c75c020b7eaaf388e63698fc0258c6c6119791f1a"
+    },
+    {
+     "url": "https://www.wafer.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:50Z",
+     "sha": "39228d1dfba59f73160ccf3e4ec746107cbc626c3d957c4096432391fd3132b5"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/wafer",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:29:50Z",
+     "sha": "09c64b570a49fbc59bc3e5286e047e4d754f2901d6e224173e94758a6b96f1c2"
+    }
+   ]
+  },
+  {
+   "error": "TimeoutError: The read operation timed out",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "spott",
+   "pages": [
+    {
+     "url": "https://spott.io",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:30:38Z",
+     "sha": "24c844a9b39e935e862259fed436ff3a77425aab5bad7ae5fb7e347bb780ce67"
+    },
+    {
+     "url": "https://spott.io/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:30:38Z",
+     "sha": "b2267ba8fa69f6d844d79b4439b6b90fbecc8269efc5e2f1d65f864572c26988"
+    },
+    {
+     "url": "https://spott.io/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:30:37Z",
+     "sha": "41ffa9d4944729e121fae747ffd055ee74ccf5d39479151aec148e98acd17a61"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/spott",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:30:38Z",
+     "sha": "f246861cb9169f4c6b823208ddcf14bae40684eaa676c2e003f2402ef9b42da5"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "kernel",
+   "pages": [
+    {
+     "url": "https://www.kernel.sh",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:32:44Z",
+     "sha": "428660335098f70b3fbb15b8f0fd5eef4a74a0ba93aa97e1ff4697cb94d9e398"
+    },
+    {
+     "url": "https://www.kernel.sh/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:32:44Z",
+     "sha": "81a337c8c65dff08e74907609f68dd144bc0b5d8743f3f25408dd6636d220b2a"
+    },
+    {
+     "url": "https://www.kernel.sh/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:32:44Z",
+     "sha": "7becadcaf76fa97758e5e330978323ac7d9d88ffb2945c516f748e8b20d093fb"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:32:44Z",
+     "sha": "8d2536a45699802851f6f21b749f6ae0ef09d33eaa6b89905d0c3d7625611ca1"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "autumn",
+   "pages": [
+    {
+     "url": "https://autumn.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:35:23Z",
+     "sha": "be7403f61b045899c6339a5aa1ee4fe1898b31b2851d51c4bd8062c126a49ec5"
+    },
+    {
+     "url": "https://autumn.ai/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://autumn.ai/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/autumn",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:35:22Z",
+     "sha": "a33735eea783c3c105ae18eaf26ec5c3471037c0cc6e94883ec9c2e391d60384"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "brickanta",
+   "pages": [
+    {
+     "url": "https://www.brickanta.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:36:30Z",
+     "sha": "b6e4921797d2ceef3136b53a66c3faefd42e7b03761e317a6c08381c866732ea"
+    },
+    {
+     "url": "https://www.brickanta.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:36:30Z",
+     "sha": "183c51160f1d961ad9585303d7020a8f74a2df0fc7aeba89a95e38fcaa4b2e60"
+    },
+    {
+     "url": "https://www.brickanta.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:36:30Z",
+     "sha": "d0738018d3a856a4e1eab05cdc711b1285b97022bfab385e770af16cbf4ca4f3"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:36:30Z",
+     "sha": "3608c28af05097074482817cefb1a0ec985186e3e15e37b1732fcdd8f62541fa"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "nox-metals",
+   "pages": [
+    {
+     "url": "https://noxmetals.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:39:10Z",
+     "sha": "8928e2d0e1a1264a16941350d6a62bce6539107bda4bf7d4d9e1831e275c97fb"
+    },
+    {
+     "url": "https://noxmetals.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:39:10Z",
+     "sha": "55e29e00c9f0bf37a3f7a373699748f4623fdec6e8d8d0d32576f2fc94cccfba"
+    },
+    {
+     "url": "https://noxmetals.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:39:10Z",
+     "sha": "0266bfa3b848ccdd5f2424f46f295dc2d0b9b5b0a6d360aa9ecf7daf6d7848a4"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/nox-metals",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:39:10Z",
+     "sha": "6d0ca0d5b945fca6ec4d475b67660f90c825038d6cd29153852cfcbeee80ff54"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "supabase",
+   "pages": [
+    {
+     "url": "https://supabase.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:40:16Z",
+     "sha": "67d142f21d066529693a9b4557096c437de10fab9a86daececc38a5dd94553b7"
+    },
+    {
+     "url": "https://supabase.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:40:16Z",
+     "sha": "5ca92d8210bda33059fcb33ff8884b210e05787ee84445d438724015064e7629"
+    },
+    {
+     "url": "https://supabase.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:40:16Z",
+     "sha": "298246dda398eef0a4ad2ac7ad613e0ebbcdd86f524a97c03f45df12d57d99e1"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/supabase",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:40:16Z",
+     "sha": "293db3ce4e805e289e62c37be76ba8fa14b0c3ffc399be3d2d94f80598b71f2c"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "posthog",
+   "pages": [
+    {
+     "url": "https://posthog.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:42:56Z",
+     "sha": "409099711d456beac52a71006c39d3d0622e91ebd9be38b51fd78ef83afa561e"
+    },
+    {
+     "url": "https://posthog.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:42:56Z",
+     "sha": "5bf07226c0e5ef8224b9bf12148be07e96784b1a57c3b8b92d0ebfff010896c7"
+    },
+    {
+     "url": "https://posthog.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:42:56Z",
+     "sha": "16386f287d08f3d81a6bf65385c47437bdde05f246a275aafdc17354f4bc3305"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:42:56Z",
+     "sha": "8be23fa0b78aa2f5ea9377ecb55b6b50cae49b0d7fc084a2faffff8ac7895950"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "stripe",
+   "pages": [
+    {
+     "url": "https://stripe.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:44:02Z",
+     "sha": "6048cc02f5b4a1d07c33c8ec4d8ec7fa241fbc381f58ce65042ad0a06c3ef331"
+    },
+    {
+     "url": "https://stripe.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:44:02Z",
+     "sha": "f4a514feff6e0cfa58cb473797b5adf899a039a1f3bbd381dd1867bc3e28019d"
+    },
+    {
+     "url": "https://stripe.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:44:02Z",
+     "sha": "81b4e734114ec1ed8325a7f90bcd5b2ec7ee1bf517e78e96e4dc2ce8ef348bae"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:44:02Z",
+     "sha": "d928cfffb09082d93451083700ac6b92fd1770b667a2d6e4e9c68407db19200e"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "zapier",
+   "pages": [
+    {
+     "url": "https://zapier.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:46:42Z",
+     "sha": "e963fd4d9e84036222ef990d1362fca142fdef19ab8876a61b8657a54d979189"
+    },
+    {
+     "url": "https://zapier.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:46:42Z",
+     "sha": "97d19830910c9f19078f23894b187d5207696fb403ba01434b01a5de6aa751e4"
+    },
+    {
+     "url": "https://zapier.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:46:42Z",
+     "sha": "4d536df1ab507110052e282112990f84abd507101d9fa891716d911bec2c14a0"
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "37signals",
+   "pages": [
+    {
+     "url": "https://37signals.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:47:48Z",
+     "sha": "9c597ea2afe524150e660e60e8f0ee460197d76509528071039bb90e031bde4a"
+    },
+    {
+     "url": "https://37signals.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:47:48Z",
+     "sha": "351734356a220652ffa5cab9f8bb99ac0504d70a8699705af7ca29b9c9c1ceb4"
+    },
+    {
+     "url": "https://37signals.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/37signals",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:47:49Z",
+     "sha": "1db445c1153c1d4e852fd85b2de8e0d20806cea0fdc9bb0f61dc1c1eec400319"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "agency",
+    "reasoning": "IDEO is a globally renowned design and innovation consultancy that helps clients create products, services, and organizations through human-centered design. They provide professional services and strategic transformation expertise rather than operating as a standardized software-as-a-service provider or a venture-backed startup. Their business model centers on client-facing project work across diverse industries.",
+    "signals_used": [
+     "design services",
+     "case studies of client transformations",
+     "helping leaders create products and services"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "ideo",
+   "pages": [
+    {
+     "url": "https://www.ideo.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:28Z",
+     "sha": "118ba1b465dbf105f1a6959b1a6e0abd4eb8ecea570828a478952c1b413f5f15"
+    },
+    {
+     "url": "https://www.ideo.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:28Z",
+     "sha": "3a42c30d779b62587fcd573e018a9015b11cd7d97f1de2f7fcf467afba74bc65"
+    },
+    {
+     "url": "https://www.ideo.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:28Z",
+     "sha": "a925b848409afc8e38f26e9fbac7b94b8bcc46e7225d3abe9a3c83b30470cbc2"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/ideo",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "pentagram",
+   "pages": [
+    {
+     "url": "https://www.pentagram.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:31Z",
+     "sha": "230f48945ac6618188120f815973926e0956e8fc6587ae5d17d44a25949a2b52"
+    },
+    {
+     "url": "https://www.pentagram.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:31Z",
+     "sha": "7cb5cd8758b635c2bd096c08fc35242fc07239d3cad0b4866a19ef8356674d3b"
+    },
+    {
+     "url": "https://www.pentagram.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:50:31Z",
+     "sha": "2fbbf3a4c21336f598575683c2a99f6e9dd8584d1bb190be9fc8e31fa0b17fa3"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/pentagram",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "error": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "thoughtbot",
+   "pages": [
+    {
+     "url": "https://thoughtbot.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:51:35Z",
+     "sha": "40f1c8360dc0165e9bc6de6b31ef2451c2f317d3785e505396f36403ae510dc0"
+    },
+    {
+     "url": "https://thoughtbot.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T17:51:36Z",
+     "sha": "911f2955cd2f33ea0b4e14c3519c1565d8daa0e3d7f0a354652066b4ea5f04f5"
+    },
+    {
+     "url": "https://thoughtbot.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/thoughtbot",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "error": "AttributeError: 'NoneType' object has no attribute 'rstrip'",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "granada-anthropic-spv",
+   "pages": []
+  },
+  {
+   "error": "AttributeError: 'NoneType' object has no attribute 'rstrip'",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "dv-anthropic-spv-1",
+   "pages": []
+  },
+  {
+   "error": "AttributeError: 'NoneType' object has no attribute 'rstrip'",
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "anthropic-spv",
+   "pages": []
+  }
+ ],
+ "score": {
+  "field_accuracy": 0.23711340206185566,
+  "precision": 0.9583333333333334,
+  "honesty": 0.3333333333333333,
+  "counts": {
+   "known": 194,
+   "correct_known": 46,
+   "published": 48,
+   "correct_published": 46,
+   "correct_unknown": 1,
+   "wrong_published": 2
+  },
+  "routing_accuracy": 0.46875,
+  "routing": {
+   "hud": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "harper": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "uplane": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "pocket": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "mercura": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "beyond-reach-labs": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "lapel": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "artificial-societies": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "lucis": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "icarus": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "freya": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "altur": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "conntour": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "edexia": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "mastra": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "wafer": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "spott": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "kernel": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "autumn": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "brickanta": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "nox-metals": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "supabase": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "posthog": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "stripe": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "zapier": {
+    "gold": "established_saas",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "37signals": {
+    "gold": "established_saas",
+    "gold_continue": true,
+    "pred": null,
+    "pred_continue": false
+   },
+   "ideo": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": "agency",
+    "pred_continue": false
+   },
+   "pentagram": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": null,
+    "pred_continue": false
+   },
+   "thoughtbot": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": null,
+    "pred_continue": false
+   },
+   "granada-anthropic-spv": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": null,
+    "pred_continue": false
+   },
+   "dv-anthropic-spv-1": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": null,
+    "pred_continue": false
+   },
+   "anthropic-spv": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": null,
+    "pred_continue": false
+   }
+  },
+  "errors": {
+   "harper": "TimeoutError: The read operation timed out",
+   "uplane": "TimeoutError: The read operation timed out",
+   "pocket": "TimeoutError: The read operation timed out",
+   "beyond-reach-labs": "TimeoutError: The read operation timed out",
+   "lapel": "TimeoutError: The read operation timed out",
+   "altur": "TimeoutError: The read operation timed out",
+   "wafer": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "spott": "TimeoutError: The read operation timed out",
+   "kernel": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "autumn": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "brickanta": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "nox-metals": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "supabase": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "posthog": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "stripe": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "zapier": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "37signals": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "pentagram": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "thoughtbot": "RuntimeError: HTTP 429: b'{\\n  \"error\": {\\n    \"code\": 429,\\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudi",
+   "granada-anthropic-spv": "AttributeError: 'NoneType' object has no attribute 'rstrip'",
+   "dv-anthropic-spv-1": "AttributeError: 'NoneType' object has no attribute 'rstrip'",
+   "anthropic-spv": "AttributeError: 'NoneType' object has no attribute 'rstrip'"
+  }
+ }
+}

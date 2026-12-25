@@ -1,0 +1,290 @@
+[
+ {
+  "id": "hud",
+  "name": "HUD",
+  "url": "https://www.hud.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "harper",
+  "name": "Harper",
+  "url": "https://www.harperinsure.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "uplane",
+  "name": "Uplane",
+  "url": "https://uplane.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "pocket",
+  "name": "Pocket",
+  "url": "https://heypocket.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "mercura",
+  "name": "Mercura",
+  "url": "https://www.mercura.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": "The YC page gives only the country. munich-startup.de says Munich-based."
+ },
+ {
+  "id": "beyond-reach-labs",
+  "name": "Beyond Reach Labs",
+  "url": "https://www.beyondreachlabs.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "lapel",
+  "name": "Lapel",
+  "url": "https://lapel.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "artificial-societies",
+  "name": "Artificial Societies",
+  "url": "https://societies.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "lucis",
+  "name": "Lucis",
+  "url": "https://www.lucis.life",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "icarus",
+  "name": "Icarus",
+  "url": "https://www.icarus.one",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "freya",
+  "name": "Freya",
+  "url": "https://freyavoice.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": "ain.ua says founded in 2024"
+ },
+ {
+  "id": "altur",
+  "name": "Altur",
+  "url": "https://altur.io",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "conntour",
+  "name": "Conntour",
+  "url": "https://www.conntour.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "edexia",
+  "name": "Edexia",
+  "url": "https://www.edexia.com",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "mastra",
+  "name": "Mastra",
+  "url": "https://mastra.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "wafer",
+  "name": "Wafer",
+  "url": "https://www.wafer.ai",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "spott",
+  "name": "Spott",
+  "url": "https://spott.io",
+  "group": "startup",
+  "expected_category": "startup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "kernel",
+  "name": "Kernel",
+  "url": "https://www.kernel.sh",
+  "group": "edge",
+  "expected_category": "startup",
+  "edge_case": "ats_slug_collision",
+  "note": "Ashby slug `kernel` belongs to a different Kernel (company data for sales agents), not to the browser company."
+ },
+ {
+  "id": "autumn",
+  "name": "Autumn",
+  "url": "https://autumn.ai",
+  "group": "edge",
+  "expected_category": "startup",
+  "edge_case": "ats_slug_collision",
+  "note": "Ashby slug `autumn` belongs to a dental-AI company."
+ },
+ {
+  "id": "brickanta",
+  "name": "Brickanta",
+  "url": "https://www.brickanta.com",
+  "group": "edge",
+  "expected_category": "startup",
+  "edge_case": "custom_careers_page",
+  "note": "Jobs are on brickanta.com/careers, not on an ATS we can read."
+ },
+ {
+  "id": "nox-metals",
+  "name": "Nox Metals",
+  "url": "https://noxmetals.com",
+  "group": "edge",
+  "expected_category": "startup",
+  "edge_case": "sec_vs_announcement",
+  "note": "Form D filed the same day (CIK 2168056) shows $26,156,401 sold of $41,161,401. That number is one offering, not the total raised, so it counts as wrong for total_funding_usd."
+ },
+ {
+  "id": "supabase",
+  "name": "Supabase",
+  "url": "https://supabase.com",
+  "group": "scaleup",
+  "expected_category": "scaleup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "posthog",
+  "name": "PostHog",
+  "url": "https://posthog.com",
+  "group": "scaleup",
+  "expected_category": "scaleup",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "stripe",
+  "name": "Stripe",
+  "url": "https://stripe.com",
+  "group": "scaleup",
+  "expected_category": "scaleup",
+  "edge_case": null,
+  "note": "The known old company in the set. Wikipedia prose says founded in 2010, its infobox and YC say 2009; both are accepted."
+ },
+ {
+  "id": "zapier",
+  "name": "Zapier",
+  "url": "https://zapier.com",
+  "group": "established_saas",
+  "expected_category": "established_saas",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "37signals",
+  "name": "37signals",
+  "url": "https://37signals.com",
+  "group": "established_saas",
+  "expected_category": "established_saas",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "ideo",
+  "name": "IDEO",
+  "url": "https://www.ideo.com",
+  "group": "agency",
+  "expected_category": "agency",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "pentagram",
+  "name": "Pentagram",
+  "url": "https://www.pentagram.com",
+  "group": "agency",
+  "expected_category": "agency",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "thoughtbot",
+  "name": "thoughtbot",
+  "url": "https://thoughtbot.com",
+  "group": "agency",
+  "expected_category": "agency",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "granada-anthropic-spv",
+  "name": "Granada Anthropic SPV, a Series of Decile SPV, LLC",
+  "url": null,
+  "group": "spv_fund",
+  "expected_category": "spv_fund",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "dv-anthropic-spv-1",
+  "name": "DV Anthropic SPV I Mar 2026 a Series of CGF2021 LLC",
+  "url": null,
+  "group": "spv_fund",
+  "expected_category": "spv_fund",
+  "edge_case": null,
+  "note": null
+ },
+ {
+  "id": "anthropic-spv",
+  "name": "ANTHROPIC SPV",
+  "url": null,
+  "group": "spv_fund",
+  "expected_category": "spv_fund",
+  "edge_case": null,
+  "note": null
+ }
+]
