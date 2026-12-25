@@ -1,0 +1,50 @@
+{
+ "_note": "Hand-written before any scored run. Dev runs on other companies had already happened. The set of sources a careful researcher would open for this kind of entity. Scored against what the Fetcher itself planned.",
+ "startup": [
+  "yc",
+  "website",
+  "website_news",
+  "website_careers",
+  "ats",
+  "hn"
+ ],
+ "edge": [
+  "yc",
+  "website",
+  "website_news",
+  "website_careers",
+  "ats",
+  "hn"
+ ],
+ "scaleup": [
+  "yc",
+  "wikipedia",
+  "website",
+  "website_about",
+  "website_news",
+  "ats"
+ ],
+ "established_saas": [
+  "wikipedia",
+  "website",
+  "website_about",
+  "website_careers",
+  "ats"
+ ],
+ "agency": [
+  "wikipedia",
+  "website",
+  "website_about"
+ ],
+ "spv_fund": [
+  "sec_form_d"
+ ],
+ "nox-metals": [
+  "yc",
+  "website",
+  "website_news",
+  "website_careers",
+  "ats",
+  "sec_form_d"
+ ]
+}
