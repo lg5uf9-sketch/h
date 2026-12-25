@@ -1,0 +1,2574 @@
+{
+ "run_id": "eda8d0bc-8c24-4e15-9f4c-253d38a0b302",
+ "condition": "B",
+ "repeat": 3,
+ "filler_model": "Qwen3-0.6B-Q4",
+ "verifier_model": "LFM2-350M-Q4",
+ "model_c": "LFM2-350M-Q4",
+ "feedback_loop": true,
+ "commit": "78e1f9ac31a9eb65b50077b38b68a7211a23782a",
+ "test_set_sha": "99c57fd7aa581ba2f89e5f17fb04ad07cbed9a03e7d259db05486ef4129d7cb1",
+ "finished_at": "2026-12-23T23:58:52.152889+00:00",
+ "wall_seconds": 3106,
+ "report_label": "LIVE",
+ "model_calls": {
+  "llm:LFM2-350M-Q4": {
+   "calls": 461,
+   "errors": 1,
+   "seconds": 3409
+  },
+  "llm:Qwen3-0.6B-Q4": {
+   "calls": 434,
+   "errors": 0,
+   "seconds": 1302
+  }
+ },
+ "arrow": {
+  "rows": {
+   "startups": 32,
+   "founders": 30,
+   "jobs": 271,
+   "deals": 19,
+   "news": 116,
+   "events": 2
+  },
+  "rejected": {
+   "no_sources": 0,
+   "unverified_board_jobs": 5
+  },
+  "dir": "platform_v6/arrow_lake/eda8d0bc-8c24-4e15-9f4c-253d38a0b302"
+ },
+ "timing": {
+  "fill": 2922,
+  "clean": 890,
+  "embed": 1122,
+  "fetch": 778,
+  "judge": 1334
+ },
+ "errors": [
+  "<lambda> stripe: InternalError_ could not extend file \"base/5/16748\": Interrupted system call\nHINT:  Check free disk space."
+ ],
+ "summary": {
+  "field_accuracy": 0.5103,
+  "precision": 0.7388,
+  "honesty": 0.125,
+  "tool_selection_f1": 0.7868,
+  "synthesis": 0.7237,
+  "sentences_with_unbacked_words": 0.0132,
+  "category_accuracy": 0.6875,
+  "routing_accuracy": 0.8125,
+  "board_accuracy": 0.6842,
+  "bio_subject_is_founder": 1.0,
+  "description_on_topic": 0.9,
+  "linkedin_found": 1.0,
+  "citation_verification_rate": 0.986,
+  "hint_usage_rate": 0.3333,
+  "avg_loops": 1.179,
+  "resolved_within_2_loops": 0.9837,
+  "live_ratio": 1.0
+ },
+ "tally": {
+  "gold_known": 194,
+  "correct": 99,
+  "wrong": 35,
+  "missed": 65,
+  "gold_unknown": 14,
+  "correct_unknown": 5,
+  "guessed_unknown": 5,
+  "withheld": 29
+ },
+ "per_field": {
+  "founded_year": {
+   "known": 26,
+   "correct": 21,
+   "wrong": 0,
+   "unknown_ok": 0
+  },
+  "hq_location": {
+   "known": 26,
+   "correct": 18,
+   "wrong": 3,
+   "unknown_ok": 0
+  },
+  "hq_country": {
+   "known": 26,
+   "correct": 4,
+   "wrong": 4,
+   "unknown_ok": 0
+  },
+  "team_size": {
+   "known": 26,
+   "correct": 17,
+   "wrong": 4,
+   "unknown_ok": 0
+  },
+  "industry": {
+   "known": 26,
+   "correct": 8,
+   "wrong": 8,
+   "unknown_ok": 0
+  },
+  "funding_stage": {
+   "known": 18,
+   "correct": 7,
+   "wrong": 4,
+   "unknown_ok": 3
+  },
+  "total_funding_usd": {
+   "known": 20,
+   "correct": 8,
+   "wrong": 7,
+   "unknown_ok": 2
+  },
+  "founder_names": {
+   "known": 26,
+   "correct": 16,
+   "wrong": 5,
+   "unknown_ok": 0
+  }
+ },
+ "collisions": {
+  "kernel": "FOOLED",
+  "autumn": "jobs kept out"
+ },
+ "guards": {
+  "claims_without_verdict": 0,
+  "claims_with_non_supported_verdict": 0,
+  "claims_quote_not_found_by_verifier": 0,
+  "failed_verdicts_without_instructions": 0,
+  "inferred_claims_without_hint": 0,
+  "judge_used_age_as_signal": [],
+  "mocked_calls": 0,
+  "uncited_sentences": 0
+ },
+ "citations": {
+  "checked": 286,
+  "found": 282,
+  "missing": [
+   {
+    "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+    "quote": "Beyond Reach Labs is hiring for 11 roles in operations and engineering."
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "quote": "Take Notes in the Real World. Founded in 2024 by Gabriel Dymowski and Akshay Narisetti, Pocket has 35 employees based in San Francisco. Pock"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "quote": "Take Notes in the Real World. Founded in 2024 by Gabriel Dymowski and Akshay Narisetti, Pocket has 35 employees based in San Francisco. Pock"
+   },
+   {
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "quote": "Take Notes in the Real World. Founded in 2024 by Gabriel Dymowski and Akshay Narisetti, Pocket has 35 employees based in San Francisco. Pock"
+   }
+  ],
+  "rate": 0.986
+ },
+ "hints": {
+  "total": 417,
+  "used": 139,
+  "resolved": 195,
+  "by_type": {
+   "weak_model": 57,
+   "pattern": 360
+  }
+ },
+ "loops": {
+  "attributes": 184,
+  "published_after_loop_1": 25,
+  "of_those_correct_core_fields": 23,
+  "histogram": {
+   "1": 154,
+   "2": 27,
+   "3": 3
+  }
+ },
+ "counts": {
+  "claims": 139,
+  "unsure_claims": 41,
+  "conflict_log": 1,
+  "hint_claims": 417,
+  "feedback_loops": 217,
+  "verifier_verdicts": 203,
+  "generated_content": 40,
+  "raw_responses": 217,
+  "chunks": 1816,
+  "social_links": 549,
+  "tool_call_log": 1509
+ },
+ "tool_selection": {
+  "per_company": {
+   "hud": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "website"
+    ]
+   },
+   "harper": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "uplane": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "website"
+    ]
+   },
+   "pocket": {
+    "p": 0.75,
+    "r": 1.0,
+    "f1": 0.8571428571428571,
+    "missed": []
+   },
+   "mercura": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "beyond-reach-labs": {
+    "p": 0.75,
+    "r": 1.0,
+    "f1": 0.8571428571428571,
+    "missed": []
+   },
+   "lapel": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "artificial-societies": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "website"
+    ]
+   },
+   "lucis": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "icarus": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "freya": {
+    "p": 0.75,
+    "r": 1.0,
+    "f1": 0.8571428571428571,
+    "missed": []
+   },
+   "altur": {
+    "p": 0.75,
+    "r": 1.0,
+    "f1": 0.8571428571428571,
+    "missed": []
+   },
+   "conntour": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "website"
+    ]
+   },
+   "edexia": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "mastra": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "website"
+    ]
+   },
+   "wafer": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "spott": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "kernel": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "autumn": {
+    "p": 0.8571428571428571,
+    "r": 1.0,
+    "f1": 0.923076923076923,
+    "missed": []
+   },
+   "brickanta": {
+    "p": 0.75,
+    "r": 1.0,
+    "f1": 0.8571428571428571,
+    "missed": []
+   },
+   "nox-metals": {
+    "p": 0.7142857142857143,
+    "r": 0.8333333333333334,
+    "f1": 0.7692307692307692,
+    "missed": [
+     "sec_form_d"
+    ]
+   },
+   "supabase": {
+    "p": 0.625,
+    "r": 0.8333333333333334,
+    "f1": 0.7142857142857143,
+    "missed": [
+     "wikipedia"
+    ]
+   },
+   "posthog": {
+    "p": 0.5714285714285714,
+    "r": 0.6666666666666666,
+    "f1": 0.6153846153846153,
+    "missed": [
+     "website",
+     "wikipedia"
+    ]
+   },
+   "stripe": {
+    "p": 0.75,
+    "r": 0.5,
+    "f1": 0.6,
+    "missed": [
+     "ats",
+     "website",
+     "wikipedia"
+    ]
+   },
+   "zapier": {
+    "p": 0.5,
+    "r": 0.8,
+    "f1": 0.6153846153846154,
+    "missed": [
+     "wikipedia"
+    ]
+   },
+   "37signals": {
+    "p": 0.42857142857142855,
+    "r": 0.6,
+    "f1": 0.5,
+    "missed": [
+     "website",
+     "wikipedia"
+    ]
+   },
+   "ideo": {
+    "p": 0.2857142857142857,
+    "r": 0.6666666666666666,
+    "f1": 0.4,
+    "missed": [
+     "wikipedia"
+    ]
+   },
+   "pentagram": {
+    "p": 0.2857142857142857,
+    "r": 0.6666666666666666,
+    "f1": 0.4,
+    "missed": [
+     "wikipedia"
+    ]
+   },
+   "thoughtbot": {
+    "p": 0.14285714285714285,
+    "r": 0.3333333333333333,
+    "f1": 0.2,
+    "missed": [
+     "website",
+     "wikipedia"
+    ]
+   },
+   "granada-anthropic-spv": {
+    "p": 1.0,
+    "r": 1.0,
+    "f1": 1.0,
+    "missed": []
+   },
+   "dv-anthropic-spv-1": {
+    "p": 1.0,
+    "r": 1.0,
+    "f1": 1.0,
+    "missed": []
+   },
+   "anthropic-spv": {
+    "p": 1.0,
+    "r": 1.0,
+    "f1": 1.0,
+    "missed": []
+   }
+  }
+ },
+ "sentences": {
+  "total": 76,
+  "two_or_more_sources": 55,
+  "uncited": 0,
+  "with_unbacked_words": 1
+ },
+ "detail": {
+  "hud": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Founded in 2025 by Lorenss M., Parth Patel, and Jay Ram, HUD has 24 employees based in San Francisco.",
+    "url": "https://www.ycombinator.com/companies/hud",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "Open job: Research Engineer, Simulation in San Francisco",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/hud?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "wrong",
+    "got": "Singapore",
+    "gold": "United States",
+    "quote": "San Francisco / Singapore / Remote (Asia) / Remote (North America)",
+    "url": "https://www.ycombinator.com/companies/hud",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "24",
+    "gold": "24",
+    "quote": "Founded in 2025 by Lorenss M., Parth Patel, and Jay Ram, HUD has 24 employees based in San Francisco.",
+    "url": "https://www.ycombinator.com/companies/hud",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "industry": {
+    "result": "correct",
+    "got": "Data",
+    "gold": "Reinforcement Learning",
+    "quote": "Supporting a new generation of data entrepreneurs.",
+    "url": "https://www.hud.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Series A",
+    "gold": "Series A",
+    "quote": "By The HUD Team We raised a $16M Series A led by Standard Capital to build the software that turns data into better AI.",
+    "url": "https://www.hud.ai/blog/announcing-16m-series-a",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "16M",
+    "gold": "$16M",
+    "quote": "By The HUD Team We raised a $16M Series A led by Standard Capital to build the software that turns data into better AI.",
+    "url": "https://www.hud.ai/blog/announcing-16m-series-a",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "founder_names": {
+    "result": "wrong",
+    "got": "Jay Ram Founder/CEO, CEO @ HUD",
+    "gold": "Jay Ram, Lorenss M., Parth Patel",
+    "quote": "Jay Ram Founder/CEO CEO @ HUD",
+    "url": "https://www.ycombinator.com/companies/hud",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:hud",
+    "ok": true
+   },
+   "description": "About | HUD - AI Agent Evaluation & RL Training Platform Meet the team behind HUD and learn why we’re building reliable, fair, and open infrastructure for data entrepreneurs."
+  },
+  "harper": {
+   "category": {
+    "got": "agency",
+    "gold": "startup",
+    "ok": false,
+    "status": "rejected",
+    "routed_right": false
+   },
+   "founded_year": {
+    "result": "missed",
+    "got": null,
+    "gold": "2024"
+   },
+   "hq_location": {
+    "result": "missed",
+    "got": null,
+    "gold": "San Francisco"
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "missed",
+    "got": null,
+    "gold": "25"
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Insurance"
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Series A"
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$47 million"
+   },
+   "founder_names": {
+    "result": "missed",
+    "got": null,
+    "gold": "Dakotah Rice, Tushar Nair"
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:harperinsure",
+    "ok": true
+   }
+  },
+  "uplane": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Replace marketing agencies with AI. Founded in 2025 by Marvin Abdel-Massih, Julius Körfgen, and Lukas Vollmer, Uplane has 26 employees based in San Francisco. U",
+    "url": "https://www.ycombinator.com/companies/uplane",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco, CA, US",
+    "gold": "San Francisco",
+    "quote": "San Francisco, CA, US / Berlin, BE, DE / Berlin, Berlin, DE",
+    "url": "https://www.ycombinator.com/companies/uplane",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "26",
+    "gold": "26",
+    "quote": "Team Size: 26 Status: Active",
+    "url": "https://www.ycombinator.com/companies/uplane",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "industry": {
+    "result": "correct",
+    "got": "AI marketing",
+    "gold": "Marketing",
+    "quote": "Open job: AI Marketing Strategist Intern in Berlin",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/uplane?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "4.5 million",
+    "gold": "$4.5 million",
+    "quote": "Latest News Pitch Deck: Uplane Raised $4.5 Million to Replace Marketers With AI - Business Insider",
+    "url": "https://www.ycombinator.com/companies/uplane",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.8
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Marvin Abdel-Massih",
+    "gold": "Julius Körfgen, Marvin Abdel-Massih, Lukas Vollmer",
+    "quote": "Marvin Abdel-Massih Founder/COO",
+    "url": "https://www.ycombinator.com/companies/uplane",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:uplane",
+    "ok": true
+   },
+   "description": "Uplane: Replace marketing agencies with AI | Y Combinator Uplane, founded in 2025 by Marvin Abdel-Massih, Julius Körfgen, and Lukas Vollmer, with 26 employees in San Francisco, is hiring for 6 roles in operations and marketing, and is building an autonomous marketing engine with personal",
+   "bio": "Marvin Abdel-Massih, who studied Computer Science, Data Science, and Business at Imperial, TUM, and Harvard, received 4 different academic scholarships and declined a McKinsey offer to become a right-hand of a unicorn founder."
+  },
+  "pocket": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "Take Notes in the Real World. Founded in 2024 by Gabriel Dymowski and Akshay Narisetti, Pocket has 35 employees based in San Francisco. Pocket is hiring for 13 ",
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco, CA, US",
+    "gold": "San Francisco",
+    "quote": "San Francisco, CA, US $190K - $230K",
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "35",
+    "gold": "35",
+    "quote": "Team Size: 35 Status: Active",
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "Enterprise",
+    "gold": "Consumer",
+    "quote": "Enterprise For large teams that need control and scale",
+    "url": "https://heypocket.com/",
+    "source": "website",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "wrong",
+    "got": "Seed",
+    "gold": null,
+    "quote": "Product Aug 16, 2026 Pocket raises $11M seed round to build the AI note taker for the real world",
+    "url": "https://heypocket.com/blog",
+    "source": "website_news",
+    "loops": 2,
+    "confidence": 0.8
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$11 million"
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Akshay Narisetti, Akshay Narisetti",
+    "gold": "Akshay Narisetti, Gabriel Dymowski",
+    "quote": "Akshay Narisetti Founder/CEO",
+    "url": "https://www.ycombinator.com/companies/pocket",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "ats_board": {
+    "got": "rejected_collision verified=False",
+    "gold": "ashby:pocket",
+    "ok": false
+   },
+   "description": "Pocket: Take Notes in the Real World | Y Combinator Pocket is a small AI device that turns everything you say and hear into clear notes, action items, and search, built by Gabriel Dymowski and Akshay Narisetti, with 35 employees in San Francisco, and is hiring for 13 roles in the [",
+   "bio": "Gabriel Dymowski, founder co-founder at Pocket, has previously been CEO and co-founder of DoxyChain, a blockchain document infrastructure for enterprises and public sector. Gabriel Dymowski founded Pocket in 2024 and is the founder of the company."
+  },
+  "mercura": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "Founded in 2024 by Lukas Bock, Sean Sdahl, and Stefan Zheng, Mercura has 25 employees based in Munich, Germany.",
+    "url": "https://www.ycombinator.com/companies/mercura",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Munich",
+    "gold": "Germany",
+    "quote": "Open job: (Senior) Fullstack Engineer in Munich",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/mercura?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "Germany"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "25",
+    "gold": "25",
+    "quote": "Founded in 2024 by Lukas Bock, Sean Sdahl, and Stefan Zheng, Mercura has 25 employees based in Munich, Germany.",
+    "url": "https://www.ycombinator.com/companies/mercura",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "industry": {
+    "result": "correct",
+    "got": "Industries",
+    "gold": "distributors",
+    "quote": "Success stories Industries",
+    "url": "https://www.mercura.ai/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "€1M",
+    "gold": "2.1 million dollars",
+    "quote": "Prev. Co-Founder and CEO of Atopia (€1M+ raised).",
+    "url": "https://www.mercura.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "founder_names": {
+    "result": "wrong",
+    "got": "Lukas Bock Co-founder, CEO",
+    "gold": "Lukas Bock, Stefan Zheng, Sean Sdahl",
+    "quote": "Lukas Bock Co-founder & CEO",
+    "url": "https://www.mercura.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:mercura",
+    "ok": true
+   },
+   "description": "Mercura: AI quote & order processing for technical distributors and manufacturers | Y Combinator Mercura AI quote & order processing for technical distributors & manufacturers.",
+   "bio": "Lukas Bock Co-founder & CEO, who grew up in a family business with over 100 years in construction, is now back in the industry to transform how sales reps work. Lukas Bock, the founder/CEO at Mercura."
+  },
+  "beyond-reach-labs": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2023",
+    "gold": "2023",
+    "quote": "Founded in 2023 by Pele Collins and Mitchell Fogelson, Beyond Reach Labs has 15 employees based in New York City.",
+    "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Brooklyn, NY",
+    "gold": "New York City",
+    "quote": "Brooklyn, NY Terms & Conditions",
+    "url": "https://www.beyondreachlabs.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "wrong",
+    "got": "11",
+    "gold": "15",
+    "quote": "Beyond Reach Labs is hiring for 11 roles in operations and engineering.",
+    "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.7
+   },
+   "industry": {
+    "result": "correct",
+    "got": "Space",
+    "gold": "Space",
+    "quote": "Sep 17, 2026 Beyond Reach Labs Opens 16,000-Square-Foot Brooklyn Facility To Build Solar Arrays For Space Stations And Orbital Data Centers",
+    "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "10M",
+    "gold": "$10M",
+    "quote": "Read More Beyond Reach Labs Raises $10M Seed, Moves to NYC",
+    "url": "https://www.beyondreachlabs.com/news",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "founder_names": {
+    "result": "wrong",
+    "got": "Mitchell Fogelson, PhD Co-Founder, CEO",
+    "gold": "Mitchell Fogelson, Pele Collins",
+    "quote": "Mitchell Fogelson, PhD Co-Founder & CEO",
+    "url": "https://www.beyondreachlabs.com/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.75
+   },
+   "ats_board": {
+    "got": "rejected_collision verified=False",
+    "gold": "ashby:beyondreachlabs",
+    "ok": false
+   },
+   "description": "Beyond Reach Labs — News Stay in the loop on missions, new technology, and company news from Beyond Reach Labs. 001 NEWS Beyond Reach Labs",
+   "bio": "Pele Collins Co-Founder & CTO I have been working on some of the hardest technical challenges for almost a decade. Pele Collins met Mitch 13 years ago as freshmen at UPenn studying mechanical engineering."
+  },
+  "lapel": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Founded: 2025 Batch: Spring 2025",
+    "url": "https://www.ycombinator.com/companies/lapel",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "Open job: Backend Engineer, Primitives in San Francisco",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/lapel?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "14",
+    "gold": "14",
+    "quote": "Infrastructure to power every customer interaction. Founded in 2025 by Nikolas Huebecker and Coleman Oates, Lapel has 14 employees based in San Francisco. Lapel",
+    "url": "https://www.ycombinator.com/companies/lapel",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.85
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "internet businesses",
+    "gold": "Customer Success",
+    "quote": "Most internet businesses want to treat customers well, but their tools work against them.",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/lapel?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "correct_unknown",
+    "got": null,
+    "gold": null
+   },
+   "total_funding_usd": {
+    "result": "correct_unknown",
+    "got": null,
+    "gold": null
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Nikolas Huebecker, Coleman Oates",
+    "gold": "Nikolas Huebecker, Coleman Oates",
+    "quote": "Infrastructure to power every customer interaction. Founded in 2025 by Nikolas Huebecker and Coleman Oates, Lapel has 14 employees based in San Francisco. Lapel",
+    "url": "https://www.ycombinator.com/companies/lapel",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:lapel",
+    "ok": true
+   },
+   "bio": "Nikolas Huebecker Founder, Lapel is hiring for 8 roles in engineering, operations, and design. Home › Companies › Lapel Lapel",
+   "description": "Lapel Interaction operations to support every customer touchpoint. Lapel is a role that comes from the hospitality industry, building software to scale hospitality and careers early access."
+  },
+  "artificial-societies": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "Artificial Societies Founded: 2024",
+    "url": "https://www.ycombinator.com/companies/artificial-societies",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "London, United Kingdom",
+    "gold": "London",
+    "quote": "Status: Active Location: London, United Kingdom",
+    "url": "https://www.ycombinator.com/companies/artificial-societies",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United Kingdom"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "18",
+    "gold": "18",
+    "quote": "Batch: Winter 2025 Team Size: 18",
+    "url": "https://www.ycombinator.com/companies/artificial-societies",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "Artificial Societies",
+    "gold": "Market Research",
+    "quote": "Company email Company What decisions would you like Artificial Societies to help inform? (optional)",
+    "url": "https://societies.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Seed",
+    "gold": "Seed",
+    "quote": "LinkedIn : Artificial Societies Raises Its $5.3M Seed Round (opens in a new tab) X : Artificial Societies Raises Its $5.3M Seed Round (opens in a new tab)",
+    "url": "https://societies.ai/blog",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "$5.3M",
+    "gold": "$5.35 million",
+    "quote": "LinkedIn : Artificial Societies Raises Its $5.3M Seed Round (opens in a new tab) X : Artificial Societies Raises Its $5.3M Seed Round (opens in a new tab)",
+    "url": "https://societies.ai/blog",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "James He",
+    "gold": "James He, Patrick Sharpe",
+    "quote": "James He Co-founder and CEO",
+    "url": "https://societies.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "ats_board": {
+    "got": "rejected_collision verified=False",
+    "gold": "ashby:artificial-societies",
+    "ok": false
+   },
+   "description": "Company: Team, Mission and Careers | Artificial Societies Artificial Societies helps organisations understand people before consequential decisions, meeting the London team behind the platform."
+  },
+  "lucis": {
+   "category": {
+    "got": "agency",
+    "gold": "startup",
+    "ok": false,
+    "status": "rejected",
+    "routed_right": false
+   },
+   "founded_year": {
+    "result": "missed",
+    "got": null,
+    "gold": "2025"
+   },
+   "hq_location": {
+    "result": "missed",
+    "got": null,
+    "gold": "Paris"
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "France"
+   },
+   "team_size": {
+    "result": "missed",
+    "got": null,
+    "gold": "17"
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Healthcare"
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Series A"
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$28 million"
+   },
+   "founder_names": {
+    "result": "missed",
+    "got": null,
+    "gold": "Max Berthelot, Baptiste Debever"
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:lucis",
+    "ok": true
+   }
+  },
+  "icarus": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2023",
+    "gold": "2023",
+    "quote": "Founded: 2023 Batch: Fall 2025",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Los Angeles, CA",
+    "gold": "Los Angeles",
+    "quote": "Location: Los Angeles, CA",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "70",
+    "gold": "70",
+    "quote": "Team Size: 70 Status: Active",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "correct",
+    "got": "Aerospace Defense",
+    "gold": "Defense",
+    "quote": "Aerospace Defense Los Angeles",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "25M",
+    "gold": "$25M",
+    "quote": "Latest News Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Henry K.",
+    "gold": "Henry K.",
+    "quote": "Henry K. Founder/CEO Founder & CEO of Icarus. Aerospace engineer. Georgia Tech. Built and flew drones for NASA. Built satellites at Orbital. Early concepts team",
+    "url": "https://www.ycombinator.com/companies/icarus",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "ats_board": {
+    "got": "rejected_collision verified=False",
+    "gold": "greenhouse:icarus",
+    "ok": false
+   },
+   "description": "Icarus: Stratospheric birds for defense | Y Combinator Icarus is a company founded in 2023 by Henry K., with 70 employees based in Los Angeles, and is hiring for 30 roles in operations, engineering, and recruiting & hr.",
+   "bio": "Henry K. Founder/CEO of Icarus, an aerospace engineer, built and flew drones for NASA and satellites at Orbital, with a $935M NASA contract, and consulted at Deloitte, and is currently raising $25M to build the 'Modern-Day U-2 Spy Nov 30, 2026 YC Photos Jobs at Icarus"
+  },
+  "freya": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Voice AI for Enterprises. Founded in 2025 by Tunga Bayrak, Freya has 14 employees based in Istanbul, Turkey. Freya is hiring for 3 roles in engineering.",
+    "url": "https://www.ycombinator.com/companies/freya",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Istanbul, Turkey",
+    "gold": "Istanbul",
+    "quote": "Status: Active Location: Istanbul, Turkey",
+    "url": "https://www.ycombinator.com/companies/freya",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "Turkey"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "14",
+    "gold": "14",
+    "quote": "Voice AI for Enterprises. Founded in 2025 by Tunga Bayrak, Freya has 14 employees based in Istanbul, Turkey. Freya is hiring for 3 roles in engineering.",
+    "url": "https://www.ycombinator.com/companies/freya",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.5
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "Financial services and retail",
+    "gold": "Voice AI",
+    "quote": "Who Should Talk To Us: Heads of CX, operations, collections or claims in financial services and retail that rely on traditional call centers.",
+    "url": "https://www.ycombinator.com/companies/freya",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$3.5 million"
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Tunga Bayrak",
+    "gold": "Tunga Bayrak",
+    "quote": "Voice AI for Enterprises. Founded in 2025 by Tunga Bayrak, Freya has 14 employees based in Istanbul, Turkey. Freya is hiring for 3 roles in engineering.",
+    "url": "https://www.ycombinator.com/companies/freya",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "description": "Freya | Voice AI for Banking and Insurance Freya Research is a Voice AI for banking and insurance platform with speech models, APIs, and a Head of Media Istanbul on-site full-time apply.",
+   "bio": "Tunga Bayrak founded Freya in 2025, with 14 employees in Istanbul, Turkey, and is hiring for 3 engineering roles. Home › Companies › Freya Freya"
+  },
+  "altur": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2023",
+    "gold": "2023",
+    "quote": "Voice AI Agents for Debt Collection. Founded in 2023 by Pedro Fernández and Luis Olave, Altur has 9 employees based in Mexico City, CDMX, Mexico. Altur is hirin",
+    "url": "https://www.ycombinator.com/companies/altur",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Mexico City, Mexico",
+    "gold": "Mexico City",
+    "quote": "Status: Active Location: Mexico City, Mexico",
+    "url": "https://www.ycombinator.com/companies/altur",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_country": {
+    "result": "correct",
+    "got": "Mexico",
+    "gold": "Mexico",
+    "quote": "Mexico City, CDMX, MX / Remote",
+    "url": "https://www.ycombinator.com/companies/altur",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "9",
+    "gold": "9",
+    "quote": "Voice AI Agents for Debt Collection. Founded in 2023 by Pedro Fernández and Luis Olave, Altur has 9 employees based in Mexico City, CDMX, Mexico. Altur is hirin",
+    "url": "https://www.ycombinator.com/companies/altur",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.5
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "8+ Major financial institutions",
+    "gold": "Debt Collection",
+    "quote": "8+ Major financial institutions",
+    "url": "https://altur.io/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "funding_stage": {
+    "result": "correct_unknown",
+    "got": null,
+    "gold": null
+   },
+   "total_funding_usd": {
+    "result": "correct_unknown",
+    "got": null,
+    "gold": null
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Luis Olave",
+    "gold": "Luis Olave, Pedro Fernández",
+    "quote": "Voice AI Agents for Debt Collection. Founded in 2023 by Pedro Fernández and Luis Olave, Altur has 9 employees based in Mexico City, CDMX, Mexico. Altur is hirin",
+    "url": "https://www.ycombinator.com/companies/altur",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.5
+   },
+   "description": "Altur: Voice AI Agents for Debt Collection | Y Combinator Altur's voice AI agents run debt collection and sales calls end to end: they negotiate payment plans, follow up by WhatsApp and SMS, and stay compliant. Founded in 2023 by Pedro Fernández and Luis Olave, Altur has 9 employees in C",
+   "bio": "Founder/CEO @ Altur Pedro Fernández Founder/CTO CTO @ Altur Company Launches"
+  },
+  "conntour": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "Query mission-critical video. Founded in 2024 by Matan Goldner and Tomer Kulla, Conntour has 20 employees based in Tel Aviv-Yafo, Israel.",
+    "url": "https://www.ycombinator.com/companies/conntour",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Tel Aviv-Yafo, Israel",
+    "gold": "Tel Aviv-Yafo",
+    "quote": "Location: Tel Aviv-Yafo, Israel",
+    "url": "https://www.ycombinator.com/companies/conntour",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "hq_country": {
+    "result": "correct",
+    "got": "Israel",
+    "gold": "Israel",
+    "quote": "Location: Tel Aviv-Yafo, Israel",
+    "url": "https://www.ycombinator.com/companies/conntour",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "20",
+    "gold": "20",
+    "quote": "Team Size: 20 Status: Active",
+    "url": "https://www.ycombinator.com/companies/conntour",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Defense"
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$7 million"
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Matan Goldner",
+    "gold": "Matan Goldner, Tomer Kulla",
+    "quote": "Matan Goldner Founder/CEO",
+    "url": "https://www.ycombinator.com/companies/conntour",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "description": "Conntour: Query mission-critical video | Y Combinator Conntour is founded in 2024 by Matan Goldner and Tomer Kulla, with 20 employees based in Tel Aviv-Yafo, Israel, built by military and intelligence veterans who lived the frustration of critical moments buried in endless footage.",
+   "bio": "Matan Goldner is the co-founder and CEO of Conntour. Active Founders Matan Goldner"
+  },
+  "edexia": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2023",
+    "gold": "2023",
+    "quote": "Apply Now › Edexia Founded: 2023",
+    "url": "https://www.ycombinator.com/companies/edexia",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Brisbane, QLD, AU / Brisbane, Queensland",
+    "gold": "Brisbane",
+    "quote": "Brisbane, QLD, AU / Brisbane, Queensland, AU / Remote (Sydney, NSW, AU; Sydney, New South Wales, AU; Melbourne, VIC, AU; Melbourne, Victoria, AU)",
+    "url": "https://www.ycombinator.com/companies/edexia",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "correct",
+    "got": "Australia",
+    "gold": "Australia",
+    "quote": "Founded in Australia by second-time EdTech founders. We're backed by the founders of Clever, ClassDojo and Coursedog, and our engineering team includes olympiad",
+    "url": "https://www.edexia.com/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "team_size": {
+    "result": "wrong",
+    "got": "2",
+    "gold": "4",
+    "quote": "$100K - $500K 0.10% - 2.00%",
+    "url": "https://www.ycombinator.com/companies/edexia",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "correct",
+    "got": "Education",
+    "gold": "Education",
+    "quote": "Our shared goal of making a meaningful impact through our careers, combined with our passion for education and technology, led us to launch our first EdTech com",
+    "url": "https://www.ycombinator.com/companies/edexia",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "correct_unknown",
+    "got": null,
+    "gold": null
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "US$500,000"
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Daniel Gibbon",
+    "gold": "Daniel Gibbon, Nathan Wang",
+    "quote": "Daniel Gibbon Founder/CEO",
+    "url": "https://www.ycombinator.com/companies/edexia",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "description": "Edexia: AI Teacher Assistant for Grading Essays | Y Combinator Edexia is an AI teaching assistant for every stage of teaching, built in Australia with experienced teachers and used in 50+ schools, founded in 2023 by Daniel Gibbon and Nathan Wang, with 4 employees based in Brisbane QLD, and is",
+   "bio": "Daniel Gibbon Co-founder and CEO Daniel Gibbon, a former principal in NSW schools, is the Head of School Partnerships (NSW/ACT)."
+  },
+  "mastra": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "The Javascript framework for building AI agents, from the Gatsby devs. Founded in 2024 by Abhi Aiyer, Sam Bhagwat, and Shane Thomas, Mastra has 30 employees bas",
+    "url": "https://www.ycombinator.com/companies/mastra",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "We're based in San Francisco, but our team is spread across the globe. And we can't wait to see what you create with Mastra.",
+    "url": "https://mastra.ai/about",
+    "source": "website_about",
+    "loops": 2,
+    "confidence": 0.95
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "wrong",
+    "got": "45",
+    "gold": "30",
+    "quote": "is high-impact The company is 26 months old. The team is 45 people. Every person moves the needle.",
+    "url": "https://mastra.ai/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Developer Tools"
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Series A",
+    "gold": "Series A",
+    "quote": "Sam, Shane, Abhi Mastra co-founders Sam Bhagwat, Shane Thomas and Abhi Aiyer on raising a $22m Series A.",
+    "url": "https://mastra.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "22m",
+    "gold": "$35M",
+    "quote": "Sam, Shane, Abhi Mastra co-founders Sam Bhagwat, Shane Thomas and Abhi Aiyer on raising a $22m Series A.",
+    "url": "https://mastra.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Abhi Aiyer, Sam Bhagwat, Shane Thomas",
+    "gold": "Sam Bhagwat, Abhi Aiyer, Shane Thomas",
+    "quote": "Sam, Shane, Abhi Mastra co-founders Sam Bhagwat, Shane Thomas and Abhi Aiyer on raising a $22m Series A.",
+    "url": "https://mastra.ai/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:mastra",
+    "ok": true
+   },
+   "bio": "Abhi Aiyer is the Founder/CTO of Mastra, with Principal Engineer and lead of over 100-person engineering organization at Netlify.",
+   "description": "About Mastra: The Team Behind the TypeScript Agent Framework | Mastra We built Mastra because we wanted to help JavaScript and TypeScript developers build AI agents, without feeling like they need to learn a whole new ecosystem."
+  },
+  "wafer": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "AI that makes AI fast. Founded in 2025 by Emilio Andere and Steven Arellano, Wafer has 21 employees based in San Francisco.",
+    "url": "https://www.ycombinator.com/companies/wafer",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "Open job: Member of Technical Staff in San Francisco",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/wafer?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "21",
+    "gold": "21",
+    "quote": "AI that makes AI fast. Founded in 2025 by Emilio Andere and Steven Arellano, Wafer has 21 employees based in San Francisco.",
+    "url": "https://www.ycombinator.com/companies/wafer",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "correct",
+    "got": "AI",
+    "gold": "AI",
+    "quote": "Open job: Account Executive, AI Native in San Francisco",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/wafer?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Series A",
+    "gold": "Series A",
+    "quote": "Wafer Raises $40M Series A to Build AI That Optimizes AI",
+    "url": "https://www.wafer.ai/blog/series-a",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "4 million",
+    "gold": "$40 million",
+    "quote": "Wafer has raised $4 million in seed funding led by Fifty Years to build AI that optimizes AI infrastructure.",
+    "url": "https://www.wafer.ai/blog/seed-round",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Emilio Andere, Steven Arellano",
+    "gold": "Emilio Andere, Steven Arellano",
+    "quote": "AI that makes AI fast. Founded in 2025 by Emilio Andere and Steven Arellano, Wafer has 21 employees based in San Francisco.",
+    "url": "https://www.ycombinator.com/companies/wafer",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:wafer",
+    "ok": true
+   },
+   "bio": "September 1, 2026 Emilio Andere Founder, CEO Emilio did ML security research at UChicago (NeurIPS '22) and researched weather models at Argonne National Lab. He studied Mathematics at the University of Chicago."
+  },
+  "spott": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2024",
+    "gold": "2024",
+    "quote": "AI-native ATS/CRM for recruiting firms. Founded in 2024 by Lander Degreve, Samuel Smeys, and Manu Vanderveeren, Spott has 50 employees based in Leuven, Belgium.",
+    "url": "https://www.ycombinator.com/companies/spott",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Leuven, Belgium",
+    "gold": "Leuven",
+    "quote": "Location: Leuven, Belgium",
+    "url": "https://www.ycombinator.com/companies/spott",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "wrong",
+    "got": "United Kingdom",
+    "gold": "Belgium",
+    "quote": "London, United Kingdom Business Development Representative",
+    "url": "https://spott.io/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "50",
+    "gold": "50",
+    "quote": "AI-native ATS/CRM for recruiting firms. Founded in 2024 by Lander Degreve, Samuel Smeys, and Manu Vanderveeren, Spott has 50 employees based in Leuven, Belgium.",
+    "url": "https://www.ycombinator.com/companies/spott",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "INDUSTRIES",
+    "gold": "Recruiting",
+    "quote": "INDUSTRIES Permanent placementExecutive searchContract & interimTemp & staffingRPO & consulting",
+    "url": "https://spott.io/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "funding_stage": {
+    "result": "wrong",
+    "got": "Series A",
+    "gold": null,
+    "quote": "Today we are announcing a $21 million Series A led by Balderton Capital, with Base10, Y Combinator and Fortino joining again.",
+    "url": "https://spott.io/series-a",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "24.2 million",
+    "gold": null,
+    "quote": "That brings the total we have raised to $24.2 million.",
+    "url": "https://spott.io/series-a",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Lander Degreve",
+    "gold": "Lander Degreve, Manu Vanderveeren, Samuel Smeys",
+    "quote": "Lander Degreve Founder/CEO",
+    "url": "https://www.ycombinator.com/companies/spott",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "description": "Spott | AI-native ATS & CRM for Recruiting firms Spott is an AI-native ATS and CRM built for recruitment and staffing firms to manage candidates, automate workflows, and close placements faster.",
+   "bio": "Lander Degreve Founder/CEO, in this conversation, shares the real story of how Spott was built with Dualta Doherty, co-founder of RecWired. Co-Founder & CEO at Spott."
+  },
+  "kernel": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Founded in 2025, we recently raised a $60M Series B led by Lightspeed, bringing our total funding to $82M from top investors including Accel and Y Combinator.",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/usekernel?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "wrong",
+    "got": "onkernel.com",
+    "gold": "San Francisco",
+    "quote": "Web addresses named in the job posts: onkernel.com, lnkd.in",
+    "url": "https://api.ashbyhq.com/posting-api/job-board/usekernel?includeCompensation=true",
+    "source": "ats:ashby",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "22",
+    "gold": "22",
+    "quote": "Team Size: 22 Status: Active",
+    "url": "https://www.ycombinator.com/companies/kernel",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.75
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Developer Tools"
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Series B",
+    "gold": "Series B",
+    "quote": "KERNEL has raised a $60 million series b led by lightspeed venture partners at a $600 million valuation, with participation from accel, y combinator, refract.vc",
+    "url": "https://www.kernel.sh/blog/series-b-announcement",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "60M",
+    "gold": "$60 million",
+    "quote": "we’ve raised $60M to give every ai agent a browser | Kernel Blog",
+    "url": "https://www.kernel.sh/blog/series-b-announcement",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Catherine Jue",
+    "gold": "Catherine Jue, Rafael Garcia",
+    "quote": "Catherine Jue Founder/CEO",
+    "url": "https://www.ycombinator.com/companies/kernel",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "rejected_collision",
+    "ok": false
+   },
+   "description": "KERNEL: browser infrastructure for web agents and automations browser infrastructure for ai agents and web automations. managed auth, reusable sessions, fast spin-up, and autoscaling browsers.",
+   "bio": "Rafael Garcia is a co-founder and CTO at Kernel. Rafael Garcia, previously co-founder and CTO at Clever (S12, exited for $500m), is a co-founder of Kernel, a new AI browser startup that raised $60M."
+  },
+  "autumn": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Autumn Founded: 2025 Batch: Winter 2026",
+    "url": "https://www.ycombinator.com/companies/autumn-ai",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "wrong",
+    "got": "Minneapolis",
+    "gold": "San Francisco",
+    "quote": "These postings list Minneapolis as a work location. Some include another office option. Where the employer gives a city but leaves the schedule open, the table ",
+    "url": "https://autumn.ai/resources/articles/minneapolis-startups",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "hq_country": {
+    "result": "correct",
+    "got": "United States",
+    "gold": "United States",
+    "quote": "Runs a marketplace for businesses to hire field service technicians. Principal Product Designer, Core Transform · Minneapolis or remote within the United States",
+    "url": "https://autumn.ai/resources/articles/minneapolis-startups",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "4",
+    "gold": "4",
+    "quote": "The people-intelligence company. Founded in 2025 by Shiv Kampani and Vishnu Sampathkumar, Autumn has 4 employees based in San Francisco. Autumn is hiring for 1 ",
+    "url": "https://www.ycombinator.com/companies/autumn-ai",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.5
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "people-intelligence"
+   },
+   "funding_stage": {
+    "result": "wrong",
+    "got": "Series A",
+    "gold": null,
+    "quote": "Recently Funded Startups This Week: December 2026 List Westmag's $80M Series A, QuamCore's $34M and 147 more pre-seed to Series B rounds from Oct 29 to Dec 15, ",
+    "url": "https://autumn.ai/resources/articles/contech-companies",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "200M",
+    "gold": null,
+    "quote": "ICON 2026-10 · Series D $200M (measured)",
+    "url": "https://autumn.ai/resources/articles/contech-companies",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.75
+   },
+   "founder_names": {
+    "result": "wrong",
+    "got": "Co-founder, CEO @ Autumn AI (W26)",
+    "gold": "Vishnu Sampathkumar, Shiv Kampani",
+    "quote": "Founder/CEO Co-founder, CEO @ Autumn AI (W26)",
+    "url": "https://www.ycombinator.com/companies/autumn-ai",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "ats_board": {
+    "got": "rejected_collision verified=False",
+    "gold": "rejected_collision",
+    "ok": true
+   },
+   "description": "Autumn | The people-intelligence platform 42 Funded Ecommerce Startups Hiring Now Autumn is an AI research platform that turns fragmented public-web data into cited profiles for sales prospecting, startup discovery, fraud detection, and expert sourcing.",
+   "bio": "Shiv Kampani Founder Co-founder, CTO @ Autumn"
+  },
+  "brickanta": {
+   "category": {
+    "got": "spv_fund",
+    "gold": "startup",
+    "ok": false,
+    "status": "rejected",
+    "routed_right": false
+   },
+   "founded_year": {
+    "result": "missed",
+    "got": null,
+    "gold": "2025"
+   },
+   "hq_location": {
+    "result": "missed",
+    "got": null,
+    "gold": "Stockholm"
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "Sweden"
+   },
+   "team_size": {
+    "result": "missed",
+    "got": null,
+    "gold": "20"
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Construction"
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Seed"
+   },
+   "total_funding_usd": {
+    "result": "missed",
+    "got": null,
+    "gold": "$8M"
+   },
+   "founder_names": {
+    "result": "missed",
+    "got": null,
+    "gold": "Lucas Otterling, Linus Bein Fahlander"
+   }
+  },
+  "nox-metals": {
+   "category": {
+    "got": "startup",
+    "gold": "startup",
+    "ok": true,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2025",
+    "gold": "2025",
+    "quote": "Supplying America's Industrial Base. Founded in 2025 by Zane Hengsperger, Nox Metals has 85 employees based in Detroit, MI, USA. Nox Metals is hiring for 28 rol",
+    "url": "https://www.ycombinator.com/companies/nox-metals",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "Detroit, MI",
+    "gold": "Detroit",
+    "quote": "Location: Detroit, MI Primary Partner: Jared Friedman",
+    "url": "https://www.ycombinator.com/companies/nox-metals",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "85",
+    "gold": "85",
+    "quote": "Team Size: 85 Status: Active",
+    "url": "https://www.ycombinator.com/companies/nox-metals",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "industry": {
+    "result": "correct",
+    "got": "industrial",
+    "gold": "Manufacturing",
+    "quote": "Tier 1/2/3 Suppliers Aerospace, Defense, and Industrial Manufacturers",
+    "url": "https://www.ycombinator.com/companies/nox-metals",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Series A",
+    "gold": "Series A",
+    "quote": "Announcing our $64M Series A led by Khosla Ventures",
+    "url": "https://noxmetals.com/blog/nox-metals-seed-round",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "64M",
+    "gold": "$64 million",
+    "quote": "Announcing our $64M Series A led by Khosla Ventures",
+    "url": "https://noxmetals.com/blog/nox-metals-seed-round",
+    "source": "website_news",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Zane Hengsperger",
+    "gold": "Zane Hengsperger",
+    "quote": "Supplying America's Industrial Base. Founded in 2025 by Zane Hengsperger, Nox Metals has 85 employees based in Detroit, MI, USA. Nox Metals is hiring for 28 rol",
+    "url": "https://www.ycombinator.com/companies/nox-metals",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.5
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:nox-metals",
+    "ok": true
+   },
+   "description": "Nox Metals: Supplying America's Industrial Base | Y Combinator | NOX METALS | Aluminum Plate Supplier | Instant Quotes Nox Metals, founded in 2025 by Zane Hengsperger, has 85 employees based in Detroit, MI, USA and is hiring for 28 roles in sales, operations, product, and engineering, while serving as a Detroit aluminum plate supplier with mill-cy",
+   "bio": "Active Founders Zane Hengsperger Zane Hengsperger Founder/CEO"
+  },
+  "supabase": {
+   "category": {
+    "got": "startup",
+    "gold": "scaleup",
+    "ok": false,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2020",
+    "gold": "2020",
+    "quote": "Build in a weekend. Scale to millions. Founded in 2020 by Paul Copplestone and Ant Wilson, Supabase has 120 employees based in Singapore.",
+    "url": "https://www.ycombinator.com/companies/supabase",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "wrong",
+    "got": "New York, NY",
+    "gold": "Singapore",
+    "quote": "Developer Relations Engineer (New York, NY)",
+    "url": "https://supabase.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "wrong",
+    "got": "US",
+    "gold": "Singapore",
+    "quote": "Remote, Bay Area, CA, US Apply for position",
+    "url": "https://supabase.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "120",
+    "gold": "120",
+    "quote": "Build in a weekend. Scale to millions. Founded in 2020 by Paul Copplestone and Ant Wilson, Supabase has 120 employees based in Singapore.",
+    "url": "https://www.ycombinator.com/companies/supabase",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "Technology",
+    "gold": "Developer Tools",
+    "quote": "Director of Technology Partnerships",
+    "url": "https://supabase.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "funding_stage": {
+    "result": "wrong",
+    "got": "Series C",
+    "gold": "Series F",
+    "quote": "Apr 22, 2025 Supabase, a Postgres-centric developer platform, raises $80M Series C | TechCrunch",
+    "url": "https://www.ycombinator.com/companies/supabase",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.99
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "80M",
+    "gold": "$500M",
+    "quote": "Apr 22, 2025 Supabase, a Postgres-centric developer platform, raises $80M Series C | TechCrunch",
+    "url": "https://www.ycombinator.com/companies/supabase",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "wrong",
+    "got": "Kurt Mackey Fly Founder Lee Robinson",
+    "gold": "Paul Copplestone, Ant Wilson",
+    "quote": "Kurt Mackey Fly Founder Lee Robinson",
+    "url": "https://supabase.com/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:supabase",
+    "ok": true
+   },
+   "description": "Supabase | The Postgres Development Platform Supabase provides production-grade applications with a Postgres database, Authentication, instant APIs, Realtime, Functions, Storage and Vector embeddings, starting for free.",
+   "bio": "Paul Copplestone Founder CEO, Supabase."
+  },
+  "posthog": {
+   "category": {
+    "got": "startup",
+    "gold": "scaleup",
+    "ok": false,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2020",
+    "gold": "2020",
+    "quote": "2020 Tuscany 2021 Portugal",
+    "url": "https://posthog.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "Demo day at Hogpatch, our coworking space in San Francisco",
+    "url": "https://posthog.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "wrong",
+    "got": "Portugal",
+    "gold": "United States",
+    "quote": "2020 Tuscany 2021 Portugal",
+    "url": "https://posthog.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "team_size": {
+    "result": "wrong",
+    "got": "240",
+    "gold": "150",
+    "quote": "Starting a job at a company of 240+ people can be intimidating!",
+    "url": "https://posthog.com/careers",
+    "source": "website_careers",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "industry": {
+    "result": "wrong",
+    "got": "SaaS",
+    "gold": "Analytics",
+    "quote": "We're building the company we've always wanted to work for. This means rejecting all the annoying parts of the SaaS industry that have somehow become industry-s",
+    "url": "https://posthog.com/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 1.0
+   },
+   "funding_stage": {
+    "result": "missed",
+    "got": null,
+    "gold": "Series E"
+   },
+   "total_funding_usd": {
+    "result": "wrong",
+    "got": "15M",
+    "gold": "$75M",
+    "quote": "Jun 15, 2022 Open source product analytics platform PostHog raises $15M | VentureBeat",
+    "url": "https://www.ycombinator.com/companies/posthog",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 1.0
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "James Hawkins, James Hawkins",
+    "gold": "James Hawkins, Tim Glaser",
+    "quote": "Active Founders James Hawkins",
+    "url": "https://www.ycombinator.com/companies/posthog",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:posthog",
+    "ok": true
+   },
+   "description": "PostHog: The single platform to analyze, test, observe, and deploy new features | Y Combinator All Product updates Explainers, a single platform to analyze, test, observe, and deploy new features, founded in 2020 by Tim Glaser and James Hawkins, with 150 employees based in San Francisco, is hiring for 6 roles in engineering",
+   "bio": "Tim Glaser Founder and Co-CEO of James Hawkins Co-CEO Tim Glaser founded PostHog in Y Combinator's W20 batch."
+  },
+  "stripe": {
+   "category": {
+    "got": "agency",
+    "gold": "scaleup",
+    "ok": false,
+    "status": "rejected",
+    "routed_right": false
+   },
+   "founded_year": {
+    "result": "missed",
+    "got": null,
+    "gold": "2009"
+   },
+   "hq_location": {
+    "result": "missed",
+    "got": null,
+    "gold": "San Francisco"
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "missed",
+    "got": null,
+    "gold": "7000"
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Fintech"
+   },
+   "funding_stage": {
+    "result": "not_reached",
+    "got": null,
+    "gold": null
+   },
+   "total_funding_usd": {
+    "result": "not_reached",
+    "got": null,
+    "gold": null
+   },
+   "founder_names": {
+    "result": "missed",
+    "got": null,
+    "gold": "Patrick Collison, John Collison"
+   },
+   "ats_board": {
+    "got": "None verified=None",
+    "gold": "greenhouse:stripe",
+    "ok": false
+   }
+  },
+  "zapier": {
+   "category": {
+    "got": "startup",
+    "gold": "established_saas",
+    "ok": false,
+    "status": "verified",
+    "routed_right": true
+   },
+   "founded_year": {
+    "result": "correct",
+    "got": "2011",
+    "gold": "2011",
+    "quote": "Zapier Founded: 2011 Batch: Summer 2012",
+    "url": "https://www.ycombinator.com/companies/zapier",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.95
+   },
+   "hq_location": {
+    "result": "correct",
+    "got": "San Francisco",
+    "gold": "San Francisco",
+    "quote": "Location: San Francisco Footer",
+    "url": "https://www.ycombinator.com/companies/zapier",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.9
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "correct",
+    "got": "700",
+    "gold": "700",
+    "quote": "Team Size: 700 Status: Active",
+    "url": "https://www.ycombinator.com/companies/zapier",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.8
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "Automation"
+   },
+   "funding_stage": {
+    "result": "correct",
+    "got": "Seed",
+    "gold": "Seed",
+    "quote": "In the end, we raised our only round of funding, $1.3 million in seed funding from YC and Bessemer Venture Partners, which gave us room to grow.",
+    "url": "https://www.ycombinator.com/companies/zapier",
+    "source": "yc",
+    "loops": 1,
+    "confidence": 0.85
+   },
+   "total_funding_usd": {
+    "result": "correct",
+    "got": "1.3 million",
+    "gold": "$1.3 million",
+    "quote": "In the end, we raised our only round of funding, $1.3 million in seed funding from YC and Bessemer Venture Partners, which gave us room to grow.",
+    "url": "https://www.ycombinator.com/companies/zapier",
+    "source": "yc",
+    "loops": 2,
+    "confidence": 0.9
+   },
+   "founder_names": {
+    "result": "correct",
+    "got": "Mike Knoop, Bryan Helmig, Wade Foster",
+    "gold": "Wade Foster",
+    "quote": "Zapier's three cofounders, from left to right: Mike Knoop, Bryan Helmig (CTO), Wade Foster (CEO)",
+    "url": "https://zapier.com/about",
+    "source": "website_about",
+    "loops": 1,
+    "confidence": 0.5
+   },
+   "ats_board": {
+    "got": "ashby verified=True",
+    "gold": "ashby:zapier",
+    "ok": true
+   },
+   "description": "About Zapier | Zapier We're humans who think computers should do more work. Learn more about Zapier. You solicit feedback to improve Zapier and are solution-focused. Skip to content Trusted by 3.4 million companies.",
+   "bio": "Wade Foster began in 2011, when he and his co-founders shared a conviction: nobody should spend their days on boring, repetitive work that software can do for them. Wade Foster, founder and co-founder of Zapier, started connecting apps one at a time to help people get on with their work."
+  },
+  "37signals": {
+   "category": {
+    "got": "unclear",
+    "gold": "established_saas",
+    "ok": false,
+    "status": "human_queue",
+    "routed_right": false
+   },
+   "founded_year": {
+    "result": "missed",
+    "got": null,
+    "gold": "1999"
+   },
+   "hq_location": {
+    "result": "missed",
+    "got": null,
+    "gold": "Chicago"
+   },
+   "hq_country": {
+    "result": "missed",
+    "got": null,
+    "gold": "United States"
+   },
+   "team_size": {
+    "result": "missed",
+    "got": null,
+    "gold": "34"
+   },
+   "industry": {
+    "result": "missed",
+    "got": null,
+    "gold": "web software"
+   },
+   "funding_stage": {
+    "result": "not_reached",
+    "got": null,
+    "gold": null
+   },
+   "total_funding_usd": {
+    "result": "not_reached",
+    "got": null,
+    "gold": null
+   },
+   "founder_names": {
+    "result": "missed",
+    "got": null,
+    "gold": "Jason Fried"
+   }
+  },
+  "ideo": {
+   "category": {
+    "got": "agency",
+    "gold": "agency",
+    "ok": true,
+    "status": "rejected",
+    "routed_right": true
+   },
+   "claims_published_for_non_product_entity": 0
+  },
+  "pentagram": {
+   "category": {
+    "got": "agency",
+    "gold": "agency",
+    "ok": true,
+    "status": "rejected",
+    "routed_right": true
+   },
+   "claims_published_for_non_product_entity": 0
+  },
+  "thoughtbot": {
+   "category": {
+    "got": "startup",
+    "gold": "agency",
+    "ok": false,
+    "status": "unverified",
+    "routed_right": true
+   },
+   "claims_published_for_non_product_entity": 0
+  },
+  "granada-anthropic-spv": {
+   "category": {
+    "got": "startup",
+    "gold": "spv_fund",
+    "ok": false,
+    "status": "verified",
+    "routed_right": false
+   },
+   "claims_published_for_non_product_entity": 5
+  },
+  "dv-anthropic-spv-1": {
+   "category": {
+    "got": "spv_fund",
+    "gold": "spv_fund",
+    "ok": true,
+    "status": "rejected",
+    "routed_right": true
+   },
+   "claims_published_for_non_product_entity": 0
+  },
+  "anthropic-spv": {
+   "category": {
+    "got": "spv_fund",
+    "gold": "spv_fund",
+    "ok": true,
+    "status": "rejected",
+    "routed_right": true
+   },
+   "claims_published_for_non_product_entity": 0
+  }
+ }
+}

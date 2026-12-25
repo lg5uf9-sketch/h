@@ -1,0 +1,84 @@
+{
+ "reviewed": "2026-12-24, after all 12 runs, from the list printed by `python -m sim_lab_v6.errata` (81 entries, no condition shown)",
+ "reviewer": "AI agent (not a person); it had already seen some entries together with their condition while checking runs",
+ "accepted": [
+  {
+   "company": "artificial-societies",
+   "field": "industry",
+   "value": "Applied computational social science",
+   "why": "The page says \"we're an applied computational social science company\".",
+   "url": "https://societies.ai/about"
+  },
+  {
+   "company": "harper",
+   "field": "founder_names",
+   "value": "Tushar, Dakotah",
+   "why": "The two founders, by first name, on the company's directory page.",
+   "url": "https://www.ycombinator.com/companies/harper"
+  },
+  {
+   "company": "harper",
+   "field": "funding_stage",
+   "value": "Seed and Series A",
+   "why": "The announcement names both rounds together.",
+   "url": "https://www.harperinsure.com/insurance-insights/harper-45m-funding-announcement"
+  },
+  {
+   "company": "icarus",
+   "field": "industry",
+   "value": "Hardware",
+   "why": "Industry tag on the directory page.",
+   "url": "https://www.ycombinator.com/companies/icarus"
+  },
+  {
+   "company": "uplane",
+   "field": "industry",
+   "value": "SaaS B2B",
+   "why": "Industry tags on the directory page.",
+   "url": "https://www.ycombinator.com/companies/uplane"
+  },
+  {
+   "company": "mastra",
+   "field": "team_size",
+   "value": 45,
+   "why": "\"The team is 45 people\" on its own careers page; the gold value 30 is from the directory page.",
+   "url": "https://mastra.ai/careers"
+  },
+  {
+   "company": "pocket",
+   "field": "funding_stage",
+   "value": "Seed",
+   "why": "\"Pocket raises $11M seed round\"; the gold said not public.",
+   "url": "https://heypocket.com/blog"
+  },
+  {
+   "company": "posthog",
+   "field": "team_size",
+   "value": 240,
+   "why": "\"a company of 240+ people\" on its own careers page; the gold value 150 is from the directory page.",
+   "url": "https://posthog.com/careers"
+  },
+  {
+   "company": "spott",
+   "field": "funding_stage",
+   "value": "Series A",
+   "why": "\"announcing a $21 million Series A\"; the gold said not public.",
+   "url": "https://spott.io/series-a"
+  },
+  {
+   "company": "spott",
+   "field": "total_funding_usd",
+   "value": "$24.2 million",
+   "why": "\"brings the total we have raised to $24.2 million\"; the gold said not public.",
+   "url": "https://spott.io/series-a"
+  },
+  {
+   "company": "supabase",
+   "field": "total_funding_usd",
+   "value": "$1 billion",
+   "why": "\"We've raised $1 billion in funding\" on its own about page; the gold value $500M is older.",
+   "url": "https://supabase.com/about"
+  }
+ ],
+ "rejected_note": "All other entries were rejected: older rounds, single rounds given as totals, job-post locations, customers' industries, numbers that mean something else, names of other companies."
+}

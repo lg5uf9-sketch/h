@@ -1,0 +1,1852 @@
+{
+ "runs": {
+  "C3": "03d0a39c-3e91-41f0-a324-d47d8f14f12e",
+  "D1": "0b08137a-91e2-4ff0-a9f9-5913351d3ac0",
+  "D3": "3b51c79c-27e3-4b47-9a7e-3e1634839b4c",
+  "D2": "7879bdad-0915-4fe0-9cd0-51098663351c",
+  "B2": "78e05f6b-1f02-432c-afaa-a343257836c6",
+  "A2": "87270594-e125-4e46-810e-b91a5d059306",
+  "A1": "995338db-6c5e-465b-9023-33adaa8482fc",
+  "C1": "d13504d6-2906-4504-8ea5-5d0573745444",
+  "C2": "dbe8567d-e1fb-4d53-845e-05aa08d3fa60",
+  "B3": "eda8d0bc-8c24-4e15-9f4c-253d38a0b302",
+  "B1": "fa6611c1-1da1-4e99-a98a-bfe6115b82c5",
+  "A3": "fc795807-4434-4147-aa48-925e71eaf1b3"
+ },
+ "conditions": {
+  "A": {
+   "n": 3,
+   "metrics": {
+    "field_accuracy": {
+     "mean": 0.363,
+     "min": 0.33,
+     "max": 0.392
+    },
+    "precision": {
+     "mean": 0.705,
+     "min": 0.688,
+     "max": 0.725
+    },
+    "honesty": {
+     "mean": 0.17,
+     "min": 0.158,
+     "max": 0.182
+    },
+    "tool_selection_f1": {
+     "mean": 0.763,
+     "min": 0.737,
+     "max": 0.792
+    },
+    "synthesis": {
+     "mean": 0.724,
+     "min": 0.697,
+     "max": 0.743
+    },
+    "sentences_with_unbacked_words": {
+     "mean": 0.015,
+     "min": 0.0,
+     "max": 0.03
+    },
+    "category_accuracy": {
+     "mean": 0.677,
+     "min": 0.625,
+     "max": 0.719
+    },
+    "routing_accuracy": {
+     "mean": 0.792,
+     "min": 0.75,
+     "max": 0.812
+    },
+    "board_accuracy": {
+     "mean": 0.737,
+     "min": 0.737,
+     "max": 0.737
+    },
+    "bio_subject_is_founder": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "description_on_topic": {
+     "mean": 0.888,
+     "min": 0.882,
+     "max": 0.9
+    },
+    "linkedin_found": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_verification_rate": {
+     "mean": 0.999,
+     "min": 0.996,
+     "max": 1.0
+    },
+    "hint_usage_rate": {
+     "mean": 0.25,
+     "min": 0.234,
+     "max": 0.265
+    },
+    "avg_loops": {
+     "mean": 1,
+     "min": 1,
+     "max": 1
+    },
+    "resolved_within_2_loops": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "live_ratio": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "workers": {
+    "Filler or retrieval: value was on a page, no answer given": 103,
+    "Filler wrong, Verifier passed it": 76,
+    "Verifier rejected a right answer": 29,
+    "Startup Judge: stopped a company that should continue": 128,
+    "Filler only gave wrong answers, Verifier stopped them": 6,
+    "Fetcher: value not on any fetched page": 17,
+    "Filler wrong, Verifier passed it (value not public)": 12,
+    "Fetcher: no identity source": 12
+   },
+   "filler": {
+    "first_draft_right": 240,
+    "first_draft_wrong": 94
+   },
+   "verifier": {
+    "right accepted": 211,
+    "wrong accepted": 88,
+    "right rejected": 29,
+    "wrong rejected": 6
+   },
+   "first_answer_only": {
+    "empty": 325,
+    "correct": 211,
+    "wrong": 88
+   },
+   "tally": {
+    "gold_known": 582,
+    "correct": 211,
+    "wrong": 88,
+    "missed": 295,
+    "gold_unknown": 42,
+    "correct_unknown": 18,
+    "guessed_unknown": 12,
+    "withheld": 155
+   },
+   "counts": {
+    "claims": [
+     98,
+     93,
+     113
+    ],
+    "unsure_claims": [
+     68,
+     53,
+     69
+    ],
+    "conflict_log": [
+     6,
+     5,
+     7
+    ],
+    "hint_claims": [
+     418,
+     411,
+     430
+    ],
+    "feedback_loops": [
+     151,
+     139,
+     169
+    ],
+    "verifier_verdicts": [
+     151,
+     139,
+     169
+    ],
+    "generated_content": [
+     34,
+     34,
+     38
+    ],
+    "raw_responses": [
+     217,
+     214,
+     214
+    ],
+    "chunks": [
+     1649,
+     1693,
+     1819
+    ],
+    "social_links": [
+     509,
+     530,
+     549
+    ],
+    "tool_call_log": [
+     1298,
+     1224,
+     1338
+    ]
+   },
+   "guards": {
+    "claims_without_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_with_non_supported_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_quote_not_found_by_verifier": [
+     0,
+     0,
+     0
+    ],
+    "failed_verdicts_without_instructions": [
+     0,
+     0,
+     0
+    ],
+    "inferred_claims_without_hint": [
+     0,
+     0,
+     0
+    ],
+    "judge_used_age_as_signal": [
+     0,
+     0,
+     0
+    ],
+    "mocked_calls": [
+     0,
+     0,
+     0
+    ],
+    "uncited_sentences": [
+     0,
+     0,
+     0
+    ]
+   },
+   "arrow_rows": [
+    {
+     "startups": 32,
+     "founders": 22,
+     "jobs": 311,
+     "deals": 13,
+     "news": 126,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 18,
+     "jobs": 306,
+     "deals": 14,
+     "news": 109,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 24,
+     "jobs": 310,
+     "deals": 16,
+     "news": 126,
+     "events": 2
+    }
+   ],
+   "collisions": [
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    }
+   ],
+   "wall_seconds": [
+    2013,
+    1499,
+    1821
+   ],
+   "errors": [
+    0,
+    0,
+    0
+   ],
+   "model_calls": [
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 351,
+      "errors": 1,
+      "seconds": 1909
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 378,
+      "errors": 0,
+      "seconds": 1165
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 325,
+      "errors": 0,
+      "seconds": 877
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 353,
+      "errors": 0,
+      "seconds": 980
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 370,
+      "errors": 0,
+      "seconds": 751
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 399,
+      "errors": 0,
+      "seconds": 1127
+     }
+    }
+   ],
+   "pooled": {
+    "field_accuracy": 0.3625,
+    "honesty": 0.1698,
+    "precision": 0.7057
+   },
+   "corrected_score": {
+    "field_accuracy": {
+     "mean": 0.387,
+     "min": 0.35,
+     "max": 0.421
+    },
+    "honesty": {
+     "mean": 0.177,
+     "min": 0.167,
+     "max": 0.192
+    },
+    "precision": {
+     "mean": 0.765,
+     "min": 0.742,
+     "max": 0.786
+    },
+    "board_accuracy": {
+     "mean": 0.789,
+     "min": 0.789,
+     "max": 0.789
+    }
+   },
+   "loop_effect": {
+    "correct_after_first_answer": 211,
+    "correct_at_end": 211,
+    "wrong_after_first_answer": 88,
+    "wrong_at_end": 88
+   }
+  },
+  "B": {
+   "n": 3,
+   "metrics": {
+    "field_accuracy": {
+     "mean": 0.472,
+     "min": 0.428,
+     "max": 0.51
+    },
+    "precision": {
+     "mean": 0.741,
+     "min": 0.728,
+     "max": 0.756
+    },
+    "honesty": {
+     "mean": 0.136,
+     "min": 0.125,
+     "max": 0.143
+    },
+    "tool_selection_f1": {
+     "mean": 0.761,
+     "min": 0.737,
+     "max": 0.787
+    },
+    "synthesis": {
+     "mean": 0.726,
+     "min": 0.714,
+     "max": 0.74
+    },
+    "sentences_with_unbacked_words": {
+     "mean": 0.018,
+     "min": 0.013,
+     "max": 0.029
+    },
+    "category_accuracy": {
+     "mean": 0.677,
+     "min": 0.625,
+     "max": 0.719
+    },
+    "routing_accuracy": {
+     "mean": 0.792,
+     "min": 0.75,
+     "max": 0.812
+    },
+    "board_accuracy": {
+     "mean": 0.719,
+     "min": 0.684,
+     "max": 0.737
+    },
+    "bio_subject_is_founder": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "description_on_topic": {
+     "mean": 0.896,
+     "min": 0.889,
+     "max": 0.9
+    },
+    "linkedin_found": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_verification_rate": {
+     "mean": 0.995,
+     "min": 0.986,
+     "max": 1.0
+    },
+    "hint_usage_rate": {
+     "mean": 0.318,
+     "min": 0.295,
+     "max": 0.333
+    },
+    "avg_loops": {
+     "mean": 1.183,
+     "min": 1.159,
+     "max": 1.212
+    },
+    "resolved_within_2_loops": {
+     "mean": 0.989,
+     "min": 0.982,
+     "max": 1.0
+    },
+    "live_ratio": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "workers": {
+    "Filler wrong, Verifier passed it": 81,
+    "Startup Judge: stopped a company that should continue": 128,
+    "Filler only gave wrong answers, Verifier stopped them": 1,
+    "Filler or retrieval: value was on a page, no answer given": 65,
+    "Fetcher: value not on any fetched page": 17,
+    "Filler wrong, Verifier passed it (value not public)": 15,
+    "Verifier rejected a right answer": 3,
+    "Fetcher: no identity source": 12
+   },
+   "filler": {
+    "first_draft_right": 274,
+    "first_draft_wrong": 101
+   },
+   "verifier": {
+    "right accepted": 275,
+    "wrong accepted": 96,
+    "right rejected": 34,
+    "wrong rejected": 6
+   },
+   "first_answer_only": {
+    "empty": 324,
+    "correct": 211,
+    "wrong": 89
+   },
+   "tally": {
+    "gold_known": 582,
+    "correct": 275,
+    "wrong": 96,
+    "missed": 226,
+    "gold_unknown": 42,
+    "correct_unknown": 15,
+    "guessed_unknown": 15,
+    "withheld": 86
+   },
+   "counts": {
+    "claims": [
+     123,
+     114,
+     139
+    ],
+    "unsure_claims": [
+     38,
+     30,
+     41
+    ],
+    "conflict_log": [
+     1,
+     0,
+     1
+    ],
+    "hint_claims": [
+     408,
+     404,
+     417
+    ],
+    "feedback_loops": [
+     200,
+     175,
+     217
+    ],
+    "verifier_verdicts": [
+     186,
+     163,
+     203
+    ],
+    "generated_content": [
+     39,
+     36,
+     40
+    ],
+    "raw_responses": [
+     219,
+     217,
+     217
+    ],
+    "chunks": [
+     1652,
+     1702,
+     1816
+    ],
+    "social_links": [
+     509,
+     530,
+     549
+    ],
+    "tool_call_log": [
+     1489,
+     1350,
+     1509
+    ]
+   },
+   "guards": {
+    "claims_without_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_with_non_supported_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_quote_not_found_by_verifier": [
+     0,
+     0,
+     0
+    ],
+    "failed_verdicts_without_instructions": [
+     0,
+     0,
+     0
+    ],
+    "inferred_claims_without_hint": [
+     0,
+     0,
+     0
+    ],
+    "judge_used_age_as_signal": [
+     0,
+     0,
+     0
+    ],
+    "mocked_calls": [
+     0,
+     0,
+     0
+    ],
+    "uncited_sentences": [
+     0,
+     0,
+     0
+    ]
+   },
+   "arrow_rows": [
+    {
+     "startups": 32,
+     "founders": 27,
+     "jobs": 311,
+     "deals": 19,
+     "news": 128,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 28,
+     "jobs": 306,
+     "deals": 18,
+     "news": 122,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 30,
+     "jobs": 271,
+     "deals": 19,
+     "news": 116,
+     "events": 2
+    }
+   ],
+   "collisions": [
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    }
+   ],
+   "wall_seconds": [
+    1884,
+    1684,
+    3106
+   ],
+   "errors": [
+    0,
+    0,
+    1
+   ],
+   "model_calls": [
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 436,
+      "errors": 0,
+      "seconds": 835
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 423,
+      "errors": 0,
+      "seconds": 1227
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 390,
+      "errors": 0,
+      "seconds": 885
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 380,
+      "errors": 0,
+      "seconds": 1082
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 461,
+      "errors": 1,
+      "seconds": 3409
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 434,
+      "errors": 0,
+      "seconds": 1302
+     }
+    }
+   ],
+   "pooled": {
+    "field_accuracy": 0.4725,
+    "honesty": 0.1351,
+    "precision": 0.7412
+   },
+   "corrected_score": {
+    "field_accuracy": {
+     "mean": 0.501,
+     "min": 0.452,
+     "max": 0.543
+    },
+    "honesty": {
+     "mean": 0.167,
+     "min": 0.156,
+     "max": 0.179
+    },
+    "precision": {
+     "mean": 0.797,
+     "min": 0.781,
+     "max": 0.813
+    },
+    "board_accuracy": {
+     "mean": 0.772,
+     "min": 0.737,
+     "max": 0.789
+    }
+   },
+   "loop_effect": {
+    "correct_after_first_answer": 211,
+    "correct_at_end": 275,
+    "wrong_after_first_answer": 89,
+    "wrong_at_end": 96
+   }
+  },
+  "C": {
+   "n": 3,
+   "metrics": {
+    "field_accuracy": {
+     "mean": 0.476,
+     "min": 0.454,
+     "max": 0.505
+    },
+    "precision": {
+     "mean": 0.855,
+     "min": 0.846,
+     "max": 0.86
+    },
+    "honesty": {
+     "mean": 0.288,
+     "min": 0.273,
+     "max": 0.318
+    },
+    "tool_selection_f1": {
+     "mean": 0.763,
+     "min": 0.737,
+     "max": 0.792
+    },
+    "synthesis": {
+     "mean": 0.7,
+     "min": 0.686,
+     "max": 0.712
+    },
+    "sentences_with_unbacked_words": {
+     "mean": 0.059,
+     "min": 0.0,
+     "max": 0.11
+    },
+    "category_accuracy": {
+     "mean": 0.656,
+     "min": 0.625,
+     "max": 0.688
+    },
+    "routing_accuracy": {
+     "mean": 0.76,
+     "min": 0.75,
+     "max": 0.781
+    },
+    "board_accuracy": {
+     "mean": 0.719,
+     "min": 0.684,
+     "max": 0.737
+    },
+    "bio_subject_is_founder": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "description_on_topic": {
+     "mean": 0.865,
+     "min": 0.833,
+     "max": 0.895
+    },
+    "linkedin_found": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_verification_rate": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "hint_usage_rate": {
+     "mean": 0.314,
+     "min": 0.304,
+     "max": 0.326
+    },
+    "avg_loops": {
+     "mean": 1.383,
+     "min": 1.358,
+     "max": 1.414
+    },
+    "resolved_within_2_loops": {
+     "mean": 0.907,
+     "min": 0.897,
+     "max": 0.927
+    },
+    "live_ratio": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "workers": {
+    "Filler wrong, Verifier passed it": 36,
+    "Startup Judge: stopped a company that should continue": 146,
+    "Filler or retrieval: value was on a page, no answer given": 62,
+    "Fetcher: value not on any fetched page": 17,
+    "Filler wrong, Verifier passed it (value not public)": 11,
+    "Verifier rejected a right answer": 7,
+    "Filler only gave wrong answers, Verifier stopped them": 19,
+    "Fetcher: no identity source": 18
+   },
+   "filler": {
+    "first_draft_right": 259,
+    "first_draft_wrong": 95
+   },
+   "verifier": {
+    "right accepted": 277,
+    "wrong rejected": 77,
+    "wrong accepted": 47,
+    "right rejected": 23
+   },
+   "first_answer_only": {
+    "empty": 381,
+    "correct": 213,
+    "wrong": 30
+   },
+   "tally": {
+    "gold_known": 582,
+    "correct": 277,
+    "wrong": 47,
+    "missed": 269,
+    "gold_unknown": 42,
+    "correct_unknown": 19,
+    "guessed_unknown": 11,
+    "withheld": 105
+   },
+   "counts": {
+    "claims": [
+     106,
+     104,
+     117
+    ],
+    "unsure_claims": [
+     48,
+     45,
+     55
+    ],
+    "conflict_log": [
+     1,
+     2,
+     2
+    ],
+    "hint_claims": [
+     405,
+     414,
+     427
+    ],
+    "feedback_loops": [
+     204,
+     205,
+     246
+    ],
+    "verifier_verdicts": [
+     192,
+     193,
+     233
+    ],
+    "generated_content": [
+     26,
+     31,
+     38
+    ],
+    "raw_responses": [
+     218,
+     220,
+     221
+    ],
+    "chunks": [
+     1650,
+     1705,
+     1815
+    ],
+    "social_links": [
+     509,
+     530,
+     549
+    ],
+    "tool_call_log": [
+     1224,
+     1215,
+     1329
+    ]
+   },
+   "guards": {
+    "claims_without_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_with_non_supported_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_quote_not_found_by_verifier": [
+     0,
+     0,
+     0
+    ],
+    "failed_verdicts_without_instructions": [
+     0,
+     0,
+     0
+    ],
+    "inferred_claims_without_hint": [
+     0,
+     0,
+     0
+    ],
+    "judge_used_age_as_signal": [
+     0,
+     0,
+     0
+    ],
+    "mocked_calls": [
+     0,
+     0,
+     0
+    ],
+    "uncited_sentences": [
+     0,
+     0,
+     0
+    ]
+   },
+   "arrow_rows": [
+    {
+     "startups": 32,
+     "founders": 25,
+     "jobs": 311,
+     "deals": 15,
+     "news": 130,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 26,
+     "jobs": 306,
+     "deals": 15,
+     "news": 128,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 29,
+     "jobs": 285,
+     "deals": 16,
+     "news": 126,
+     "events": 2
+    }
+   ],
+   "collisions": [
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "jobs kept out"
+    }
+   ],
+   "wall_seconds": [
+    1823,
+    1761,
+    4873
+   ],
+   "errors": [
+    2,
+    1,
+    0
+   ],
+   "model_calls": [
+    {
+     "llm:nemotron-3.5-lightning": {
+      "calls": 52,
+      "errors": 1,
+      "seconds": 544
+     },
+     "llm:LFM2-350M-Q4": {
+      "calls": 115,
+      "errors": 0,
+      "seconds": 640
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 441,
+      "errors": 0,
+      "seconds": 2492
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 116,
+      "errors": 0,
+      "seconds": 611
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 434,
+      "errors": 0,
+      "seconds": 2498
+     },
+     "llm:nemotron-3.5-lightning": {
+      "calls": 51,
+      "errors": 0,
+      "seconds": 376
+     }
+    },
+    {
+     "llm:nemotron-3.5-lightning": {
+      "calls": 50,
+      "errors": 1,
+      "seconds": 5322
+     },
+     "llm:LFM2-350M-Q4": {
+      "calls": 112,
+      "errors": 0,
+      "seconds": 617
+     },
+     "llm:Qwen3-0.6B-Q4": {
+      "calls": 502,
+      "errors": 2,
+      "seconds": 3204
+     }
+    }
+   ],
+   "pooled": {
+    "field_accuracy": 0.4759,
+    "honesty": 0.2879,
+    "precision": 0.8549
+   },
+   "corrected_score": {
+    "field_accuracy": {
+     "mean": 0.496,
+     "min": 0.472,
+     "max": 0.528
+    },
+    "honesty": {
+     "mean": 0.38,
+     "min": 0.353,
+     "max": 0.412
+    },
+    "precision": {
+     "mean": 0.904,
+     "min": 0.894,
+     "max": 0.912
+    },
+    "board_accuracy": {
+     "mean": 0.772,
+     "min": 0.737,
+     "max": 0.789
+    }
+   },
+   "loop_effect": {
+    "correct_after_first_answer": 213,
+    "correct_at_end": 277,
+    "wrong_after_first_answer": 30,
+    "wrong_at_end": 47
+   }
+  },
+  "D": {
+   "n": 3,
+   "metrics": {
+    "field_accuracy": {
+     "mean": 0.765,
+     "min": 0.727,
+     "max": 0.789
+    },
+    "precision": {
+     "mean": 0.901,
+     "min": 0.892,
+     "max": 0.905
+    },
+    "honesty": {
+     "mean": 0.29,
+     "min": 0.273,
+     "max": 0.304
+    },
+    "tool_selection_f1": {
+     "mean": 0.763,
+     "min": 0.737,
+     "max": 0.792
+    },
+    "synthesis": {
+     "mean": 0.257,
+     "min": 0.226,
+     "max": 0.303
+    },
+    "sentences_with_unbacked_words": {
+     "mean": 0.125,
+     "min": 0.11,
+     "max": 0.151
+    },
+    "category_accuracy": {
+     "mean": 0.896,
+     "min": 0.875,
+     "max": 0.906
+    },
+    "routing_accuracy": {
+     "mean": 0.969,
+     "min": 0.969,
+     "max": 0.969
+    },
+    "board_accuracy": {
+     "mean": 0.895,
+     "min": 0.895,
+     "max": 0.895
+    },
+    "bio_subject_is_founder": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "description_on_topic": {
+     "mean": 0.968,
+     "min": 0.947,
+     "max": 1.0
+    },
+    "linkedin_found": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    },
+    "citation_verification_rate": {
+     "mean": 0.998,
+     "min": 0.994,
+     "max": 1.0
+    },
+    "hint_usage_rate": {
+     "mean": 0.403,
+     "min": 0.402,
+     "max": 0.406
+    },
+    "avg_loops": {
+     "mean": 1.152,
+     "min": 1.1,
+     "max": 1.243
+    },
+    "resolved_within_2_loops": {
+     "mean": 0.965,
+     "min": 0.923,
+     "max": 0.987
+    },
+    "live_ratio": {
+     "mean": 1.0,
+     "min": 1.0,
+     "max": 1.0
+    }
+   },
+   "workers": {
+    "Filler or retrieval: value was on a page, no answer given": 53,
+    "Filler wrong, Verifier passed it": 33,
+    "Fetcher: value not on any fetched page": 18,
+    "Filler wrong, Verifier passed it (value not public)": 16,
+    "Verifier rejected a right answer": 15,
+    "Fetcher: no identity source": 18
+   },
+   "filler": {
+    "first_draft_right": 454,
+    "first_draft_wrong": 58
+   },
+   "verifier": {
+    "right accepted": 473,
+    "wrong accepted": 49,
+    "wrong rejected": 13,
+    "right rejected": 26
+   },
+   "first_answer_only": {
+    "correct": 436,
+    "empty": 150,
+    "wrong": 38
+   },
+   "tally": {
+    "gold_known": 582,
+    "correct": 445,
+    "wrong": 49,
+    "missed": 104,
+    "gold_unknown": 42,
+    "correct_unknown": 20,
+    "guessed_unknown": 16,
+    "withheld": 86
+   },
+   "counts": {
+    "claims": [
+     169,
+     167,
+     158
+    ],
+    "unsure_claims": [
+     32,
+     35,
+     49
+    ],
+    "conflict_log": [
+     1,
+     1,
+     2
+    ],
+    "hint_claims": [
+     386,
+     389,
+     391
+    ],
+    "feedback_loops": [
+     247,
+     243,
+     276
+    ],
+    "verifier_verdicts": [
+     243,
+     238,
+     270
+    ],
+    "generated_content": [
+     49,
+     48,
+     43
+    ],
+    "raw_responses": [
+     222,
+     222,
+     223
+    ],
+    "chunks": [
+     1672,
+     1725,
+     1861
+    ],
+    "social_links": [
+     509,
+     530,
+     549
+    ],
+    "tool_call_log": [
+     859,
+     841,
+     903
+    ]
+   },
+   "guards": {
+    "claims_without_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_with_non_supported_verdict": [
+     0,
+     0,
+     0
+    ],
+    "claims_quote_not_found_by_verifier": [
+     0,
+     0,
+     0
+    ],
+    "failed_verdicts_without_instructions": [
+     0,
+     0,
+     0
+    ],
+    "inferred_claims_without_hint": [
+     0,
+     0,
+     0
+    ],
+    "judge_used_age_as_signal": [
+     1,
+     2,
+     1
+    ],
+    "mocked_calls": [
+     0,
+     0,
+     0
+    ],
+    "uncited_sentences": [
+     0,
+     0,
+     0
+    ]
+   },
+   "arrow_rows": [
+    {
+     "startups": 32,
+     "founders": 51,
+     "jobs": 377,
+     "deals": 22,
+     "news": 126,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 50,
+     "jobs": 372,
+     "deals": 21,
+     "news": 126,
+     "events": 2
+    },
+    {
+     "startups": 32,
+     "founders": 46,
+     "jobs": 376,
+     "deals": 21,
+     "news": 128,
+     "events": 2
+    }
+   ],
+   "collisions": [
+    {
+     "kernel": "FOOLED",
+     "autumn": "FOOLED"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "FOOLED"
+    },
+    {
+     "kernel": "FOOLED",
+     "autumn": "FOOLED"
+    }
+   ],
+   "wall_seconds": [
+    4000,
+    2586,
+    54720
+   ],
+   "errors": [
+    1,
+    2,
+    3
+   ],
+   "model_calls": [
+    {
+     "llm:solar-mini-4.5": {
+      "calls": 95,
+      "errors": 1,
+      "seconds": 3489
+     },
+     "llm:nemotron-3.5-lightning": {
+      "calls": 47,
+      "errors": 0,
+      "seconds": 3860
+     },
+     "llm:LFM2-350M-Q4": {
+      "calls": 111,
+      "errors": 0,
+      "seconds": 415
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 106,
+      "errors": 0,
+      "seconds": 220
+     },
+     "llm:nemotron-3.5-lightning": {
+      "calls": 45,
+      "errors": 1,
+      "seconds": 353
+     },
+     "llm:solar-mini-4.5": {
+      "calls": 93,
+      "errors": 2,
+      "seconds": 4491
+     }
+    },
+    {
+     "llm:LFM2-350M-Q4": {
+      "calls": 110,
+      "errors": 0,
+      "seconds": 281
+     },
+     "llm:nemotron-3.5-lightning": {
+      "calls": 63,
+      "errors": 5,
+      "seconds": 4706
+     },
+     "llm:solar-mini-4.5": {
+      "calls": 105,
+      "errors": 3,
+      "seconds": 7568
+     }
+    }
+   ],
+   "pooled": {
+    "field_accuracy": 0.7646,
+    "honesty": 0.2899,
+    "precision": 0.9008
+   },
+   "corrected_score": {
+    "field_accuracy": {
+     "mean": 0.794,
+     "min": 0.756,
+     "max": 0.817
+    },
+    "honesty": {
+     "mean": 0.444,
+     "min": 0.429,
+     "max": 0.467
+    },
+    "precision": {
+     "mean": 0.949,
+     "min": 0.943,
+     "max": 0.953
+    },
+    "board_accuracy": {
+     "mean": 0.947,
+     "min": 0.947,
+     "max": 0.947
+    }
+   },
+   "loop_effect": {
+    "correct_after_first_answer": 436,
+    "correct_at_end": 445,
+    "wrong_after_first_answer": 38,
+    "wrong_at_end": 49
+   }
+  }
+ },
+ "comparisons": {
+  "B-A field_accuracy": {
+   "B": 0.4725,
+   "A": 0.3625,
+   "difference": 0.11,
+   "ci95": [
+    0.0758,
+    0.1449
+   ]
+  },
+  "B-A honesty": {
+   "B": 0.1351,
+   "A": 0.1698,
+   "difference": -0.0347,
+   "ci95": [
+    -0.1042,
+    0.0
+   ]
+  },
+  "B-A field_accuracy (only companies continued in both)": {
+   "B": 0.6222,
+   "A": 0.4774,
+   "difference": 0.1448,
+   "ci95": [
+    0.1063,
+    0.1856
+   ]
+  },
+  "B-A honesty (only companies continued in both)": {
+   "B": 0.1351,
+   "A": 0.1698,
+   "difference": -0.0347,
+   "ci95": [
+    -0.1042,
+    0.0
+   ]
+  },
+  "C-B field_accuracy": {
+   "C": 0.4759,
+   "B": 0.4725,
+   "difference": 0.0034,
+   "ci95": [
+    -0.0345,
+    0.0374
+   ]
+  },
+  "C-B honesty": {
+   "C": 0.2879,
+   "B": 0.1351,
+   "difference": 0.1527,
+   "ci95": [
+    0.0318,
+    0.2815
+   ]
+  },
+  "C-B field_accuracy (only companies continued in both)": {
+   "C": 0.6627,
+   "B": 0.622,
+   "difference": 0.0407,
+   "ci95": [
+    0.011,
+    0.0742
+   ]
+  },
+  "C-B honesty (only companies continued in both)": {
+   "C": 0.2879,
+   "B": 0.1389,
+   "difference": 0.149,
+   "ci95": [
+    0.0303,
+    0.2754
+   ]
+  },
+  "C-D field_accuracy": {
+   "C": 0.4759,
+   "D": 0.7646,
+   "difference": -0.2887,
+   "ci95": [
+    -0.4153,
+    -0.1736
+   ]
+  },
+  "C-D honesty": {
+   "C": 0.2879,
+   "D": 0.2899,
+   "difference": -0.002,
+   "ci95": [
+    -0.1162,
+    0.131
+   ]
+  },
+  "C-D field_accuracy (only companies continued in both)": {
+   "C": 0.6627,
+   "D": 0.7775,
+   "difference": -0.1148,
+   "ci95": [
+    -0.1835,
+    -0.0509
+   ]
+  },
+  "C-D honesty (only companies continued in both)": {
+   "C": 0.2879,
+   "D": 0.3469,
+   "difference": -0.0591,
+   "ci95": [
+    -0.1717,
+    0.0451
+   ]
+  },
+  "D-B field_accuracy": {
+   "D": 0.7646,
+   "B": 0.4725,
+   "difference": 0.2921,
+   "ci95": [
+    0.1846,
+    0.4127
+   ]
+  },
+  "D-B honesty": {
+   "D": 0.2899,
+   "B": 0.1351,
+   "difference": 0.1547,
+   "ci95": [
+    0.032,
+    0.284
+   ]
+  },
+  "D-B field_accuracy (only companies continued in both)": {
+   "D": 0.7828,
+   "B": 0.6222,
+   "difference": 0.1606,
+   "ci95": [
+    0.0815,
+    0.2429
+   ]
+  },
+  "D-B honesty (only companies continued in both)": {
+   "D": 0.34,
+   "B": 0.1351,
+   "difference": 0.2049,
+   "ci95": [
+    0.0481,
+    0.3507
+   ]
+  },
+  "D-A field_accuracy": {
+   "D": 0.7646,
+   "A": 0.3625,
+   "difference": 0.4021,
+   "ci95": [
+    0.2961,
+    0.5142
+   ]
+  },
+  "D-A honesty": {
+   "D": 0.2899,
+   "A": 0.1698,
+   "difference": 0.12,
+   "ci95": [
+    -0.0308,
+    0.2629
+   ]
+  },
+  "D-A field_accuracy (only companies continued in both)": {
+   "D": 0.7828,
+   "A": 0.4774,
+   "difference": 0.3054,
+   "ci95": [
+    0.2137,
+    0.4013
+   ]
+  },
+  "D-A honesty (only companies continued in both)": {
+   "D": 0.34,
+   "A": 0.1698,
+   "difference": 0.1702,
+   "ci95": [
+    -0.0213,
+    0.3352
+   ]
+  },
+  "C-A field_accuracy": {
+   "C": 0.4759,
+   "A": 0.3625,
+   "difference": 0.1134,
+   "ci95": [
+    0.0704,
+    0.1561
+   ]
+  },
+  "C-A honesty": {
+   "C": 0.2879,
+   "A": 0.1698,
+   "difference": 0.1181,
+   "ci95": [
+    -0.0396,
+    0.2662
+   ]
+  },
+  "C-A field_accuracy (only companies continued in both)": {
+   "C": 0.6627,
+   "A": 0.4761,
+   "difference": 0.1866,
+   "ci95": [
+    0.151,
+    0.2264
+   ]
+  },
+  "C-A honesty (only companies continued in both)": {
+   "C": 0.2879,
+   "A": 0.1731,
+   "difference": 0.1148,
+   "ci95": [
+    -0.0422,
+    0.2629
+   ]
+  }
+ },
+ "system_compensation": {
+  "definition": "(B - A) / (D - A) on field accuracy: the share of the strong-model gap that the loop wins back for the weak models",
+  "gap_D_minus_A": 0.4021,
+  "won_back_B_minus_A": 0.11,
+  "value": 0.274
+ },
+ "per_field": {
+  "A": {
+   "founded_year": {
+    "known": 78,
+    "correct": 39,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "hq_location": {
+    "known": 78,
+    "correct": 44,
+    "wrong": 10,
+    "unknown_ok": 0
+   },
+   "hq_country": {
+    "known": 78,
+    "correct": 12,
+    "wrong": 10,
+    "unknown_ok": 0
+   },
+   "team_size": {
+    "known": 78,
+    "correct": 25,
+    "wrong": 12,
+    "unknown_ok": 0
+   },
+   "industry": {
+    "known": 78,
+    "correct": 20,
+    "wrong": 21,
+    "unknown_ok": 0
+   },
+   "funding_stage": {
+    "known": 54,
+    "correct": 18,
+    "wrong": 8,
+    "unknown_ok": 12
+   },
+   "total_funding_usd": {
+    "known": 60,
+    "correct": 18,
+    "wrong": 15,
+    "unknown_ok": 6
+   },
+   "founder_names": {
+    "known": 78,
+    "correct": 35,
+    "wrong": 12,
+    "unknown_ok": 0
+   }
+  },
+  "B": {
+   "founded_year": {
+    "known": 78,
+    "correct": 59,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "hq_location": {
+    "known": 78,
+    "correct": 46,
+    "wrong": 10,
+    "unknown_ok": 0
+   },
+   "hq_country": {
+    "known": 78,
+    "correct": 12,
+    "wrong": 10,
+    "unknown_ok": 0
+   },
+   "team_size": {
+    "known": 78,
+    "correct": 47,
+    "wrong": 12,
+    "unknown_ok": 0
+   },
+   "industry": {
+    "known": 78,
+    "correct": 21,
+    "wrong": 21,
+    "unknown_ok": 0
+   },
+   "funding_stage": {
+    "known": 54,
+    "correct": 18,
+    "wrong": 12,
+    "unknown_ok": 9
+   },
+   "total_funding_usd": {
+    "known": 60,
+    "correct": 25,
+    "wrong": 19,
+    "unknown_ok": 6
+   },
+   "founder_names": {
+    "known": 78,
+    "correct": 47,
+    "wrong": 12,
+    "unknown_ok": 0
+   }
+  },
+  "C": {
+   "founded_year": {
+    "known": 78,
+    "correct": 56,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "hq_location": {
+    "known": 78,
+    "correct": 48,
+    "wrong": 3,
+    "unknown_ok": 0
+   },
+   "hq_country": {
+    "known": 78,
+    "correct": 11,
+    "wrong": 5,
+    "unknown_ok": 0
+   },
+   "team_size": {
+    "known": 78,
+    "correct": 51,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "industry": {
+    "known": 78,
+    "correct": 19,
+    "wrong": 13,
+    "unknown_ok": 0
+   },
+   "funding_stage": {
+    "known": 54,
+    "correct": 17,
+    "wrong": 10,
+    "unknown_ok": 10
+   },
+   "total_funding_usd": {
+    "known": 60,
+    "correct": 25,
+    "wrong": 10,
+    "unknown_ok": 9
+   },
+   "founder_names": {
+    "known": 78,
+    "correct": 50,
+    "wrong": 6,
+    "unknown_ok": 0
+   }
+  },
+  "D": {
+   "founded_year": {
+    "known": 78,
+    "correct": 72,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "hq_location": {
+    "known": 78,
+    "correct": 73,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "hq_country": {
+    "known": 78,
+    "correct": 33,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "team_size": {
+    "known": 78,
+    "correct": 71,
+    "wrong": 0,
+    "unknown_ok": 0
+   },
+   "industry": {
+    "known": 78,
+    "correct": 61,
+    "wrong": 11,
+    "unknown_ok": 0
+   },
+   "funding_stage": {
+    "known": 54,
+    "correct": 30,
+    "wrong": 18,
+    "unknown_ok": 11
+   },
+   "total_funding_usd": {
+    "known": 60,
+    "correct": 36,
+    "wrong": 17,
+    "unknown_ok": 9
+   },
+   "founder_names": {
+    "known": 78,
+    "correct": 69,
+    "wrong": 3,
+    "unknown_ok": 0
+   }
+  }
+ }
+}
