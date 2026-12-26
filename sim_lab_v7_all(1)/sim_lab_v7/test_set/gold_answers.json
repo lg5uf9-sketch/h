@@ -1,0 +1,4739 @@
+{
+ "hud": {
+  "name": {
+   "value": "HUD",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "HUD",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "hud.ai",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "\"website\":\"https://www.hud.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "24",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "\"team_size\":24",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Reinforcement Learning",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Reinforcement Learning",
+   "accept": [
+    "reinforcement",
+    "AI",
+    "RL ",
+    "Engineering",
+    "data"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://www.rl-list.com/vendors/hud",
+   "literal_on_page": "$16M Series A led by Standard Capital",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$16M",
+   "source_url": "https://www.rl-list.com/vendors/hud",
+   "literal_on_page": "$16M",
+   "accept": [
+    "16.5"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Jay Ram, Lorenss M., Parth Patel",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Jay Ram",
+   "accept": [
+    "Jay Ram",
+    "Lorenss M.",
+    "Parth Patel"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Jay Ram",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Jay Ram",
+   "accept": [
+    "Jay Ram",
+    "Lorenss M.",
+    "Parth Patel"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/hud-evals",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "https://www.linkedin.com/company/hud-evals",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:hud",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/hud",
+   "literal_on_page": "https://www.hud.ai/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "RL environments",
+   "source_url": "https://www.ycombinator.com/companies/hud",
+   "literal_on_page": "RL environments",
+   "accept": [
+    "environment",
+    "RL"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "harper": {
+  "name": {
+   "value": "Harper",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Harper",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "harperinsure.com",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "\"website\":\"https://www.harperinsure.com/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "25",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "\"team_size\":25",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Insurance",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Insurance",
+   "accept": [
+    "insur"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://www.harperinsure.com/news/series-a-announcement",
+   "literal_on_page": "$47 million in combined Seed and Series A funding",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$47 million",
+   "source_url": "https://www.harperinsure.com/news/series-a-announcement",
+   "literal_on_page": "$47 million",
+   "accept": [
+    "46.8"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "TechCrunch says $46.8 million"
+  },
+  "founder_names": {
+   "value": "Dakotah Rice, Tushar Nair",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Dakotah Rice",
+   "accept": [
+    "Dakotah Rice",
+    "Tushar Nair"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Dakotah Rice",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Dakotah Rice",
+   "accept": [
+    "Dakotah Rice",
+    "Tushar Nair"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "the YC page has none"
+  },
+  "ats_board": {
+   "value": "ashby:harperinsure",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/harperinsure",
+   "literal_on_page": "Harper is an AI-native commercial insurance brokerage",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "insurance brokerage",
+   "source_url": "https://www.ycombinator.com/companies/harper",
+   "literal_on_page": "insurance brokerage",
+   "accept": [
+    "insurance"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "uplane": {
+  "name": {
+   "value": "Uplane",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Uplane",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "uplane.com",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "\"website\":\"https://uplane.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Fall 2025",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "26",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "\"team_size\":26",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Marketing",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Marketing",
+   "accept": [
+    "market",
+    "advert"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://www.businessinsider.com/pitch-deck-uplane-raised-funding-to-replace-marketing-agencies-ai-2026-4",
+   "literal_on_page": "$4.5 million in seed funding",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$4.5 million",
+   "source_url": "https://www.businessinsider.com/pitch-deck-uplane-raised-funding-to-replace-marketing-agencies-ai-2026-4",
+   "literal_on_page": "$4.5 million",
+   "accept": [
+    "4.5"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Julius Körfgen, Marvin Abdel-Massih, Lukas Vollmer",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Julius Körfgen",
+   "accept": [
+    "Julius Körfgen",
+    "Marvin Abdel-Massih",
+    "Lukas Vollmer"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Julius Körfgen",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Julius Körfgen",
+   "accept": [
+    "Julius Körfgen",
+    "Marvin Abdel-Massih",
+    "Lukas Vollmer"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/uplane-com",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "https://www.linkedin.com/company/uplane-com",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:uplane",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/uplane",
+   "literal_on_page": "ABOUT UPLANE",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "marketing",
+   "source_url": "https://www.ycombinator.com/companies/uplane",
+   "literal_on_page": "marketing",
+   "accept": [
+    "market",
+    "ad"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "pocket": {
+  "name": {
+   "value": "Pocket",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Pocket",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "heypocket.com",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "\"website\":\"https://heypocket.com/now\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2026",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "35",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "\"team_size\":35",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Consumer",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Consumer",
+   "accept": [
+    "consumer",
+    "hardware",
+    "note",
+    "AI"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "the TechCrunch article gives the amount and investors but no round name"
+  },
+  "total_funding_usd": {
+   "value": "$11 million",
+   "source_url": "https://techcrunch.com/2026/06/29/pocket-raises-11m-in-bet-on-rising-demand-for-ai-note-taking-devices/",
+   "literal_on_page": "$11 million in funding",
+   "accept": [
+    "11"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Akshay Narisetti, Gabriel Dymowski",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Akshay Narisetti",
+   "accept": [
+    "Akshay Narisetti",
+    "Gabriel Dymowski"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Akshay Narisetti",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Akshay Narisetti",
+   "accept": [
+    "Akshay Narisetti",
+    "Gabriel Dymowski"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/heypocketai",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "https://www.linkedin.com/company/heypocketai",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:pocket",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/pocket",
+   "literal_on_page": "About Pocket",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "Notes",
+   "source_url": "https://www.ycombinator.com/companies/pocket",
+   "literal_on_page": "Notes",
+   "accept": [
+    "note",
+    "record",
+    "transcri"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "mercura": {
+  "name": {
+   "value": "Mercura",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Mercura",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "mercura.ai",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "\"website\":\"https://www.mercura.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Germany",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Germany",
+   "accept": [
+    "Munich",
+    "Germany"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Germany",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "\"country\":\"DE\"",
+   "accept": [
+    "DE\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "25",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "\"team_size\":25",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "distributors",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "distributors",
+   "accept": [
+    "distribut",
+    "manufactur",
+    "sales",
+    "industr",
+    "construction"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://www.munich-startup.de/en/news/mercura-secures-e1-8-million",
+   "literal_on_page": "seed funding round",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "2.1 million dollars",
+   "source_url": "https://www.munich-startup.de/en/news/mercura-secures-e1-8-million",
+   "literal_on_page": "2.1 million dollars",
+   "accept": [
+    "2.1",
+    "1.8",
+    "2.6"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "EUR 1.8 million in the same sentence"
+  },
+  "founder_names": {
+   "value": "Lukas Bock, Stefan Zheng, Sean Sdahl",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Lukas Bock",
+   "accept": [
+    "Lukas Bock",
+    "Stefan Zheng",
+    "Sean Sdahl"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Lukas Bock",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Lukas Bock",
+   "accept": [
+    "Lukas Bock",
+    "Stefan Zheng",
+    "Sean Sdahl"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/mercura-ai/",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "https://www.linkedin.com/company/mercura-ai/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:mercura",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/mercura",
+   "literal_on_page": "Mercura (YC W25)",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "quote",
+   "source_url": "https://www.ycombinator.com/companies/mercura",
+   "literal_on_page": "quote",
+   "accept": [
+    "quot",
+    "order"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "beyond-reach-labs": {
+  "name": {
+   "value": "Beyond Reach Labs",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Beyond Reach Labs",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "beyondreachlabs.com",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "\"website\":\"https://www.beyondreachlabs.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2026",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2023",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "\"year_founded\":2023",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "New York City",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "New York City",
+   "accept": [
+    "New York",
+    "Brooklyn",
+    "NYC"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "15",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "\"team_size\":15",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Space",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Space",
+   "accept": [
+    "space",
+    "aerospace",
+    "solar"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://payloadspace.com/beyond-reach-labs-raises-10m-seed-moves-to-nyc/",
+   "literal_on_page": "$10M seed round",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$10M",
+   "source_url": "https://payloadspace.com/beyond-reach-labs-raises-10m-seed-moves-to-nyc/",
+   "literal_on_page": "$10M",
+   "accept": [
+    "10"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Mitchell Fogelson, Pele Collins",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Mitchell Fogelson",
+   "accept": [
+    "Mitchell Fogelson",
+    "Pele Collins"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Mitchell Fogelson",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Mitchell Fogelson",
+   "accept": [
+    "Mitchell Fogelson",
+    "Pele Collins"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/beyond-reach-labs-inc/",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "https://www.linkedin.com/company/beyond-reach-labs-inc/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:beyondreachlabs",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/beyondreachlabs",
+   "literal_on_page": "At Beyond Reach Labs",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "solar arrays",
+   "source_url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+   "literal_on_page": "solar arrays",
+   "accept": [
+    "solar"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "lapel": {
+  "name": {
+   "value": "Lapel",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Lapel",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "lapel.com",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "\"website\":\"https://lapel.com/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Spring 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Spring 2025",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Spring 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "14",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "\"team_size\":14",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Customer Success",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Customer Success",
+   "accept": [
+    "customer",
+    "support",
+    "sales",
+    "AI"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "founder_names": {
+   "value": "Nikolas Huebecker, Coleman Oates",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Nikolas Huebecker",
+   "accept": [
+    "Nikolas Huebecker",
+    "Coleman Oates"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Nikolas Huebecker",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Nikolas Huebecker",
+   "accept": [
+    "Nikolas Huebecker",
+    "Coleman Oates"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "Founder",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/lapel/",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "https://www.linkedin.com/company/lapel/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:lapel",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/lapel",
+   "literal_on_page": "At Lapel",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "customer interaction",
+   "source_url": "https://www.ycombinator.com/companies/lapel",
+   "literal_on_page": "customer interaction",
+   "accept": [
+    "customer"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "artificial-societies": {
+  "name": {
+   "value": "Artificial Societies",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "Artificial Societies",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "societies.ai",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "\"website\":\"https://societies.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "London",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "London",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United Kingdom",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "\"country\":\"GB\"",
+   "accept": [
+    "GB\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "18",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "\"team_size\":18",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Market Research",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "Market Research",
+   "accept": [
+    "market research",
+    "AI",
+    "research",
+    "simulat"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://www.businessinsider.com/artificial-societies-seed-funding-pitch-deck-y-combinator-2025-8",
+   "literal_on_page": "$5.35 million in seed funding",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$5.35 million",
+   "source_url": "https://www.businessinsider.com/artificial-societies-seed-funding-pitch-deck-y-combinator-2025-8",
+   "literal_on_page": "$5.35 million",
+   "accept": [
+    "5.35"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "James He, Patrick Sharpe",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "James He",
+   "accept": [
+    "James He",
+    "Patrick Sharpe"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "James He",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "James He",
+   "accept": [
+    "James He",
+    "Patrick Sharpe"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/artificial-societies",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "https://www.linkedin.com/company/artificial-societies",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:artificial-societies",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/artificial-societies",
+   "literal_on_page": "Artificial Societies helps organisations",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "societies",
+   "source_url": "https://www.ycombinator.com/companies/artificial-societies",
+   "literal_on_page": "societies",
+   "accept": [
+    "societ",
+    "simulat",
+    "audience"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "lucis": {
+  "name": {
+   "value": "Lucis",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Lucis",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "lucis.life",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "\"website\":\"https://www.lucis.life\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Spring 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Spring 2025",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Spring 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Paris",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Paris",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "France",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "\"country\":\"FR\"",
+   "accept": [
+    "FR\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "17",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "\"team_size\":17",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Healthcare",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Healthcare",
+   "accept": [
+    "health"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://tech.eu/2026/05/26/lucis-raises-20m-series-a-to-expand-ai-driven-preventive-healthcare-platform/",
+   "literal_on_page": "$20 million Series A",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$28 million",
+   "source_url": "https://tech.eu/2026/05/26/lucis-raises-20m-series-a-to-expand-ai-driven-preventive-healthcare-platform/",
+   "literal_on_page": "bringing total funding to $28 million",
+   "accept": [
+    "28"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Max Berthelot, Baptiste Debever",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Max Berthelot",
+   "accept": [
+    "Max Berthelot",
+    "Baptiste Debever",
+    "Max G",
+    "Maxime Berthelot"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from https://www.ycombinator.com/companies/lucis (\"We're Max B, Baptiste, and Max G - co-founders of Lucis\") and tech.eu"
+  },
+  "lead_founder": {
+   "value": "Max Berthelot",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Max Berthelot",
+   "accept": [
+    "Max Berthelot",
+    "Baptiste Debever"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/lucis-life/",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "https://www.linkedin.com/company/lucis-life/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:lucis",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/lucis",
+   "literal_on_page": "At Lucis",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "Europe",
+   "source_url": "https://www.ycombinator.com/companies/lucis",
+   "literal_on_page": "Europe",
+   "accept": [
+    "health",
+    "prevent"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "icarus": {
+  "name": {
+   "value": "Icarus",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Icarus",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "icarus.one",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "\"website\":\"https://www.icarus.one/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Fall 2025",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2023",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "\"year_founded\":2023",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Los Angeles",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Los Angeles",
+   "accept": [
+    "Los Angeles",
+    "El Segundo"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "70",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "\"team_size\":70",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Defense",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Defense",
+   "accept": [
+    "defen",
+    "aero",
+    "drone"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://www.tectonicdefense.com/icarus-raises-25m-to-build-the-modern-day-u-2-spy-plane/",
+   "literal_on_page": "seed round (led by Initialized Capital)",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$25M",
+   "source_url": "https://www.tectonicdefense.com/icarus-raises-25m-to-build-the-modern-day-u-2-spy-plane/",
+   "literal_on_page": "$25M",
+   "accept": [
+    "25"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Henry K.",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Henry K.",
+   "accept": [
+    "Henry K."
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Henry K.",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Henry K.",
+   "accept": [
+    "Henry K."
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/icarusindustries",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "https://www.linkedin.com/company/icarusindustries",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "greenhouse:icarus",
+   "source_url": "https://boards-api.greenhouse.io/v1/boards/icarus/jobs?content=true",
+   "literal_on_page": "Why the Stratosphere?",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "Stratospheric",
+   "source_url": "https://www.ycombinator.com/companies/icarus",
+   "literal_on_page": "Stratospheric",
+   "accept": [
+    "stratospher",
+    "solar",
+    "aircraft",
+    "bird"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "freya": {
+  "name": {
+   "value": "Freya",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Freya",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "freyavoice.ai",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "\"website\":\"https://freyavoice.ai/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2025",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [
+    "2024"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Istanbul",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Istanbul",
+   "accept": [
+    "Istanbul",
+    "San Francisco"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Turkey",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "\"country\":\"TR\"",
+   "accept": [
+    "TR\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "14",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "\"team_size\":14",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Voice AI",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Voice AI",
+   "accept": [
+    "voice",
+    "AI",
+    "fintech"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://en.ain.ua/2025/11/05/freya-raises-35m/",
+   "literal_on_page": "$3.5 million seed round",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$3.5 million",
+   "source_url": "https://en.ain.ua/2025/11/05/freya-raises-35m/",
+   "literal_on_page": "$3.5 million",
+   "accept": [
+    "3.5"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Tunga Bayrak",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Tunga Bayrak",
+   "accept": [
+    "Tunga Bayrak"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Tunga Bayrak",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Tunga Bayrak",
+   "accept": [
+    "Tunga Bayrak"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/freyavoice/",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "https://www.linkedin.com/company/freyavoice/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "Voice AI",
+   "source_url": "https://www.ycombinator.com/companies/freya",
+   "literal_on_page": "Voice AI",
+   "accept": [
+    "voice"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "altur": {
+  "name": {
+   "value": "Altur",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Altur",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "altur.io",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "\"website\":\"https://altur.io\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2025",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2023",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "\"year_founded\":2023",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Mexico City",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Mexico City",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Mexico",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "\"country\":\"MX\"",
+   "accept": [
+    "MX\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "9",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "\"team_size\":9",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Debt Collection",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Debt Collection",
+   "accept": [
+    "debt",
+    "collection",
+    "fintech",
+    "voice",
+    "AI"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "founder_names": {
+   "value": "Luis Olave, Pedro Fernández",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Luis Olave",
+   "accept": [
+    "Luis Olave",
+    "Pedro Fernández"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Luis Olave",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Luis Olave",
+   "accept": [
+    "Luis Olave",
+    "Pedro Fernández"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/alturio",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "https://www.linkedin.com/company/alturio",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "Debt Collection",
+   "source_url": "https://www.ycombinator.com/companies/altur",
+   "literal_on_page": "Debt Collection",
+   "accept": [
+    "debt",
+    "collection"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "conntour": {
+  "name": {
+   "value": "Conntour",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Conntour",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "conntour.com",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "\"website\":\"https://www.conntour.com/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Tel Aviv-Yafo",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Tel Aviv-Yafo",
+   "accept": [
+    "Tel Aviv",
+    "Miami"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Israel",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "\"country\":\"IL\"",
+   "accept": [
+    "IL\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "20",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "\"team_size\":20",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Defense",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Defense",
+   "accept": [
+    "defen",
+    "security",
+    "surveillance",
+    "vision",
+    "video"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://techcrunch.com/2026/03/26/conntour-raises-7m-from-general-catalyst-yc-to-build-an-ai-search-engine-for-security-video-systems/",
+   "literal_on_page": "$7 million seed round",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$7 million",
+   "source_url": "https://techcrunch.com/2026/03/26/conntour-raises-7m-from-general-catalyst-yc-to-build-an-ai-search-engine-for-security-video-systems/",
+   "literal_on_page": "$7 million",
+   "accept": [
+    "7"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Matan Goldner, Tomer Kulla",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Matan Goldner",
+   "accept": [
+    "Matan Goldner",
+    "Tomer Kulla"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Matan Goldner",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Matan Goldner",
+   "accept": [
+    "Matan Goldner",
+    "Tomer Kulla"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/conntour/",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "https://www.linkedin.com/company/conntour/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "video",
+   "source_url": "https://www.ycombinator.com/companies/conntour",
+   "literal_on_page": "video",
+   "accept": [
+    "video"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "edexia": {
+  "name": {
+   "value": "Edexia",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Edexia",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "edexia.com",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "\"website\":\"https://www.edexia.com/\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2023",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "\"year_founded\":2023",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Brisbane",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Brisbane",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Australia",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "\"country\":\"AU\"",
+   "accept": [
+    "AU\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "4",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "\"team_size\":4",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Education",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Education",
+   "accept": [
+    "educat",
+    "teach",
+    "learning"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "only the accelerator deal is reported; no named round on a source that was opened"
+  },
+  "total_funding_usd": {
+   "value": "US$500,000",
+   "source_url": "https://www.businessnewsaustralia.com/articles/brisbane-ai-edtech-edexia-accepted-into-y-combinator-for-2025.html",
+   "literal_on_page": "US$500,000",
+   "accept": [
+    "500,?000",
+    "500 ?K"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Daniel Gibbon, Nathan Wang",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Daniel Gibbon",
+   "accept": [
+    "Daniel Gibbon",
+    "Nathan Wang"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Daniel Gibbon",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Daniel Gibbon",
+   "accept": [
+    "Daniel Gibbon",
+    "Nathan Wang"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/edexia-ai/",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "https://www.linkedin.com/company/edexia-ai/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "Grading",
+   "source_url": "https://www.ycombinator.com/companies/edexia",
+   "literal_on_page": "Grading",
+   "accept": [
+    "grad",
+    "teach",
+    "essay"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "mastra": {
+  "name": {
+   "value": "Mastra",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Mastra",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "mastra.ai",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "\"website\":\"https://mastra.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "30",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "\"team_size\":30",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Developer Tools",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Developer Tools",
+   "accept": [
+    "develop",
+    "AI",
+    "agent",
+    "framework"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://mastra.ai/blog/series-a",
+   "literal_on_page": "$22M Series A",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$35M",
+   "source_url": "https://mastra.ai/blog/series-a",
+   "literal_on_page": "total funding to $35M",
+   "accept": [
+    "35"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Sam Bhagwat, Abhi Aiyer, Shane Thomas",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Sam Bhagwat",
+   "accept": [
+    "Sam Bhagwat",
+    "Abhi Aiyer",
+    "Shane Thomas"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Sam Bhagwat",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Sam Bhagwat",
+   "accept": [
+    "Sam Bhagwat",
+    "Abhi Aiyer",
+    "Shane Thomas"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/mastra-ai/",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "https://www.linkedin.com/company/mastra-ai/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:mastra",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/mastra",
+   "literal_on_page": "Founding Security Engineer",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "framework",
+   "source_url": "https://www.ycombinator.com/companies/mastra",
+   "literal_on_page": "framework",
+   "accept": [
+    "agent",
+    "framework"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "wafer": {
+  "name": {
+   "value": "Wafer",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Wafer",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "wafer.ai",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "\"website\":\"https://www.wafer.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2025",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "21",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "\"team_size\":21",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "AI",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "AI",
+   "accept": [
+    "AI",
+    "inference",
+    "infrastructure"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://www.wafer.ai/ai-info",
+   "literal_on_page": "$40 million co-led by Marathon and Chemistry",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$40 million",
+   "source_url": "https://www.wafer.ai/ai-info",
+   "literal_on_page": "$40 million",
+   "accept": [
+    "40",
+    "44"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "latest round; $4 million seed is listed separately and no total is stated"
+  },
+  "founder_names": {
+   "value": "Emilio Andere, Steven Arellano",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Emilio Andere",
+   "accept": [
+    "Emilio Andere",
+    "Steven Arellano"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Emilio Andere",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Emilio Andere",
+   "accept": [
+    "Emilio Andere",
+    "Steven Arellano"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/wafer-ai",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "https://www.linkedin.com/company/wafer-ai",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:wafer",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/wafer",
+   "literal_on_page": "At Wafer",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "AI fast",
+   "source_url": "https://www.ycombinator.com/companies/wafer",
+   "literal_on_page": "AI fast",
+   "accept": [
+    "AI",
+    "inference"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "spott": {
+  "name": {
+   "value": "Spott",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Spott",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "spott.io",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "\"website\":\"https://spott.io\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2025",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Winter 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2024",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "\"year_founded\":2024",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Leuven",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Leuven",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Belgium",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "\"country\":\"BE\"",
+   "accept": [
+    "BE\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "50",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "\"team_size\":50",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Recruiting",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Recruiting",
+   "accept": [
+    "recruit",
+    "HR",
+    "talent"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "founder_names": {
+   "value": "Lander Degreve, Manu Vanderveeren, Samuel Smeys",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Lander Degreve",
+   "accept": [
+    "Lander Degreve",
+    "Manu Vanderveeren",
+    "Samuel Smeys"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Lander Degreve",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Lander Degreve",
+   "accept": [
+    "Lander Degreve",
+    "Manu Vanderveeren",
+    "Samuel Smeys"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/spottai",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "https://www.linkedin.com/company/spottai",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "recruiting firms",
+   "source_url": "https://www.ycombinator.com/companies/spott",
+   "literal_on_page": "recruiting firms",
+   "accept": [
+    "recruit",
+    "ATS"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "kernel": {
+  "name": {
+   "value": "KERNEL",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "KERNEL",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "kernel.sh",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "\"website\":\"https://www.kernel.sh\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2025",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "22",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "\"team_size\":22",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Developer Tools",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Developer Tools",
+   "accept": [
+    "develop",
+    "infra",
+    "browser",
+    "AI",
+    "cloud"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series B",
+   "source_url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m",
+   "literal_on_page": "$60 million in Series B funding",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$60 million",
+   "source_url": "https://www.semafor.com/article/11/30/2026/ai-browser-startup-kernel-raises-60m",
+   "literal_on_page": "$60 million",
+   "accept": [
+    "60",
+    "82"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "latest round; $22 million seed + Series A came before; no total is stated"
+  },
+  "founder_names": {
+   "value": "Catherine Jue, Rafael Garcia",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Catherine Jue",
+   "accept": [
+    "Catherine Jue",
+    "Rafael Garcia"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Catherine Jue",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Catherine Jue",
+   "accept": [
+    "Catherine Jue",
+    "Rafael Garcia"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/trykernel",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "https://www.linkedin.com/company/trykernel",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "rejected_collision",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/kernel",
+   "literal_on_page": "which company is this?",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "same slug, different business"
+  },
+  "description_term": {
+   "value": "infra for AI agents",
+   "source_url": "https://www.ycombinator.com/companies/kernel",
+   "literal_on_page": "infra for AI agents",
+   "accept": [
+    "agent",
+    "browser"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "autumn": {
+  "name": {
+   "value": "Autumn",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Autumn",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "autumn.ai",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "\"website\":\"https://autumn.ai\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2026",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Winter 2026",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "4",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "\"team_size\":4",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "people-intelligence",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "people-intelligence",
+   "accept": [
+    "people",
+    "intelligence",
+    "data",
+    "infra",
+    "AI"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round or total was found on a company page, press article or SEC filing"
+  },
+  "founder_names": {
+   "value": "Vishnu Sampathkumar, Shiv Kampani",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Vishnu Sampathkumar",
+   "accept": [
+    "Vishnu Sampathkumar",
+    "Shiv Kampani"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Vishnu Sampathkumar",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Vishnu Sampathkumar",
+   "accept": [
+    "Vishnu Sampathkumar",
+    "Shiv Kampani"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/autumn-ai-inc/",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "https://www.linkedin.com/company/autumn-ai-inc/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "rejected_collision",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/autumn",
+   "literal_on_page": "dentists",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "same slug, different business"
+  },
+  "description_term": {
+   "value": "people-intelligence",
+   "source_url": "https://www.ycombinator.com/companies/autumn-ai",
+   "literal_on_page": "people-intelligence",
+   "accept": [
+    "people",
+    "research"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "brickanta": {
+  "name": {
+   "value": "Brickanta",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Brickanta",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "brickanta.com",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "\"website\":\"https://www.brickanta.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Fall 2025",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Fall 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Stockholm",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Stockholm",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Sweden",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "\"country\":\"SE\"",
+   "accept": [
+    "SE\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "20",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "\"team_size\":20",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Construction",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Construction",
+   "accept": [
+    "construct",
+    "build"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://www.brickanta.com/blog-posts/brickanta-seed-announcement",
+   "literal_on_page": "$8M Seed",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$8M",
+   "source_url": "https://www.brickanta.com/blog-posts/brickanta-seed-announcement",
+   "literal_on_page": "$8M",
+   "accept": [
+    "8",
+    "75 million SEK"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Lucas Otterling, Linus Bein Fahlander",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Lucas Otterling",
+   "accept": [
+    "Lucas Otterling",
+    "Linus Bein Fahlander"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Lucas Otterling",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Lucas Otterling",
+   "accept": [
+    "Lucas Otterling",
+    "Linus Bein Fahlander"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/brickanta/",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "https://www.linkedin.com/company/brickanta/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no public board was found on the providers this system reads"
+  },
+  "description_term": {
+   "value": "Agentic AI",
+   "source_url": "https://www.ycombinator.com/companies/brickanta",
+   "literal_on_page": "Agentic AI",
+   "accept": [
+    "construct",
+    "build",
+    "agentic"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "nox-metals": {
+  "name": {
+   "value": "Nox Metals",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Nox Metals",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "noxmetals.com",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "\"website\":\"https://noxmetals.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "startup",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2025",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Summer 2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2025",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "\"year_founded\":2025",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Detroit",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Detroit",
+   "accept": [
+    "Detroit",
+    "Ferndale",
+    "Livonia"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "85",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "\"team_size\":85",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Manufacturing",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Manufacturing",
+   "accept": [
+    "manufactur",
+    "metal",
+    "industr",
+    "steel"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series A",
+   "source_url": "https://noxmetals.com/blog/nox-metals-series-a",
+   "literal_on_page": "$64 million Series A",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$64 million",
+   "source_url": "https://noxmetals.com/blog/nox-metals-series-a",
+   "literal_on_page": "$64 million",
+   "accept": [
+    "64",
+    "75.5"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "latest round announced by the company; seed was $11.5M"
+  },
+  "founder_names": {
+   "value": "Zane Hengsperger",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Zane Hengsperger",
+   "accept": [
+    "Zane Hengsperger"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Zane Hengsperger",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Zane Hengsperger",
+   "accept": [
+    "Zane Hengsperger"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/nox-metals-inc/",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "https://www.linkedin.com/company/nox-metals-inc/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:nox-metals",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/nox-metals",
+   "literal_on_page": "About Nox Metals",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "Industrial Base",
+   "source_url": "https://www.ycombinator.com/companies/nox-metals",
+   "literal_on_page": "Industrial Base",
+   "accept": [
+    "metal",
+    "industrial"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "supabase": {
+  "name": {
+   "value": "Supabase",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Supabase",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "supabase.com",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "\"website\":\"https://supabase.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "scaleup",
+   "source_url": "https://supabase.com/blog/supabase-series-f",
+   "literal_on_page": "$500M Series F",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2020",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Summer 2020",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2020",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "\"year_founded\":2020",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Singapore",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Singapore",
+   "accept": [
+    "Singapore",
+    "San Francisco"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "Singapore",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "\"country\":\"SG\"",
+   "accept": [
+    "SG\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "120",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "\"team_size\":120",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Developer Tools",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Developer Tools",
+   "accept": [
+    "develop",
+    "database",
+    "open source",
+    "postgres"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series F",
+   "source_url": "https://supabase.com/blog/supabase-series-f",
+   "literal_on_page": "$500M Series F",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$500M",
+   "source_url": "https://supabase.com/blog/supabase-series-f",
+   "literal_on_page": "$500M",
+   "accept": [
+    "500"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "latest round; no total is stated"
+  },
+  "founder_names": {
+   "value": "Paul Copplestone, Ant Wilson",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Paul Copplestone",
+   "accept": [
+    "Paul Copplestone",
+    "Ant Wilson"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Paul Copplestone",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Paul Copplestone",
+   "accept": [
+    "Paul Copplestone",
+    "Ant Wilson"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "Founder",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/supabase/",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "https://www.linkedin.com/company/supabase/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:supabase",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/supabase",
+   "literal_on_page": "Supabase is the Postgres development platform",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "scale to millions",
+   "source_url": "https://www.ycombinator.com/companies/supabase",
+   "literal_on_page": "scale to millions",
+   "accept": [
+    "postgres",
+    "database",
+    "develop",
+    "build"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "posthog": {
+  "name": {
+   "value": "PostHog",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "PostHog",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "posthog.com",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "\"website\":\"https://www.posthog.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "scaleup",
+   "source_url": "https://posthog.com/blog/series-e",
+   "literal_on_page": "Series E – $75M",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Winter 2020",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "Winter 2020",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2020",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "\"year_founded\":2020",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "150",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "\"team_size\":150",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Analytics",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "Analytics",
+   "accept": [
+    "analytic",
+    "develop",
+    "open source"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Series E",
+   "source_url": "https://posthog.com/blog/series-e",
+   "literal_on_page": "Series E – $75M",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$75M",
+   "source_url": "https://posthog.com/blog/series-e",
+   "literal_on_page": "$75M",
+   "accept": [
+    "75"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "latest round; no total is stated"
+  },
+  "founder_names": {
+   "value": "James Hawkins, Tim Glaser",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "James Hawkins",
+   "accept": [
+    "James Hawkins",
+    "Tim Glaser"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "James Hawkins",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "James Hawkins",
+   "accept": [
+    "James Hawkins",
+    "Tim Glaser"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "Founder",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/posthog/",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "https://www.linkedin.com/company/posthog/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:posthog",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/posthog",
+   "literal_on_page": "ABOUT POSTHOG",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "analyze",
+   "source_url": "https://www.ycombinator.com/companies/posthog",
+   "literal_on_page": "analyze",
+   "accept": [
+    "analy",
+    "product",
+    "develop"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "stripe": {
+  "name": {
+   "value": "Stripe",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Stripe",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "stripe.com",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "\"website\":\"http://stripe.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "scaleup",
+   "source_url": "https://en.wikipedia.org/wiki/Stripe,_Inc.",
+   "literal_on_page": "largest privately owned financial technology company",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2009",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Summer 2009",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2009",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "\"year_founded\":2009",
+   "accept": [
+    "2010"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "San Francisco",
+   "accept": [
+    "South San Francisco",
+    "Dublin"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "7000",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "\"team_size\":7000",
+   "accept": [
+    "8,?500"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Fintech",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Fintech",
+   "accept": [
+    "fintech",
+    "financ",
+    "payment"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no page that was opened names the latest round as such"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no page that was opened states a total"
+  },
+  "founder_names": {
+   "value": "Patrick Collison, John Collison",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Patrick Collison",
+   "accept": [
+    "Patrick Collison",
+    "John Collison"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from no other page"
+  },
+  "lead_founder": {
+   "value": "Patrick Collison",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Patrick Collison",
+   "accept": [
+    "Patrick Collison",
+    "John Collison"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder/CEO",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Founder/CEO",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/stripe/",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "https://www.linkedin.com/company/stripe/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "greenhouse:stripe",
+   "source_url": "https://boards-api.greenhouse.io/v1/boards/stripe/jobs?content=true",
+   "literal_on_page": "Stripe is a financial infrastructure platform",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "Economic infrastructure",
+   "source_url": "https://www.ycombinator.com/companies/stripe",
+   "literal_on_page": "Economic infrastructure",
+   "accept": [
+    "payment",
+    "financ",
+    "infrastructure"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "zapier": {
+  "name": {
+   "value": "Zapier",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Zapier",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "zapier.com",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "\"website\":\"http://zapier.com\"",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "established_saas",
+   "source_url": "https://en.wikipedia.org/wiki/Zapier",
+   "literal_on_page": "became profitable in 2014",
+   "accept": [
+    "scaleup"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": "Summer 2012",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Summer 2012",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founded_year": {
+   "value": "2011",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "\"year_founded\":2011",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "San Francisco",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "San Francisco",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "\"country\":\"US\"",
+   "accept": [
+    "US\\b"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "700",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "\"team_size\":700",
+   "accept": [
+    "730",
+    "800"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "Automation",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Automation",
+   "accept": [
+    "automat",
+    "SaaS",
+    "software",
+    "productiv"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": "Seed",
+   "source_url": "https://en.wikipedia.org/wiki/Zapier",
+   "literal_on_page": "$1.2 million seed round",
+   "accept": [
+    "seed"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "total_funding_usd": {
+   "value": "$1.3 million",
+   "source_url": "https://zapier.com/about",
+   "literal_on_page": "raising $1.3 million",
+   "accept": [
+    "1.3",
+    "1.2"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "founder_names": {
+   "value": "Wade Foster",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Wade Foster",
+   "accept": [
+    "Wade Foster",
+    "Bryan Helmig",
+    "Mike Knoop"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "note": "naming some of the founders is enough; naming anyone else is wrong. Extra names come from https://zapier.com/about (names all three cofounders)"
+  },
+  "lead_founder": {
+   "value": "Wade Foster",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Wade Foster",
+   "accept": [
+    "Wade Foster"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Founder",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "Founder",
+   "accept": [
+    "founder",
+    "CEO"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": "https://www.linkedin.com/company/zapier/",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "https://www.linkedin.com/company/zapier/",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "ats_board": {
+   "value": "ashby:zapier",
+   "source_url": "https://api.ashbyhq.com/posting-api/job-board/zapier",
+   "literal_on_page": "AT ZAPIER",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "description_term": {
+   "value": "automate your work",
+   "source_url": "https://www.ycombinator.com/companies/zapier",
+   "literal_on_page": "automate your work",
+   "accept": [
+    "automat"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "37signals": {
+  "name": {
+   "value": "37signals",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "37signals",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "domain": {
+   "value": "37signals.com",
+   "source_url": "https://37signals.com",
+   "literal_on_page": "37signals",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "category": {
+   "value": "established_saas",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "American web software company",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "accelerator_batch": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "not in an accelerator"
+  },
+  "founded_year": {
+   "value": "1999",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "co ‑ founded in 1999",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_location": {
+   "value": "Chicago",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "Chicago",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "hq_country": {
+   "value": "United States",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "United States",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "team_size": {
+   "value": "34",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "34 (2021)",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "industry": {
+   "value": "web software",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "web software",
+   "accept": [
+    "software",
+    "project management"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "funding_stage": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no round is reported; basecamp.com says bootstrapped"
+  },
+  "total_funding_usd": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "no amount is published"
+  },
+  "founder_names": {
+   "value": "Jason Fried",
+   "source_url": "https://en.wikipedia.org/wiki/37signals",
+   "literal_on_page": "Jason Fried",
+   "accept": [
+    "Jason Fried",
+    "Carlos Segura",
+    "Ernest Kim"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder": {
+   "value": "Jason Fried",
+   "source_url": "https://basecamp.com/about",
+   "literal_on_page": "Jason Fried",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "lead_founder_role": {
+   "value": "Co-founder & CEO",
+   "source_url": "https://basecamp.com/about",
+   "literal_on_page": "Co-founder & CEO",
+   "accept": [
+    "CEO",
+    "founder"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  },
+  "linkedin_url": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "not on a page that was opened"
+  },
+  "ats_board": {
+   "value": null,
+   "source_url": null,
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "why_unknown": "jobs are on 37signals.com/jobs"
+  },
+  "description_term": {
+   "value": "project",
+   "source_url": "https://basecamp.com/about",
+   "literal_on_page": "manage projects",
+   "accept": [
+    "project",
+    "software"
+   ],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23"
+  }
+ },
+ "ideo": {
+  "category": {
+   "value": "agency",
+   "source_url": "https://en.wikipedia.org/wiki/IDEO",
+   "literal_on_page": "design and consulting firm",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ },
+ "pentagram": {
+  "category": {
+   "value": "agency",
+   "source_url": "https://en.wikipedia.org/wiki/Pentagram_(design_firm)",
+   "literal_on_page": "Pentagram is a design firm",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ },
+ "thoughtbot": {
+  "category": {
+   "value": "agency",
+   "source_url": "https://thoughtbot.com",
+   "literal_on_page": "a design and development agency",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ },
+ "granada-anthropic-spv": {
+  "category": {
+   "value": "spv_fund",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2136346/000213634626000001/primary_doc.xml",
+   "literal_on_page": "Pooled Investment Fund",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ },
+ "dv-anthropic-spv-1": {
+  "category": {
+   "value": "spv_fund",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2125470/000212547026000001/primary_doc.xml",
+   "literal_on_page": "Pooled Investment Fund",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ },
+ "anthropic-spv": {
+  "category": {
+   "value": "spv_fund",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/2154504/000215450426000001/primary_doc.xml",
+   "literal_on_page": "Pooled Investment Fund",
+   "accept": [],
+   "verified_by": "manual",
+   "checked_by": "AI agent (not a person)",
+   "verified_at": "2026-12-23",
+   "excluded_from": [
+    "field_accuracy",
+    "precision"
+   ],
+   "included_in": [
+    "continue_stop_decision_accuracy"
+   ]
+  }
+ }
+}

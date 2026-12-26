@@ -1,0 +1,5008 @@
+{
+ "run_id": "b1ed0808-0819-4290-82e1-5f35a64a0b7a",
+ "condition": "A",
+ "repeat": 1,
+ "config": {
+  "filler": "F",
+  "judge": "V",
+  "verifier": "V",
+  "scaffold": false,
+  "dual": false
+ },
+ "wall_seconds": 3620,
+ "infra_errors_after_retries": 0,
+ "live_calls": 168,
+ "http_retries": 0,
+ "companies": [
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "HUD is a YC Winter 2025 company (recently founded) building a platform and marketplace for RL environments and AI data, with a product (platform, SDK, DataVendor) and early-stage traction metrics like 4.8M task runs and 13,764 environments built. It is active and hiring, but the YC batch placement and pre-scale profile indicate an early-stage startup rather than an established SaaS company or scaleup. No SPV or agency-style services model is evident.",
+    "signals_used": [
+     "YC Winter 2025 batch",
+     "platform and marketplace for RL environments and AI data",
+     "product with SDK and DataVendor marketplace",
+     "early traction metrics (task runs, environments built)",
+     "active hiring",
+     "founders listed as CEO/Co-CEO/CTO"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "HUD Founded: 2025 Batch: Winter 2025",
+     "url": "https://www.ycombinator.com/companies/hud",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "San Francisco & Singapore Work in person from HQ or our Singapore office.",
+     "url": "https://www.hud.ai/careers",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "USA",
+     "quote": "San Francisco & Singapore Work in person from HQ or our Singapore office.",
+     "url": "https://www.hud.ai/careers",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.8,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "24",
+     "quote": "Team Size: 24",
+     "url": "https://www.ycombinator.com/companies/hud",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "The ecosystem for training data teams",
+     "quote": "The ecosystem for training data teams. A marketplace for proprietary datasets and RL environments, and the tools to build, run, and assess your own.",
+     "url": "https://www.hud.ai",
+     "fetched_at": "2026-12-25T18:51:37Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Jay Ram, Lorenss Martinsons, and Parth Patel",
+     "quote": "HUD was founded by Jay Ram, Lorenss Martinsons, and Parth Patel.",
+     "url": "https://www.hud.ai/about",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page explicitly states 'HUD Founded: 2025' and 'Batch: Winter 2025', which directly supports the claimed founding year of 2025 for HUD."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The careers page states 'San Francisco & Singapore Work in person from HQ or our Singapore office', indicating San Francisco is one of the headquarters locations. This supports the claimed headquarters city of San Francisco, though it also mentions Singapore."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.8,
+     "reasoning": "The careers page states 'San Francisco & Singapore Work in person from HQ or our Singapore office'. San Francisco is in the USA, so this supports the claimed headquarters country of USA, though Singapore is also mentioned as a location."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page explicitly states 'Team Size: 24', which directly supports the claimed headcount of 24."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The homepage explicitly states 'HUD — The ecosystem for training data teams' and 'The ecosystem for training data teams. A marketplace for proprietary datasets and RL environments...', which directly supports the claimed industry description."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states that HUD was founded by Jay Ram, Lorenss Martinsons, and Parth Patel, matching the claimed founder names for this company."
+    }
+   ],
+   "id": "hud",
+   "pages": [
+    {
+     "url": "https://www.hud.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:37Z",
+     "sha": "948a85208e087352ff206ebdb65802ad841650a854fbad2aeaac027671463de1"
+    },
+    {
+     "url": "https://www.hud.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "f5d993f937393524d907238e2fce61e4c8cc7dc7cb15c71f39fdf152c53a5c83"
+    },
+    {
+     "url": "https://www.hud.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "c9c7a1548d905f482d38f8649a7af9b81034f299139dd7b585b4ee77f0426dc0"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/hud",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "97f29ce1c1d22c88ac15f7b5057fb9e27c454246b1d904660c7083f386014506"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Harper is described as an AI-native commercial insurance brokerage building a fully autonomous brokerage, with an early-stage Y Combinator Winter 2025 cohort and a founder whose background includes recent startup experience. It is developing a product (AI-driven insurance workflows) and is in an active startup phase rather than being an established SaaS company or a service agency. The presence of a YC batch and a focus on building autonomous AI operations supports a startup classification.",
+    "signals_used": [
+     "Y Combinator Winter 2025 active startup",
+     "AI-native commercial insurance brokerage",
+     "building fully autonomous brokerage powered by AI",
+     "early-stage founder profile",
+     "product/technology focus"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Harper Founded: 2024 Batch: Winter 2025 Team Size: 25 Status: Active Location: San Francisco Primary Partner: Tom Blomfield",
+     "url": "https://www.ycombinator.com/companies/harper",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Harper Founded: 2024 Batch: Winter 2025 Team Size: 25 Status: Active Location: San Francisco Primary Partner: Tom Blomfield",
+     "url": "https://www.ycombinator.com/companies/harper",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "25",
+     "quote": "Harper Founded: 2024 Batch: Winter 2025 Team Size: 25 Status: Active Location: San Francisco Primary Partner: Tom Blomfield",
+     "url": "https://www.ycombinator.com/companies/harper",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Dakotah Rice, Tushar Nair",
+     "quote": "Dakotah Rice Founder/CEO CEO @ Harper (W25) Building an AI-native commercial insurance brokerage. prev: Goldman, Carlyle, Coatue, Poolit. Brown '12, HBS dropout '21 Tushar Nair Founder/CTO CTO @ Harper (W25) prev: Goldman, Poolit. Building an AI native commercial insurance brokerage.",
+     "url": "https://www.ycombinator.com/companies/harper",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI-native commercial insurance brokerage",
+     "quote": "AI-native commercial insurance brokerage",
+     "url": "https://www.ycombinator.com/companies/harper",
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "loops": 3,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Harper Founded: 2024' on the Y Combinator company page for Harper, so it directly supports the claimed founding year of 2024."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Location: San Francisco' for Harper on the Y Combinator company page, directly supporting the claimed headquarters city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Team Size: 25' for Harper on the Y Combinator company page, directly supporting the claimed headcount of 25."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote includes 'Winter 2025', but this appears to be the Y Combinator batch, not a funding round. The excerpt does not explicitly name a funding stage such as Seed or Series A, so it does not support the claimed value of 'Winter 2025' as a funding stage."
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote describes Harper as an AI-native commercial insurance brokerage and lists many industries it has insured, but it does not state the company's own self-described industry category as it would appear first on its homepage. It is about the industries served, not the category the company uses "
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote and source excerpt explicitly name Dakotah Rice as Founder/CEO and Tushar Nair as Founder/CTO of Harper on the company's Y Combinator page. This directly supports the claimed founder names as written there."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote is a launch post describing Harper's early traction and customers, but it does not explicitly name a funding round such as Seed or Series A. The absence of a named round means the quote does not state the claimed value 'Seed'."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states Harper's self-description as 'AI-native commercial insurance brokerage' and the source excerpt from the Y Combinator company page shows this as the company's tagline/description. It is not stale, about another entity, incomplete, or contradicted elsewhere in the provided "
+    }
+   ],
+   "id": "harper",
+   "pages": [
+    {
+     "url": "https://www.harperinsure.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "eddd23b793a7822bbbf88a436db020bd649c31fb1a1b707a444942ef2a6eee29"
+    },
+    {
+     "url": "https://www.harperinsure.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "eddd23b793a7822bbbf88a436db020bd649c31fb1a1b707a444942ef2a6eee29"
+    },
+    {
+     "url": "https://www.harperinsure.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "bb0cc1f70f913db5e49213b36c2d8f6d30f481e03e87538b18e63abedef61410"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/harper",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:36Z",
+     "sha": "cc7564fde6ae52a9f62ef4a4a24b1fce6b44c0b9bbab335027cb40aacc12e9d0"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Uplane is an AI marketing platform that generates ads and landing pages and manages campaign budgets, positioning itself as a replacement for marketing agencies. It is listed as a Fall 2025 Y Combinator company, indicating an early-stage startup backed by accelerator funding. The company describes a self-improving software product with live market data integration, audience segmentation, and channel deployment, which points to a product-led SaaS offering rather than a service agency. While it targets both enterprises and SMBs, the YC affiliation and early-stage framing make startup the best fit.",
+    "signals_used": [
+     "Y Combinator Fall 2025",
+     "Active SaaS",
+     "AI platform for ads and landing pages",
+     "Campaign management and budget steering",
+     "Replaces marketing agencies with AI",
+     "Founder background in managing ad spend and scaling revenue"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Uplane Founded: 2025 Batch: Fall 2025 Team Size: 26 Status: Active Location: San Francisco Primary Partner: Tom Blomfield Footer Y Combinator Make",
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "26",
+     "quote": "Team Size: 26",
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI Marketing Software for Ads and Landing Pages",
+     "quote": "AI Marketing Software for Ads and Landing Pages You own the brand. Uplane runs your marketing. Uplane is an AI platform to create ads, landing pages, and run campaign management. Book Demo Backed by Combinator Introducing Uplane → Uplane is full-funnel marketing software built for the AI era.",
+     "url": "https://uplane.com",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Julius Körfgen, Marvin Abdel-Massih",
+     "quote": "Founders Julius Körfgen Founder/CEO Managed 7-digit monthly ad spend as a Marketing Director of one of the fastest-growing D2C brands in Europe. Scaled a lead platform from 0 to >$10M monthly revenue in just 12 weeks. Julius Körfgen Founder/CEO Managed 7-digit monthly ad spend as a Marketing Director of one of the fastest-growing D2C brands in Europe. Scaled a lead platform from 0 to >$10M monthly revenue in just 12 weeks. Marvin Abdel-Massih Founder/COO Studied Computer Science, Data Science, and Business at Imperial, TUM and Harvard. Received 4 different academic scholarships. Declined McKinsey offer to become right hand of a unicorn founder.",
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "USA",
+     "quote": "Uplane, Inc. 500 Sansome St, 94111 San Francisco",
+     "url": "https://uplane.com/careers",
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "loops": 3,
+     "confidence": 0.85,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Uplane Founded: 2025' on the Y Combinator company page for Uplane, so it directly supports the claimed founding year of 2025 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Location: San Francisco' for Uplane on the Y Combinator company page, directly supporting the claimed headquarters city of San Francisco."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote explicitly states 'Team Size: 26' for Uplane on the Y Combinator company page, directly supporting the claimed headcount of 26."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote from uplane.com explicitly begins with 'AI Marketing Software for Ads and Landing Pages' and describes Uplane as an AI platform for creating ads, landing pages, and running campaign management, directly supporting the claimed industry description."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly names 'Julius Körfgen' as Founder/CEO and 'Marvin Abdel-Massih' as Founder/COO on the Y Combinator company page for Uplane, directly supporting the claimed founder names."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only gives 'San Francisco, California', which is a city/state location, not a country. It does not explicitly state that the headquarters country is the US, so it does not directly support the claimed value for Uplane."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The quote explicitly identifies 'Uplane, Inc.' with a San Francisco, California address (500 Sansome St, 94111), and San Francisco is in the USA. This directly supports the claimed headquarters country of USA for this company."
+    }
+   ],
+   "id": "uplane",
+   "pages": [
+    {
+     "url": "https://uplane.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "sha": "7bf0a769de9d24317e9b43695ead6646ff79aa0ebfa3c15f4d8c8442f2c259e9"
+    },
+    {
+     "url": "https://uplane.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://uplane.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "sha": "6c548a83e19bc5f5599036bc2192eb2518cc8ce4a48a7fa1d3a063f46a2d8b8d"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/uplane",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:51:53Z",
+     "sha": "b6beb2946e70168c23ad97e2a1888ebe8ce8cb63eeaec36bab058a536f02a52e"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Pocket is a Y Combinator Winter 2026 company building a premium hardware plus software AI voice recorder, indicating an early-stage venture. It is scaling quickly in the US and European markets and aims to become a category leader, but its YC W26 status and product-focused hardware/software model point to startup rather than an established SaaS company or scaleup. No evidence of an SPV or services-only agency model is present.",
+    "signals_used": [
+     "Y Combinator Winter 2026",
+     "premium hardware plus software product",
+     "AI voice recorder",
+     "scaling in US and European markets",
+     "category leader ambition"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Pocket Founded: 2024 Batch: Winter 2026 Team Size: 35 Status: Active Location: San Francisco Primary Partner: Tyler Bosmeny Footer Y Combinator Make something people want. Programs YC Program Startup School Work at a Startup Co-Founder Matching Resources Startup Directory Startup Library Investors Demo Day SAFE Hac",
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Pocket Founded: 2024 Batch: Winter 2026 Team Size: 35 Status: Active Location: San Francisco Primary Partner: Tyler Bosmeny Footer Y Combinator Make something people want. Programs YC Program Startup School Work at a Startup Co-Founder Matching Resources Startup Directory Startup Library Investors Demo Day SAFE Hac",
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "35",
+     "quote": "Pocket Founded: 2024 Batch: Winter 2026 Team Size: 35 Status: Active Location: San Francisco Primary Partner: Tyler Bosmeny Footer Y Combinator Make something people want. Programs YC Program Startup School Work at a Startup Co-Founder Matching Resources Startup Directory Startup Library Investors Demo Day SAFE Hac",
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Akshay Narisetti, Gabriel Dymowski",
+     "quote": "Akshay Narisetti Founder/CEO Co-founder & CEO of Pocket (YC W26). Previously built one of the world’s largest open-source AI note-taking devices and shipped multiple hardware + AI products used by thousands of users.",
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "loops": 2,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI voice recorder",
+     "quote": "any building a premium hardware plus software product in the AI voice recorder space. We are obsessed with quality and speed.",
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "loops": 2,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd",
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page excerpt explicitly states 'Pocket Founded: 2024', which directly supports the claimed founding year for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page excerpt explicitly states 'Location: San Francisco', which directly supports the claimed headquarters city for this company."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote is from heypocket.com and describes a consumer note-taking product called Pocket, not the YC-listed company Pocket. It mentions 'US' only in the context of a checkout currency/region ('Check Out US'), not as a headquarters country. This does not state the headquarters country for the compa"
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page excerpt explicitly states 'Team Size: 35', which directly supports the claimed headcount for this company."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote is from heypocket.com and describes a consumer note-taking product ('Pocket - Take Notes In The Real World'), not the YC-listed company Pocket. It does not state the industry category for the company in question as used on its homepage."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The quote explicitly names Akshay Narisetti as Founder/CEO and Co-founder & CEO of Pocket (YC W26), so it states a founder for this company. However, it only provides one founder name, while the claimed value lists two (Akshay Narisetti, Gabriel Dymowski); the excerpt does not mention Gabriel Dymows"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote states that Pocket is building a premium hardware plus software product in the AI voice recorder space, which directly supports the claimed industry description of AI voice recorder."
+    }
+   ],
+   "id": "pocket",
+   "pages": [
+    {
+     "url": "https://heypocket.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "sha": "d0740522d414b79918e9cad428b9cab4478a6324d73f836f54e6c10e7d706209"
+    },
+    {
+     "url": "https://heypocket.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://heypocket.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/pocket",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:11Z",
+     "sha": "9f4a68fed569287d2e711b8f371a26f4e1a1e13f70117402dd1c953f020d8b00"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Mercura is an AI platform for quote and order processing for technical distributors and manufacturers, with a clear product offering (quotes & tenders, order processing, material takeoff, parser) and integrations. It is listed as a Y Combinator Winter 2025 company, indicating an early-stage startup rather than an established SaaS business or agency. The presence of 80+ customers and case studies shows traction, but the YC accelerator status and product-focused, recently launched positioning point to startup.",
+    "signals": [
+     "Y Combinator Winter 2025",
+     "AI platform for quote and order processing",
+     "product features: quotes & tenders, order processing, material takeoff, parser",
+     "80+ distributors and manufacturers in 20+ countries",
+     "founder background and early-stage company profile"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Mercura Founded: 2024 Batch: Winter 2025 Team Size: 25 Status: Active Location: Germany Primary Partner: Gustaf Alstromer",
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "25",
+     "quote": "Mercura Founded: 2024 Batch: Winter 2025 Team Size: 25 Status: Active Location: Germany Primary Partner: Gustaf Alstromer",
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI Quote and Order Automation for Distributors",
+     "quote": "Mercura: AI Quote and Order Automation for Distributors Products Solutions Success stories Careers EN English Deutsch Book a demo Industries Built for the way your trade sells. Every trade has its own catalogues, units and quoting habits. Mercura knows yours — whether you distribute or manufacture.",
+     "url": "https://www.mercura.ai",
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Lukas Bock Co-founder & CEO; Sean Sdahl Co-founder & CTO",
+     "quote": "Lukas Bock Co-founder & CEO People behind Mercura Meet our founders. Co-founder & CEO Lukas Bock Lukas leads Mercura as co-founder and CEO. Previously an AI engineer at Google X and a data scientist at Allianz, he brings deep expertise in data and AI. His family’s 115-year history in roofing, sheet metal, plumbing, heating and electrical trades shapes Mercura’s focus on the needs of technical suppliers. LinkedIn → Co-founder & CTO Sean Sdahl Sean leads technical development as co-founder and CTO. A silver medalist for Germany at the International Physics Olympiad, he began researching with the Max Planck Institute at 16 and",
+     "url": "https://www.mercura.ai/about",
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "hq_location",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Mercura Founded: 2024' on the company's Y Combinator page, so it directly supports the claimed founding year for Mercura."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote mentions 'Munich' only in job posting titles and says 'Location: Germany', not a specific city. It does not state that Munich is the headquarters city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Team Size: 25' for Mercura on the Y Combinator page, directly supporting the claimed headcount."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote from Mercura's homepage explicitly describes the company as 'AI Quote and Order Automation for Distributors', matching the claimed industry description."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.75,
+     "reasoning": "The quote mentions Y Combinator and 'seed funding' only in a general description of Y Combinator, not as a named funding round for Mercura. It does not explicitly state that Mercura's latest round is Seed."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote from Mercura's about page explicitly names Lukas Bock as Co-founder & CEO and Sean Sdahl as Co-founder & CTO, matching the claimed founder names and titles."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_location",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only shows job postings located in Munich and the company's general location as Germany. It does not state that Munich is the company's headquarters; the actual HQ city is not given in the excerpt."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_location",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote mentions a 'Munich office' and a former developer's background, but it does not state that Munich is Mercura's headquarters. An office location is not necessarily the headquarters, and the excerpt does not explicitly identify the company's HQ city."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    }
+   ],
+   "id": "mercura",
+   "pages": [
+    {
+     "url": "https://www.mercura.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "sha": "58ee2012486453c27f7cf66e6466dc4141e546c3aaedd8380a2c10dc58a03964"
+    },
+    {
+     "url": "https://www.mercura.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "sha": "a3f0573d57e82f10d19a11fea3474d525d9d7f99d5a147f259f42b315613ba26"
+    },
+    {
+     "url": "https://www.mercura.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "sha": "e2e2612a72eb88c222a05ec28c02b6884690a1cb4e82483e29db907471b3358f"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/mercura",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:27Z",
+     "sha": "8ab01bbb1b8f8a98f46fa964750487164a857a8d0e9f5865d7abad17f5c59372"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Beyond Reach Labs is an early-stage hardware company developing deployable solar arrays for space, with a Y Combinator Winter 2026 batch affiliation and active job openings. It has a named product (Flarewing) with configurations and a spec sheet, indicating a real product in development, but there is no evidence of significant funding, large-scale customer adoption, or established-market maturity. The company is pre-scaleup and not an established SaaS business, agency, or SPV fund.",
+    "signals_used": [
+     "Y Combinator Winter 2026 batch",
+     "early-stage hardware startup",
+     "product in development (Flarewing configurations)",
+     "active job openings",
+     "no evidence of large funding round or scaleup metrics"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2023",
+     "quote": "Founded: 2023",
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "fetched_at": "2026-12-25T18:52:41Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "New York City",
+     "quote": "Location: New York City, NY",
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "fetched_at": "2026-12-25T18:52:41Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "15",
+     "quote": "Team Size: 15",
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "fetched_at": "2026-12-25T18:52:41Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Mitchell Fogelson Founder/CEO",
+     "quote": "Mitchell Fogelson Founder/CEO Hey, my name is Mitch Fogelson. I earned my PhD at CMU, working with NASA on the design, simulation, and optimization of kilometer-scale deployable space structures. I have published in the top robotics and aerospace conferences and journals, and recieved the Editor Choice Best Paper Award from ASME JMD 2023. Beyond Reach Labs is building space megastructures to be deployed from a single rocket launch, accelerating new space capabilities.",
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "fetched_at": "2026-12-25T18:52:41Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "USA",
+     "quote": "4014 1st Ave, Building 26, Suite 101, Brooklyn, NY",
+     "url": "https://www.beyondreachlabs.com/careers",
+     "fetched_at": "2026-12-25T18:52:42Z",
+     "loops": 3,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "industry",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Founded: 2023' for Beyond Reach Labs, directly supporting the claimed founding year."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page lists 'Location: New York City, NY' for Beyond Reach Labs, which supports the claimed headquarters city of New York City."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote gives a Brooklyn, NY address, which implies the US, but it does not explicitly state the country. The address alone is not a direct statement of the headquarters country."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator page explicitly states 'Team Size: 15' for Beyond Reach Labs, directly supporting the claimed headcount."
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly identifies Mitchell Fogelson as Founder/CEO of Beyond Reach Labs, matching the claimed value. The source excerpt is from the company's Y Combinator page and includes the founder's own introduction naming the company."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote gives a Brooklyn, NY address, which implies the USA, but it does not explicitly state the country. The address alone is not a direct statement of headquarters country, and the excerpt does not confirm that this is the company's headquarters rather than a mailing or office address."
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote describes the company's technology (deployable solar arrays) but does not state the industry category the company uses to describe itself. 'Space technology' is an inference from the technology, not a self-description found in the excerpt."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The address '4014 1st Ave, Building 26, Suite 101, Brooklyn, NY' is in New York, USA, which supports the claimed headquarters country of USA. The excerpt is from the company's own careers page and includes this address in the contact/footer information."
+    }
+   ],
+   "id": "beyond-reach-labs",
+   "pages": [
+    {
+     "url": "https://www.beyondreachlabs.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:42Z",
+     "sha": "75c56a9cb4089614332ae54548e0641a90b9062780ecc4f8f371b6f3d30b0155"
+    },
+    {
+     "url": "https://www.beyondreachlabs.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:42Z",
+     "sha": "1d259ca3ee042255be3601f02f1683c06db741784f6d94d671dbf2774fb5df89"
+    },
+    {
+     "url": "https://www.beyondreachlabs.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:42Z",
+     "sha": "b986786929238043786c214287a919e03e31805bf337a87ff2b8f1550b824598"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/beyond-reach-labs",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:52:41Z",
+     "sha": "e64f5287bb79e90d1bda05757eb6bd3a3a71a9cab80176a21d116436598caaec"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Lapel is an early-stage, well-funded company (backed by top-tier investors and listed in Y Combinator's Spring 2025 cohort) building a unified customer data platform, with a small focused team and open early-access roles. It has a clear product vision and is actively hiring for product, design, and brand roles, indicating growth rather than an established SaaS business. The company is not an agency or SPV fund, and its early-stage funding and cohort status point to startup.",
+    "signals_used": [
+     "Y Combinator Spring 2025 cohort",
+     "well funded, backed by top-tier investors",
+     "small, focused team",
+     "early access",
+     "open roles for Product Engineer, Product Designer, Head of Brand & Content",
+     "founders from Midjourney, Snowflake, Atoms, Plaid"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Lapel Founded: 2025 Batch: Spring 2025 Team Size: 14 Status: Active Location: San Francisco Primary Partner: Pete Koomen Footer Y Combinator Make something people want. Pr",
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Lapel Founded: 2025 Batch: Spring 2025 Team Size: 14 Status: Active Location: San Francisco Primary Partner: Pete Koomen Footer Y Combinator Make something people want. Pr",
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "14",
+     "quote": "Lapel Founded: 2025 Batch: Spring 2025 Team Size: 14 Status: Active Location: San Francisco Primary Partner: Pete Koomen Footer Y Combinator Make something people want. Pr",
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Infrastructure to power every customer interaction on the internet.",
+     "quote": "Infrastructure to power every customer interaction on the internet. Careers Follow Lapel on 𝕏 LinkedIn Privacy Policy © 2026 Lapel, Inc. Infrastructu",
+     "url": "https://lapel.com",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Nikolas Huebecker, Coleman Oates",
+     "quote": "Active Founders Nikolas Huebecker Founder Building software that sets a new standard for service on the internet. Previously founded Onward (S23) and led the product team at Midjourney. Nikolas Huebecker Founder Building software that sets a new standard for service on the internet. Previously founded Onward (S23) and led the product team at Midjourney. Coleman Oates Founder Building software that sets a new standard for service on the internet. Previously founded Onward (S23) and scaled hospitality at Chick-fil-A. Coleman Oates Founder Building software that sets a new standard for service on the internet. Previously founded Onward (S23) and scaled hospitality",
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "USA",
+     "quote": "San Francisco",
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "loops": 3,
+     "confidence": 0.7,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd",
+    "funding_stage"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Lapel Founded: 2025', which directly supports the claimed founding year for Lapel. The quote is current and specific to this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly lists 'Location: San Francisco' for Lapel, directly supporting the claimed headquarters city."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote from lapel.com describes the platform and team but does not state the country of headquarters. San Francisco is in the USA, but the quote itself does not explicitly say USA, so it is insufficient to support the claimed value."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Team Size: 14' for Lapel, directly supporting the claimed headcount."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The lapel.com homepage excerpt explicitly states 'Infrastructure to power every customer interaction on the internet', which matches the claimed industry description."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.5,
+     "reasoning": "The quote from the Y Combinator page includes 'Spring 2025', but this appears to be the batch/program term, not an explicitly named funding round (e.g., Seed, Series A). The item asks for the latest round explicitly named, and the quote does not name a funding stage."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly lists 'Nikolas Huebecker' and 'Coleman Oates' as Active Founders, directly supporting the claimed founder names."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only states 'San Francisco', which is a city, not a country. It does not explicitly state that the headquarters country is the USA, so it does not directly support the claimed value for Lapel."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.7,
+     "reasoning": "The quote explicitly states Lapel's Location as San Francisco. San Francisco is in the USA, so the claimed value USA is supported, though the quote gives the city rather than the country directly."
+    }
+   ],
+   "id": "lapel",
+   "pages": [
+    {
+     "url": "https://lapel.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "sha": "7421cf426b7b6dc7402194488017fb615a3d5b0d90124a511fc21d919e7e93f2"
+    },
+    {
+     "url": "https://lapel.com/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://lapel.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "sha": "c3785f338eb6cb7f5801358aa2b07ad973f7ce03671be073b778724de1750324"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/lapel",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:03Z",
+     "sha": "546465256603be5ed653b1f5a980508b2b23e2d79771bbb80df93d8f93dd1b63"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Artificial Societies is a B2B company building a foundational model/simulation platform for human societies, targeting market research and decision-support use cases. It is a Y Combinator Winter 2025 startup, indicating early-stage status and external funding, and its offering is a product/platform rather than a pure services agency. The presence of a YC batch and a product-led platform with evaluation metrics points to a startup rather than a scaleup or established SaaS business.",
+    "signals_used": [
+     "Y Combinator Winter 2025",
+     "B2B market research AI company",
+     "foundational model / simulation platform",
+     "product-led offering",
+     "early-stage startup signals"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "He co-founded Artificial Societies in Oct 2024.",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T18:53:10Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "London",
+     "quote": "Location: London, United Kingdom",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T18:53:10Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "18",
+     "quote": "Team Size: 18",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T18:53:10Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "James He",
+     "quote": "Co-founder and CEO",
+     "url": "https://societies.ai/about",
+     "fetched_at": "2026-12-25T18:53:11Z",
+     "loops": 3,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "B2B Market Research",
+     "quote": "Foundational model of human societies for consequential decisions",
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "fetched_at": "2026-12-25T18:53:10Z",
+     "loops": 3,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states that James co-founded Artificial Societies in Oct 2024, and the source excerpt also lists 'Founded: 2024' for Artificial Societies. This directly supports the claimed founding year of 2024 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote 'Location: London, United Kingdom' appears in the source excerpt for Artificial Societies, directly stating the company's headquarters location as London."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote 'Team Size: 18' is present in the source excerpt for Artificial Societies, directly stating the most recent headcount as 18."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote 'Technology in service of human understanding' appears in the source excerpt from societies.ai, but the excerpt is about a company offering services such as surveys, focus groups, and consulting (e.g., 'Strategic Comms', 'Crisis & Issues', 'Market Expansion'). It is unclear whether this ph"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only names Patrick Sharpe as co-founder and CPO. It does not state that James is a founder, nor does it provide the full founder names as written on the company's own pages. The excerpt mentions James only in the context of leading a research paper and guiding deployment strategy, so the c"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.65,
+     "reasoning": "The quote describes Artificial Societies as a 'historically inevitable technology,' but it does not state the company's industry category as 'Technology' on its homepage. It is a descriptive statement about the technology, not a self-described industry label. The claimed value 'Technology' is not ex"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote from the company's own about page explicitly identifies James He as 'Co-founder and CEO' and states he is co-founder and CEO of Artificial Societies, so it directly supports the claimed founder name for this company."
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page lists Artificial Societies under 'B2B Market Research' and describes it as an AI company, so the claimed industry category is stated for this company. The homepage tagline alone is not the industry label, but the source excerpt includes the category."
+    }
+   ],
+   "id": "artificial-societies",
+   "pages": [
+    {
+     "url": "https://societies.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:11Z",
+     "sha": "2092abe35515f124f179457891eed5c0d4ce23065807802b661b946d3e978c09"
+    },
+    {
+     "url": "https://societies.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:11Z",
+     "sha": "120b4482701667e9510eea4d17635699d202531ab1fcf939a8e69f6d4c453c9f"
+    },
+    {
+     "url": "https://societies.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:11Z",
+     "sha": "120b4482701667e9510eea4d17635699d202531ab1fcf939a8e69f6d4c453c9f"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/artificial-societies",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:10Z",
+     "sha": "92ac2016359f70861202e463c6d8f2481f3973638755ca16a8b3ec5a453a2062"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "scaleup",
+    "reasoning": "Lucis is a digital health/telehealth startup that has raised a $8.5M seed round and a $20M Series A, indicating growth beyond early-stage. It offers a product (biomarker testing, AI coach, action plans) with 20,000+ members and 300+ partner labs, showing traction and scaling operations. The Series A funding and expanding platform suggest it is past the startup phase and scaling, fitting the scaleup category.",
+    "signals_used": [
+     "Series A funding of $20M",
+     "Seed round of $8.5M",
+     "20,000+ members",
+     "300+ partner labs",
+     "Product: biomarker testing, AI coach, action plans",
+     "Digital health/telehealth company"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Lucis Founded: 2025 Batch: Spring 2025 Team Size: 17 Status: Active Location: Paris, France Primary Partner: Nicolas Dessaigne Footer Y Combinator Make something people want. Programs YC Program Startup School Work at a Startup Co-Founder Matching Resources Startup Directory Startup Library Investors Demo Day SAFE Hacker News Launch YC YC Deals Company YC Blog Contact Press People",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T18:53:38Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Paris, France",
+     "quote": "Platform engineering Paris, France €60K - €140K EUR 0.10% - 0.30% 6+ years Apply Now › Founders associate Paris, France €50K - €80K EUR 3+ years Apply Now › AI engineering Paris, France €70K - €140K EUR 6+ years Apply Now › Brand & content manager Paris, France €50K - €130K EUR 6+ years Apply Now ›",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T18:53:38Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "France",
+     "quote": "all your data is hosted in France",
+     "url": "https://www.lucis.life",
+     "fetched_at": "2026-12-25T18:53:39Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "17",
+     "quote": "Team Size: 17",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T18:53:38Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "We are building the operating system for preventive health.",
+     "quote": "We are building the operating system for preventive health. The next phase is about turning great science, data and AI into a product people trust every day.",
+     "url": "https://www.lucis.life/careers",
+     "fetched_at": "2026-12-25T18:53:39Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Max Berthelot, Baptiste Debever",
+     "quote": "Max Berthelot Founder/CEO Founder & CEO of Lucis - Function Health for Europe. Baptiste Debever Founder/CTO Building the AI health navigator that extends your healthspan.",
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "fetched_at": "2026-12-25T18:53:38Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd",
+    "funding_stage"
+   ],
+   "verifier_log": [
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Lucis Founded: 2025', which is the company's own listing of its founding year. The quote is not stale or about another entity; it directly supports the claimed value of 2025."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page lists 'Location: Paris, France' for Lucis, and the job listings also repeatedly show Paris, France. This directly supports the claimed headquarters city of Paris, France."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Lucis homepage states that all data is hosted in France, and the YC page lists the location as Paris, France. While the quote itself is about data hosting rather than headquarters, it is consistent with France as the country. The YC page's 'Paris, France' is stronger direct evidence for the coun"
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Team Size: 17' for Lucis. This directly supports the claimed headcount of 17."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Lucis careers page explicitly states 'We are building the operating system for preventive health.' This is the company's own description of its industry/mission and directly supports the claimed value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page lists both Max Berthelot as Founder/CEO and Baptiste Debever as Founder/CTO for Lucis. This directly supports the claimed founder names as written there."
+    }
+   ],
+   "id": "lucis",
+   "pages": [
+    {
+     "url": "https://www.lucis.life",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:39Z",
+     "sha": "fc18d10ce926be296ead0c6c5011fd584fe91f31e14d9358b06c47ae94bd854c"
+    },
+    {
+     "url": "https://www.lucis.life/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:39Z",
+     "sha": "510d2489113f1549692450c06303fbaf1390101ce8c7e4866b0b772e3a839839"
+    },
+    {
+     "url": "https://www.lucis.life/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:39Z",
+     "sha": "d48183dff4f1a3d0749057e790c32bde7ee4ca39cc1d66857eba19665948b6fa"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/lucis",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:38Z",
+     "sha": "6eb4f8f156ad48e543255947f0d869be1a659c0183ed69fd874d5ba497a8210c"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Icarus is an early-stage hardware company (Fall 2025 YC batch) building autonomous solar-powered stratospheric drones for defense, having raised a $25M round to build its 'modern-day U-2 spy plane.' It has a clear product vision, active founders with relevant aerospace backgrounds, and recent external funding, which are characteristic of a startup rather than a scaleup or established SaaS business. The company is still in development and growth phase, not an established enterprise or a services agency.",
+    "signals_used": [
+     "YC Fall 2025 batch",
+     "hardware/aerospace/defense startup",
+     "raised $25M funding",
+     "building autonomous stratospheric drones",
+     "active founders with relevant experience"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2023",
+     "quote": "Icarus Founded: 2023 Batch: Fall 2025 Team Size: 70 Status: Active Location: Los Angeles, CA Primary Partner: Garry Tan",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Los Angeles, CA",
+     "quote": "Location: Los Angeles, CA",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "70",
+     "quote": "Team Size: 70",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Hardware Aerospace Defense",
+     "quote": "Hardware Aerospace Defense Los Angeles Company",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$25M",
+     "quote": "Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Henry K.",
+     "quote": "Founder & CEO of Icarus.",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "United States",
+     "quote": "Los Angeles, CA",
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "loops": 3,
+     "confidence": 0.8,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Founded: 2023' for Icarus, matching the claimed value."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator page lists 'Location: Los Angeles, CA' for Icarus, matching the claimed headquarters city."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote 'El Segundo, CA, US' comes from a job posting for a Manufacturing Engineer in El Segundo, not from the company's stated headquarters location. While El Segundo is in the US, this does not establish the company's headquarters country; the company's own location field only says 'Los Angeles,"
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator page explicitly states 'Team Size: 70' for Icarus, matching the claimed value."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page lists 'Hardware Aerospace Defense' as the industry/category for Icarus, matching the claimed value."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.5,
+     "reasoning": "The quote only shows the company's Y Combinator batch and status ('Fall 2025 Active'), not any funding round. The excerpt does not mention a Seed round or any other funding stage."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page's 'Latest News' section includes the headline 'Icarus Raises $25M to Build the “Modern-Day U-2 Spy Plane”', which directly states the total funding amount as $25M."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator page lists 'Henry K.' as a Founder/CEO of Icarus, matching the claimed founder name."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only says 'Location: Los Angeles, CA'. Los Angeles is in the USA, but the excerpt does not explicitly state the headquarters country. It could be stale or incomplete, and the location may refer to a job site or office rather than confirmed headquarters. The value is plausible but not direc"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.8,
+     "reasoning": "The Y Combinator company page explicitly lists Icarus's Location as Los Angeles, CA, which is in the United States. This directly supports the claimed headquarters country of United States."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.5,
+     "reasoning": "The quote mentions a $25M raise and a headline about Icarus, but it does not explicitly name a funding stage such as Seed or Series A. The claimed value 'Series A' is therefore not stated in the provided excerpt."
+    }
+   ],
+   "id": "icarus",
+   "pages": [
+    {
+     "url": "https://www.icarus.one",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "sha": "41b2299fd5fa3a197f9ccc555802030a4ffe4e2dac2033463f3af7e54d45bb59"
+    },
+    {
+     "url": "https://www.icarus.one/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.icarus.one/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/icarus",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:45Z",
+     "sha": "bd3fb26d76c4b552cc2cbb7ceb1766aaab7cc41d27335eb581de570992bcfcec"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Freya is a voice AI company for banking and insurance, offering a product (voice models, APIs, integrations) and is listed as a Y Combinator Summer 2025 startup, indicating an early-stage company. It has a clear product and target market but no evidence of a large funding round or long-established scale, so it fits the startup category rather than scaleup or established SaaS.",
+    "signals_used": [
+     "Y Combinator Summer 2025 startup",
+     "voice AI product with APIs and integrations",
+     "targeted at banking and insurance",
+     "no evidence of large funding round or established scale"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Freya Founded: 2025 Batch: Summer 2025 Team Size: 14 Status: Active Location: Istanbul, Turkey Primary Partner: Jon Xu",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Istanbul, Turkey",
+     "quote": "Location: Istanbul, Turkey",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "14",
+     "quote": "Team Size: 14",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Tunga Bayrak",
+     "quote": "Tunga Bayrak Founder/CEO CEO and Co-founder of Freya.",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Voice AI for Enterprises",
+     "quote": "Voice AI for Enterprises",
+     "url": "https://www.ycombinator.com/companies/freya",
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd",
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Freya Founded: 2025', which directly supports the claimed founding year of 2025 for Freya."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Location: Istanbul, Turkey', which directly supports the claimed headquarters location."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Team Size: 14', which directly supports the claimed headcount of 14."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote describes a problem for BFSI firms in general and does not state that Freya itself categorizes its industry as BFSI. The source excerpt mentions Voice AI for Enterprises and customer service, but does not explicitly label the company's industry as BFSI."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page lists 'Tunga Bayrak' as a founder with the title 'Founder/CEO', which directly supports the claimed founder name."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Freya explicitly states 'Voice AI for Enterprises' as the company's description/industry, matching the claimed value. The quote is not stale or about another entity; it directly supports the claim for this company."
+    }
+   ],
+   "id": "freya",
+   "pages": [
+    {
+     "url": "https://freyavoice.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "sha": "c6948c365f63e8f2a9cbfd8567f6a4c0f1070e53a00c9b6c6c4a07109d8bfbcc"
+    },
+    {
+     "url": "https://freyavoice.ai/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://freyavoice.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "sha": "4eca4b2ff88e2aaf47642c6690703352c4f02d5a5597e76aeb63d2516985e994"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/freya",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:53:57Z",
+     "sha": "9285db51ade3ccdefc206a57a007c24f9ec9f92dc06f2f263641fa7399dae6fc"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Altur is a young AI company (Y Combinator Summer 2025) building a voice/WhatsApp/SMS agent product for debt collection and sales, with a live product and early traction (over $6M collected in Mexico since launch). It is not an established SaaS business with a long operating history, nor an agency or fund, and the evidence points to an early-stage, venture-backed product company rather than a scaled or mature one.",
+    "signals_used": [
+     "Y Combinator Summer 2025 cohort",
+     "AI voice/text agent product for debt collection and sales",
+     "Early traction: over $6M collected in Mexico since launch",
+     "Founders Luis Olave (CEO) and Pedro Fernández (CTO)",
+     "Product website with live demo and agent interactions"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2023",
+     "quote": "Founded: 2023",
+     "url": "https://www.ycombinator.com/companies/altur",
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Mexico City",
+     "quote": "Location: Mexico City, Mexico",
+     "url": "https://www.ycombinator.com/companies/altur",
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "9",
+     "quote": "Team Size: 9",
+     "url": "https://www.ycombinator.com/companies/altur",
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Luis Olave, Pedro Fernández",
+     "quote": "Founders Luis Olave Founder/CEO CEO @ Altur Luis Olave Founder/CEO CEO @ Altur Pedro Fernández Founder/CTO CTO @ Altur Pedro Fernández Founder/CTO CTO @ Altur",
+     "url": "https://www.ycombinator.com/companies/altur",
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "industry",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Altur explicitly states 'Founded: 2023', which directly supports the claimed founding year for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Altur explicitly states 'Location: Mexico City, Mexico', which directly supports the claimed headquarters city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page for Altur explicitly states 'Team Size: 9', which directly supports the claimed headcount. Note that this is a single source and may not reflect the most current headcount."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote says Altur has 'collected over $6M USD' in debt collections using AI agents since launching in Mexico. That is revenue/collections, not total funding raised. It does not state that $6M is the company's total funding, so it cannot support the claimed value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The source excerpt explicitly names Luis Olave as Founder/CEO and Pedro Fernández as Founder/CTO for Altur, matching the claimed founder names."
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only says a role is 'Mexico City preferred' and is remote; it does not state where Altur's headquarters is. A preferred location for a remote role is not evidence of the company's headquarters country, and it could reflect hiring preference rather than corporate location."
+    }
+   ],
+   "id": "altur",
+   "pages": [
+    {
+     "url": "https://altur.io",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "sha": "e773f51bb911cffc73e847c128e4cd957a7ce2e83287fbbc098edd81b0da4325"
+    },
+    {
+     "url": "https://altur.io/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://altur.io/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:15Z",
+     "sha": "91f800556a6d5c3fefadfb5c695c84352b6097e3e0f19200b5d0c621b6b7342a"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/altur",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:14Z",
+     "sha": "db6cf39e43e101e0538c6a4444ad0f4d9de957254a7c03f9f64544c82143b934"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Conntour is a Y Combinator Winter 2025 startup in the computer vision/defense AI space, offering a natural-language video query and alerting product for government and intelligence agencies. It is an early-stage company with a product and a clear use case, but there is no indication of a large scale-up, established SaaS history, or fund/SPV structure. The YC participation and focus on a new AI platform point to a startup rather than an established SaaS business.",
+    "signals_used": [
+     "YC Winter 2025",
+     "computer vision / AI company",
+     "product for government video intelligence",
+     "early-stage startup profile"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Conntour Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Tel Aviv-Yafo, Israel",
+     "quote": "Location: Tel Aviv-Yafo, Israel",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "Israel",
+     "quote": "Location: Tel Aviv-Yafo, Israel",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "20",
+     "quote": "Team Size: 20",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Computer Vision Defense AI Company",
+     "quote": "Active Computer Vision Defense AI Company",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Matan Goldner Founder/CEO",
+     "quote": "I’m the co-founder and CEO of Conntour.",
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Conntour Founded: 2024', which directly supports the claimed founding year for Conntour."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Location: Tel Aviv-Yafo, Israel', which directly supports the claimed headquarters city for Conntour."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Location: Tel Aviv-Yafo, Israel', which directly supports the claimed headquarters country for Conntour."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The YC company page explicitly states 'Team Size: 20', which directly supports the claimed headcount for Conntour."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page describes Conntour as a 'Computer Vision Defense AI Company', which directly supports the claimed industry category."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote 'Batch: Winter 2025' refers to a Y Combinator batch, not a funding round such as Seed or Series A. It does not state a funding stage for Conntour."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page lists 'Matan Goldner Founder/CEO' and the quote 'I’m the co-founder and CEO of Conntour' supports the founder name and role."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only states 'Batch: Winter 2025' from the Y Combinator company page. A YC batch is not a funding round; it does not explicitly name a funding stage such as Seed or Series A. It may indicate participation in a YC program, but the excerpt does not establish the company's latest funding round"
+    }
+   ],
+   "id": "conntour",
+   "pages": [
+    {
+     "url": "https://www.conntour.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "sha": "469f3638c2e00d2c714566412be8265d1788a253f1fe6d1c71dff1e0e18662b6"
+    },
+    {
+     "url": "https://www.conntour.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "sha": "86c00ac1ca3587a6031366d24bf22e285f4ba15b91027ab4e271e749d656ef9d"
+    },
+    {
+     "url": "https://www.conntour.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "sha": "249298167a59b03905cb15d58152c99f0901f8c246b35d63f18915892c94c4f2"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/conntour",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:42Z",
+     "sha": "ec58bb62e412759f7004bd99b465df06254851faa4ff8df7bd5c0e4e888d4e09"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Edexia is an AI teacher assistant for grading essays, described as a Y Combinator Winter 2025 startup with active founders and a product in early commercial use. It offers a software product for schools and teachers, and its YC participation and recent founding indicate an early-stage company rather than an established SaaS business or services agency. The presence of a defined product and startup accelerator context supports the startup classification.",
+    "signals_used": [
+     "Y Combinator Winter 2025 startup",
+     "AI teacher assistant product for grading essays",
+     "founder and company description",
+     "schools and teachers as early customers"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "hq_location",
+     "value": "Brisbane, Australia",
+     "quote": "Active Location: Brisbane, Australia",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T18:54:58Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "4",
+     "quote": "Team Size: 4",
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "fetched_at": "2026-12-25T18:54:58Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Your AI teaching assistant for every classroom.",
+     "quote": "Your AI teaching assistant for every classroom.",
+     "url": "https://www.edexia.com",
+     "fetched_at": "2026-12-25T18:54:59Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "founded_year",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "founder_names",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Active Location: Brisbane, Australia' for Edexia, directly supporting the claimed headquarters city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page states 'Team Size: 4' for Edexia, matching the claimed value."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Edexia homepage prominently displays 'Your AI teaching assistant for every classroom.' as its tagline/description, matching the claimed industry description."
+    },
+    {
+     "attr": "founded_year",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.95,
+     "reasoning": "The quote only shows the company name 'Edexia Pty Ltd' in the site navigation/footer. It does not name any founders, so it cannot support the claimed founder value."
+    }
+   ],
+   "id": "edexia",
+   "pages": [
+    {
+     "url": "https://www.edexia.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:59Z",
+     "sha": "043d95554fc47fef68bdc0fcc77d878b4d80c031b641289e6309373f0d9d701e"
+    },
+    {
+     "url": "https://www.edexia.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:59Z",
+     "sha": "be283a2486cc6337c9c88d879547d374a58aeabd8aa0b6ae370a3149c68e91b6"
+    },
+    {
+     "url": "https://www.edexia.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/edexia",
+     "status": 200,
+     "fetched_at": "2026-12-25T18:54:58Z",
+     "sha": "733c4042f569ba01f16e275cca93e5281b3a8019832de4c7dac08deb3a577928"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Mastra is an open-source TypeScript AI framework for building agents and apps, described as the easiest way to build a production AI application. It is listed in Y Combinator's Winter 2025 cohort under Developer Tools, Open Source AI, and is active with a founder who previously co-founded Gatsby.js. The company offers a product with frameworks, tools, workflows, memory, and observability features, indicating an early-stage software startup rather than an established SaaS company, agency, or fund.",
+    "signals": [
+     "Y Combinator Winter 2025 cohort",
+     "Open-source AI framework",
+     "Developer tools",
+     "Product with frameworks and features",
+     "Founder background in Gatsby.js"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Mastra Founded: 2024",
+     "url": "https://www.ycombinator.com/companies/mastra",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/mastra",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "45",
+     "quote": "The team is 45 people.",
+     "url": "https://mastra.ai/careers",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "TypeScript AI Framework for Agents and Apps",
+     "quote": "TypeScript AI Framework for Agents and Apps",
+     "url": "https://mastra.ai",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Sam Bhagwat, Shane Thomas and Abhi Aiyer",
+     "quote": "Sam Bhagwat Founder & CEO Abhi Aiyer Co-founder & CTO Shane Thomas Co-founder & Chief Product Officer",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series A",
+     "quote": "Mastra co-founders Sam Bhagwat, Shane Thomas and Abhi Aiyer on raising a $22m Series A.",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 2,
+     "confidence": 0.8,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$35m",
+     "quote": "$35m",
+     "url": "https://mastra.ai/about",
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "loops": 2,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Mastra Founded: 2024', which directly supports the claimed founding year for Mastra. The excerpt is current and specific to this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page lists 'Location: San Francisco', which supports the claimed headquarters city for Mastra. Note that this is the location listed on the YC profile, which may not be the company's self-described headquarters, but it is consistent with the claim."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Mastra careers page states 'The team is 45 people', which directly supports the claimed headcount of 45. The excerpt is current and specific to this company."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Mastra homepage title and content describe it as a 'TypeScript AI Framework for Agents and Apps', which directly supports the claimed industry description. The excerpt is current and specific to this company."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Mastra about page names Sam Bhagwat, Abhi Aiyer, and Shane Thomas as co-founders with their respective titles, which directly supports the claimed founder names. The excerpt is current and specific to this company."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.8,
+     "reasoning": "The quote explicitly states the co-founders are on 'raising a $22m Series A,' which names a Series A round for Mastra. However, the same source also says the company has raised $35m total, so the latest round may be later than Series A; the quote alone supports Series A as a named round but not nece"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The source excerpt explicitly states 'We've raised $35m' for Mastra, directly supporting the claimed total funding of $35m."
+    }
+   ],
+   "id": "mastra",
+   "pages": [
+    {
+     "url": "https://mastra.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "sha": "47de50d43fe4eaa815c8adccdebe5114abb6203a82b16382cb1d6c0d5e42afa7"
+    },
+    {
+     "url": "https://mastra.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "sha": "db85c91826629b96a409c7d31a938bdd9f8d184190afcb2a68060770f9e5b55e"
+    },
+    {
+     "url": "https://mastra.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "sha": "db670f90c5962d29eac703e2fc05290c9fb81011fbb90b619061c76820335890"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/mastra",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:05Z",
+     "sha": "70a407d6ef7640959243372ac9bc03ee665e32d011306ac37ea4ecfcb9b56a2e"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Wafer is an early-stage AI inference company (YC Summer 2025) that has raised a $40M Series A and is building a serverless inference API with a differentiated, continuously optimized serving stack. It has a clear product and funding but is not yet an established SaaS business or a scaleup with large-scale operations, and it is not an agency or SPV fund.",
+    "signals_used": [
+     "YC Summer 2025 startup",
+     "$40M Series A funding",
+     "serverless inference API product",
+     "early-stage AI company"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Founded : 2025; Y Combinator, Summer 2025 batch",
+     "url": "https://www.wafer.ai/about",
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/wafer",
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "21",
+     "quote": "Team Size: 21",
+     "url": "https://www.ycombinator.com/companies/wafer",
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series A",
+     "quote": "Series A : $40 million co-led by Marathon and Chemistry, announced September 1, 2026.",
+     "url": "https://www.wafer.ai/about",
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$4 million led by Fifty Years, announced April 14, 2026. Series A : $40 million co-led by Marathon and Chemistry, announced September 1, 2026.",
+     "quote": "Seed funding : $4 million led by Fifty Years, announced April 14, 2026. Series A : $40 million co-led by Marathon and Chemistry, announced September 1, 2026. Participants included Wi",
+     "url": "https://www.wafer.ai/about",
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "industry",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "founder_names",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote from Wafer's own about page explicitly states 'Founded : 2025; Y Combinator, Summer 2025 batch', which directly supports the claimed founding year of 2025 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page for Wafer lists 'Location: San Francisco', which matches the claimed headquarters city of San Francisco."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator company page for Wafer states 'Team Size: 21', which directly supports the claimed headcount of 21."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "Wafer's about page explicitly names the latest round as 'Series A : $40 million co-led by Marathon and Chemistry, announced September 1, 2026', which supports the claimed funding stage of Series A."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote 'Wafer raises $40M in Series A funding' only states the Series A amount, not the total publicly stated funding. The about page also mentions a $4 million Seed round, so the total would be at least $44 million if both are included; the $40 million figure alone is not the total funding."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states both funding rounds for Wafer: a $4 million seed round led by Fifty Years announced April 14, 2026, and a $40 million Series A co-led by Marathon and Chemistry announced September 1, 2026. The source excerpt is from wafer.ai/about and matches the claimed values. The quote"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    }
+   ],
+   "id": "wafer",
+   "pages": [
+    {
+     "url": "https://www.wafer.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "sha": "0fcbc3cddd75c4d3dc1ac3663c853918893a9a77869101ea7669b796b478117a"
+    },
+    {
+     "url": "https://www.wafer.ai/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "sha": "87711d9a872f5d1f79142ea9ee77e2ee9bcd46ba4ef16fc521b462d4c48c8674"
+    },
+    {
+     "url": "https://www.wafer.ai/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "sha": "8f9f02e080317e08a51c6bce092e1ed5bb239f6d435373112d0201030fa31bb3"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/wafer",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:09Z",
+     "sha": "1727157629b515310b1cb7c83a81ea675f0b540d4327c0fa28be2a9d38fb79d0"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Spott is an AI-native ATS/CRM for recruiting and staffing firms, described as a YC Winter 2025 company with a founder and an active product platform. It is an early-stage software company rather than an established SaaS business, an agency, or an investment vehicle. The YC affiliation and focus on a new AI-native platform support classifying it as a startup.",
+    "signals_used": [
+     "YC Winter 2025",
+     "AI-native ATS/CRM for recruiting firms",
+     "founder and product platform",
+     "early-stage software company"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2024",
+     "quote": "Spott Founded: 2024 Batch: Winter 2025",
+     "url": "https://www.ycombinator.com/companies/spott",
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Leuven, Belgium",
+     "quote": "Leuven, Belgium",
+     "url": "https://spott.io/careers",
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "loops": 1,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "BE",
+     "quote": "Leuven, Belgium",
+     "url": "https://spott.io/careers",
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "50",
+     "quote": "Team Size: 50",
+     "url": "https://www.ycombinator.com/companies/spott",
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "AI-native ATS & CRM for Recruiting firms",
+     "quote": "Spott | AI-native ATS & CRM for Recruiting firms",
+     "url": "https://spott.io",
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd",
+    "founder_names"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page explicitly states 'Spott Founded: 2024', which directly supports the claimed founding year of 2024 for Spott."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The YC company page lists 'Location: Leuven, Belgium', and the careers page excerpt also references 'Leuven, Belgium' as the location, supporting the claimed headquarters city."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The location 'Leuven, Belgium' indicates the country is Belgium (BE), which matches the claimed value."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page explicitly states 'Team Size: 50', directly supporting the claimed headcount of 50."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Spott homepage title and description explicitly state 'AI-native ATS & CRM for Recruiting firms', which matches the claimed industry description."
+    }
+   ],
+   "id": "spott",
+   "pages": [
+    {
+     "url": "https://spott.io",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "sha": "24c844a9b39e935e862259fed436ff3a77425aab5bad7ae5fb7e347bb780ce67"
+    },
+    {
+     "url": "https://spott.io/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:30Z",
+     "sha": "b2267ba8fa69f6d844d79b4439b6b90fbecc8269efc5e2f1d65f864572c26988"
+    },
+    {
+     "url": "https://spott.io/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "sha": "41ffa9d4944729e121fae747ffd055ee74ccf5d39479151aec148e98acd17a61"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/spott",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:29Z",
+     "sha": "3dfaea83a269e0408e45b91bc24643215b4e7e19ac5b2f97a5676af2e6bfd293"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Kernel is described as a developer-tools/infrastructure company for AI agents, backed by Y Combinator (S25) and Accel, with a young product and early-stage funding signals. It offers a product (browser infrastructure, APIs, managed browsers) and has raised outside capital, which fits a startup rather than an established SaaS company or agency. The YC profile and benchmark/marketing content indicate an early-growth company, not a mature scaleup or established SaaS business.",
+    "signals_used": [
+     "YC Summer 2025 batch",
+     "Backed by Accel & Y Combinator (S25)",
+     "Developer tools / infrastructure product",
+     "Early-stage funding and launch-stage positioning"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Founded: 2025",
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "22",
+     "quote": "Team Size: 22",
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "browser infrastructure for web agents and automations platform",
+     "quote": "KERNEL: browser infrastructure for web agents and automations platform",
+     "url": "https://www.kernel.sh",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$60M",
+     "quote": "we’ve raised $60M to give every ai agent a browser",
+     "url": "https://www.kernel.sh",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Catherine Jue Founder/CEO Co-Founder and CEO @ Kernel. Previously co-founder @ Sway Finance (S16) Rafael Garcia Founder/CTO Co-founder and CTO at Kernel. We're making browser infra fast. Previously co-founder and CTO at Clever (S12, exited for $500m).",
+     "quote": "Catherine Jue Founder/CEO Co-Founder and CEO @ Kernel. Previously co-founder @ Sway Finance (S16) Rafael Garcia Founder/CTO Co-founder and CTO at Kernel. We're making browser infra fast. Previously co-founder and CTO at Clever (S12, exited for $500m).",
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Founded: 2025' for KERNEL, matching the claimed value."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Location: San Francisco' for KERNEL, matching the claimed value."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote 'we run browsers in the nearest region to cut latency on every action' does not state the company's headquarters country. It describes browser deployment regions, not HQ location. The claimed value 'US' is not directly supported by this excerpt."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'Team Size: 22' for KERNEL, matching the claimed value."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The kernel.sh homepage explicitly describes KERNEL as 'browser infrastructure for web agents and automations platform', matching the claimed value."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.55,
+     "reasoning": "The quote 'we’ve raised $60M to give every ai agent a browser' states an amount raised but does not explicitly name a funding stage (e.g., Seed, Series A). The claimed value 'raised $60M' is an amount, not a stage, and the excerpt does not identify the round type."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The kernel.sh homepage explicitly states 'we’ve raised $60M to give every ai agent a browser', which supports the claimed total funding amount of $60M as written. Note: this may be the latest round rather than cumulative total, but the quote directly states the amount."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly lists Catherine Jue as Founder/CEO and Rafael Garcia as Founder/CTO, with the stated bios matching the claimed value."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only says 'San Francisco', which is a city, not a country. It does not explicitly state that the headquarters is in the United States. While San Francisco is commonly associated with the U.S., the excerpt does not state the country, so it does not directly support the claimed value for thi"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only states that Kernel Technologies, Inc. is a Delaware corporation. Delaware is a U.S. state, so this is suggestive but not a direct statement that the headquarters country is the United States; incorporation state does not necessarily equal headquarters location."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    }
+   ],
+   "id": "kernel",
+   "pages": [
+    {
+     "url": "https://www.kernel.sh",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "sha": "428660335098f70b3fbb15b8f0fd5eef4a74a0ba93aa97e1ff4697cb94d9e398"
+    },
+    {
+     "url": "https://www.kernel.sh/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "sha": "81a337c8c65dff08e74907609f68dd144bc0b5d8743f3f25408dd6636d220b2a"
+    },
+    {
+     "url": "https://www.kernel.sh/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "sha": "7becadcaf76fa97758e5e330978323ac7d9d88ffb2945c516f748e8b20d093fb"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/kernel",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:31Z",
+     "sha": "233759e45151df422fad4551247489e6cfc6eb3b2ef7d44da289d3e3bafabe42"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Autumn is described as a people-intelligence platform that indexes people and companies, and its YC profile identifies it as billing infrastructure for AI built on open-source infrastructure over Stripe. It is a YC Summer 2025 company with a founder-led product offering, indicating an early-stage startup rather than an established SaaS business, scaleup, agency, or SPV fund. The evidence points to a product company with recent founding and a focused AI/vertical SaaS use case.",
+    "signals_used": [
+     "YC Summer 2025 company",
+     "Billing infrastructure for AI",
+     "Open-source infrastructure over Stripe",
+     "Founder/CEO Ayush Rodrigues",
+     "Product platform for AI startups"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Founded: 2025 Batch: Summer 2025",
+     "url": "https://www.ycombinator.com/companies/autumn",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "London",
+     "quote": "Location: London, United Kingdom",
+     "url": "https://www.ycombinator.com/companies/autumn",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "5",
+     "quote": "Team Size: 5",
+     "url": "https://www.ycombinator.com/companies/autumn",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "United States",
+     "quote": "ia, United States 1 Browsers-as-a-service platform providing cloud browser infrastructure for AI agents 1 $22 million (Seed and Series A), October 2025 1 Accel 1 match 3 match 3 match 3 Research",
+     "url": "https://autumn.ai",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 2,
+     "confidence": 0.7,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Browsers-as-a-service platform providing cloud browser infrastructure for AI agents",
+     "quote": "ia, United States 1 Browsers-as-a-service platform providing cloud browser infrastructure for AI agents 1 $22 million (Seed and Series A), October 2025 1 Accel 1 match 3 match 3 match 3 Research",
+     "url": "https://autumn.ai",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 2,
+     "confidence": 0.8,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series C",
+     "quote": "Closed an $82M Series C in June 2025 led by Accel at a $1.25B valuation (primary and secondary), bringing total funding to about $134M with Sequoia and 01A continuing to invest.",
+     "url": "https://autumn.ai",
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "loops": 3,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd",
+    "founder_names"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Autumn explicitly states 'Founded: 2025', which directly supports the claimed founding year of 2025 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Autumn explicitly states 'Location: London, United Kingdom', which directly supports London as the headquarters location."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page for Autumn explicitly states 'Team Size: 5', which directly supports the claimed headcount of 5."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote from autumn.ai is a generic search/assistant prompt about finding Series A startups building AI developer tools; it does not state that Autumn itself has raised a Series A round. It is not evidence of Autumn's funding stage."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.7,
+     "reasoning": "The quote explicitly includes 'ia, United States' in the company description, which supports the claimed headquarters country of the United States. However, the excerpt is truncated and appears to be scraped metadata, so the evidence is indirect rather than a direct statement about headquarters."
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.8,
+     "reasoning": "The quote states the company is a 'Browsers-as-a-service platform providing cloud browser infrastructure for AI agents,' which matches the claimed industry description exactly."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The source excerpt explicitly states that Autumn closed an $82M Series C in June 2025, so the latest named round is Series C. The quote is current and specific to this company, not stale or about another entity."
+    }
+   ],
+   "id": "autumn",
+   "pages": [
+    {
+     "url": "https://autumn.ai",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "sha": "be7403f61b045899c6339a5aa1ee4fe1898b31b2851d51c4bd8062c126a49ec5"
+    },
+    {
+     "url": "https://autumn.ai/about",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://autumn.ai/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/autumn",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:52Z",
+     "sha": "1245208c12bb9670ee0c942c78bd4683373a7b5e1c9a87f490bc7330ed3bfb9f"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "scaleup",
+    "reasoning": "Brickanta is a construction-focused AI platform with a live product, integrations, customer stories, and a Microsoft Marketplace listing, indicating a commercial SaaS offering rather than a pure services agency. It has raised $8M from investors including Northzone and Mario Götze, which supports a growth-stage profile. The company describes itself as building and implementing AI in construction since 2018 and has a YC Fall 2025 entry, but the presence of meaningful funding, a productized platform, and customer adoption points more to scaleup than early startup. It is not an established SaaS business with a long independent operating history, nor an SPV or fund.",
+    "signals_used": [
+     "productized AI platform",
+     "construction industry focus",
+     "$8M funding round",
+     "Microsoft Marketplace availability",
+     "customer stories and integrations",
+     "YC company listing"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Brickanta Founded: 2025 Batch: Fall 2025 Team Size: 20 Status: Active Location: Stockholm, Sweden Primary Partner: Pete Koomen",
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Stockholm, Sweden",
+     "quote": "Brickanta Founded: 2025 Batch: Fall 2025 Team Size: 20 Status: Active Location: Stockholm, Sweden Primary Partner: Pete Koomen",
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "20",
+     "quote": "Brickanta Founded: 2025 Batch: Fall 2025 Team Size: 20 Status: Active Location: Stockholm, Sweden Primary Partner: Pete Koomen",
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Builders",
+     "quote": "Builders Brickanta – the agentic AI platform for society builders.",
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Seed",
+     "quote": "Brickanta Raises $8M in Seed Round",
+     "url": "https://www.brickanta.com/about",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$8M",
+     "quote": "Backed with $8M from Northzone, Mario Götze and more",
+     "url": "https://www.brickanta.com",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Lucas Otterling, Linus Bein Fahlander",
+     "quote": "Lucas Otterling Founder/CEO GTM-focused co-founder, ex-professional footballer and ex-indie app developer. International digital nomad with experience from living in Sweden, the US, the UK, Germany, South Africa, Italy. Vipassana Meditator :-) Linus Bein Fahlander Founder/CTO Building Brickanta (F25) together with Lucas Otterling.",
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_country"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Brickanta Founded: 2025' on the Y Combinator company page, which is a source naming the company's founding year as 2025. No contradiction appears in the provided excerpt."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Location: Stockholm, Sweden' for Brickanta on the Y Combinator page, matching the claimed headquarters city."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Team Size: 20' for Brickanta on the Y Combinator page, matching the claimed headcount."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote begins with 'Builders' and describes Brickanta as 'the agentic AI platform for society builders,' indicating the company uses 'Builders' as its category/description. This matches the claimed value."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Brickanta Raises $8M in Seed Round' on the company's about page, naming the latest round as Seed."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Backed with $8M from Northzone, Mario Götze and more' on the Brickanta homepage, matching the claimed total funding of $8M."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote names both Lucas Otterling as Founder/CEO and Linus Bein Fahlander as Founder/CTO, matching the claimed founder names."
+    }
+   ],
+   "id": "brickanta",
+   "pages": [
+    {
+     "url": "https://www.brickanta.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "sha": "b6e4921797d2ceef3136b53a66c3faefd42e7b03761e317a6c08381c866732ea"
+    },
+    {
+     "url": "https://www.brickanta.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "sha": "183c51160f1d961ad9585303d7020a8f74a2df0fc7aeba89a95e38fcaa4b2e60"
+    },
+    {
+     "url": "https://www.brickanta.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "sha": "d0738018d3a856a4e1eab05cdc711b1285b97022bfab385e770af16cbf4ca4f3"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/brickanta",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:49:56Z",
+     "sha": "2bf18398509bbd695268cb9788a95b5fdba3e05a36befd54264cf598bcf1dc12"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Nox Metals is a young, venture-backed manufacturing/materials company that describes itself as building a software-driven metal supply platform, with a Series A led by Khosla Ventures and a prior seed round. It has a product (automated cutting and instant quoting via its Factos platform) and external funding, which fits the startup profile rather than an established SaaS business or an agency. The company is still early in scaling and emphasizes rapid growth and reindustrialization, reinforcing the startup classification.",
+    "signals_used": [
+     "venture funding (Series A led by Khosla Ventures, prior seed round)",
+     "product/platform (Factos, instant quoting, automated cutting)",
+     "young/early-stage company positioning",
+     "manufacturing/materials supplier with software automation"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2025",
+     "quote": "Nox Metals Founded: 2025 Batch: Summer 2025",
+     "url": "https://www.ycombinator.com/companies/nox-metals",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Ferndale, MI",
+     "quote": "FERNDALE, MI · 42.46° N ISO 9001:2015 IC-QM-2606295 Quality Policy Get in touch 1350 Jarvis St Ferndale, MI 48220 Cuts an",
+     "url": "https://noxmetals.com",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "US",
+     "quote": "Powering the builders of America, like you Every machine in America starts with a block of metal somebody waited too long for. Built for the three-man shop in Michigan and the aerospace buyer alike. No brokers, no phone tag, no three-week waits. Order aluminum plate in standard sizes or cut to size , inspected and shipped from Detroit.",
+     "url": "https://noxmetals.com",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "85",
+     "quote": "Team Size: 85",
+     "url": "https://www.ycombinator.com/companies/nox-metals",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Aluminum Plate Supplier",
+     "quote": "NOX METALS | Aluminum Plate Supplier | Instant Quotes",
+     "url": "https://noxmetals.com",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "Series A",
+     "quote": "Announcing our $64M Series A led by Khosla Ventures",
+     "url": "https://noxmetals.com",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$64M",
+     "quote": "Announcing our $64M Series A led by Khosla Ventures",
+     "url": "https://noxmetals.com",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Zane Hengsperger",
+     "quote": "Zane Hengsperger Founder/CEO Supplying factories across America with the fastest and lowest-cost metals.",
+     "url": "https://www.ycombinator.com/companies/nox-metals",
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "loops": 2,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page explicitly states 'Nox Metals Founded: 2025 Batch: Summer 2025', which directly supports the claimed founding year of 2025 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The company's own website lists 'FERNDALE, MI' and a contact address at '1350 Jarvis St Ferndale, MI 48220', which supports Ferndale, MI as the headquarters location. Note that the site also mentions shipping from Detroit, but the explicit HQ address is Ferndale."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote states 'Built for the three-man shop in Michigan' and gives a Michigan address (Ferndale, MI), which implies the US. The company is clearly US-based."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The YC company page explicitly states 'Team Size: 85', which directly supports the claimed headcount of 85."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The homepage title 'NOX METALS | Aluminum Plate Supplier | Instant Quotes' directly describes the company's industry as an aluminum plate supplier."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The homepage explicitly announces 'our $64M Series A led by Khosla Ventures', which directly supports the latest named funding stage as Series A."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The homepage explicitly states '$64M Series A', which directly supports the total publicly stated funding of $64M as written."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only shows 'Founders Zane He', which is an incomplete name (likely truncated from 'Zane Hengsperger'). It does not fully state the founder name as written, so it is insufficient to confirm the claimed value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote from the company's Y Combinator page explicitly lists Zane Hengsperger as Founder/CEO of Nox Metals, which directly supports the claimed founder name for this company."
+    }
+   ],
+   "id": "nox-metals",
+   "pages": [
+    {
+     "url": "https://noxmetals.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "sha": "55ece3c0946703d96ef533058cca23630ad669d7e10958fecc4a7fa66a594eb1"
+    },
+    {
+     "url": "https://noxmetals.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "sha": "19cbe2213e0fe64f4b32e8ab62cac402e0057e87d25ca20bf108fc35e6d01bd4"
+    },
+    {
+     "url": "https://noxmetals.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "sha": "e4aca4fa92a57848afad8c45adbe0bab8b1770547741400f089f7066204a1ca1"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/nox-metals",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:13Z",
+     "sha": "8365f0d42e9461f09c534528f2d86fe3b68845a350d881161158bc7a0577686a"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "scaleup",
+    "reasoning": "Supabase is a Postgres-based development platform with a full product suite (database, auth, storage, edge functions, realtime, vector, cron, queues) and is used by fast-growing companies. It has raised significant venture funding, including a reported $5B valuation, and is described as scaling to millions of users, indicating a mature, high-growth company rather than an early-stage startup. It is not an agency or SPV fund, and its product-led, platform business model fits scaleup better than established_saas given its recent large funding round and rapid growth.",
+    "signals_used": [
+     "product platform with multiple integrated features",
+     "venture funding and high valuation",
+     "rapid growth and scaling to millions",
+     "developer tools / open-source Postgres platform"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2020",
+     "quote": "Supabase Founded: 2020 Batch: Summer 2020 Team Size: 120 Status: Active Location: Singapore, Singapore Primary Partner: Jared Friedman Fo",
+     "url": "https://www.ycombinator.com/companies/supabase",
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "Singapore, Singapore",
+     "quote": "Location: Singapore, Singapore Primary Partner: Jared Friedman Footer Y Combinator Make something people want. Programs YC Program Startup School Work at a Startup Co-Founder Matching Resources Startup Directory Startup Library Investors Demo Day SAFE Hacker News Launch YC YC Deals Company YC Blog Contact Press People Careers Privacy Policy Notice at Collection Security Terms of Use Twitter Facebook Instagram LinkedIn Youtube © 2026 Y Combinator",
+     "url": "https://www.ycombinator.com/companies/supabase",
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "350+",
+     "quote": "350+ team members in 60+ countries 20+ languages spoken $1B raised 540,000+ community members 40,000+ memes posted (and counting)",
+     "url": "https://supabase.com/careers",
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$1 billion",
+     "quote": "We've raised $1 billion in funding, backed by some of the world's leading investors.",
+     "url": "https://supabase.com/about",
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Open Source",
+     "quote": "Open source from day one Supabase is built in the open because we believe great developer tools should be transparent, inspectable, and owned by the community.",
+     "url": "https://supabase.com",
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "loops": 2,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "founder_names",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [
+    {
+     "attr": "funding_stage",
+     "value": "Series F",
+     "quote": "Latest News Supabase Series F Jun 04, 2026",
+     "url": "https://www.ycombinator.com/companies/supabase",
+     "reasoning": "The quote is not a reliable support for a Series F. The source excerpt lists a 'Latest News Supabase Series F Jun 04, 2026' item, but the same excerpt also lists a Series D at $2 billion in Oct 03, 2025 and a Series C in Sep 25, 2024. The Series F entry is dated Jun 04, 2026, which is later than the Series D, so it could be the latest named round, but the excerpt does not provide the funding amount, investors, or confirmation that the Series F actually occurred. The claim 'Series F' is therefore not established by the quote as stated; the excerpt is incomplete and potentially stale or mislabeled. It is contradicted only if the Series F is not real or if a later round is named elsewhere. Since the excerpt does not clearly state the value for this company in a verifiable way, the safer verdict is insufficient rather than contradicted. However, the presence of a Series D after the Series C and the lack of details for Series F means the quote alone does not support the claimed value.",
+     "loops": 3
+    }
+   ],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page excerpt explicitly states 'Supabase Founded: 2020' and 'Batch: Summer 2020', which directly supports the claimed founding year of 2020 for Supabase."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page excerpt lists 'Location: Singapore, Singapore' for Supabase, which directly supports the claimed headquarters location. Note: this is the location listed on the YC directory, which may not reflect the company's current official headquarters; however, the quote does state the va"
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Supabase careers page excerpt explicitly states '350+ team members in 60+ countries', which directly supports the claimed team size of 350+."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Supabase about page excerpt explicitly states 'We've raised $1 billion in funding', which directly supports the claimed total funding of $1 billion."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states that Supabase is 'Open source from day one' and is built in the open, which directly supports the claimed industry/self-description value of 'Open Source' for Supabase."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.8,
+     "reasoning": "The quote says Supabase has raised '$1 billion in funding' but does not name a funding round (e.g., Seed, Series A, Series B). The claimed value is a dollar amount, not a named round, so the excerpt does not establish the latest explicitly named round. It may also be a cumulative total rather than a"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founder_names",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "contradicted",
+     "confidence": 0.85,
+     "reasoning": "The quote is not a reliable support for a Series F. The source excerpt lists a 'Latest News Supabase Series F Jun 04, 2026' item, but the same excerpt also lists a Series D at $2 billion in Oct 03, 2025 and a Series C in Sep 25, 2024. The Series F entry is dated Jun 04, 2026, which is later than the"
+    }
+   ],
+   "id": "supabase",
+   "pages": [
+    {
+     "url": "https://supabase.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "sha": "67d142f21d066529693a9b4557096c437de10fab9a86daececc38a5dd94553b7"
+    },
+    {
+     "url": "https://supabase.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "sha": "5ca92d8210bda33059fcb33ff8884b210e05787ee84445d438724015064e7629"
+    },
+    {
+     "url": "https://supabase.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "sha": "d755362f80a7e5aa806b805d4e48618432f703ad5dc2b1d2ce2987d2272ac36b"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/supabase",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:17Z",
+     "sha": "bf6a580a65a3edab6537dadf079df62f94e649054483d279200b6d32026a081f"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "scaleup",
+    "reasoning": "PostHog is a product-led SaaS company offering analytics, session replay, feature flags, experiments, a data warehouse, and AI observability, with a large customer base (500,000+ teams) and consistent ~10% monthly revenue growth. It has raised venture funding (YC Winter 2020) and is growing rapidly, indicating a scaleup rather than an early-stage startup. It is not an agency or SPV fund, and its scale and growth trajectory place it beyond the startup stage.",
+    "signals_used": [
+     "product-led SaaS platform",
+     "YC Winter 2020",
+     "500,000+ teams",
+     "~10% monthly revenue growth",
+     "venture funding"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2020",
+     "quote": "PostHog Founded: 2020 Batch: Winter 2020",
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "150",
+     "quote": "Team Size: 150",
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "PostHog [ breaks ] every SaaS rule: Open source products Generous free tiers Inbound-led sales Price cuts instead of increases Protection against viral usage spikes While Salesforce hikes prices 6% annually, PostHog proves there's room for startups that do the exact opposite of what privat",
+     "quote": "PostHog [ breaks ] every SaaS rule: Open source products Generous free tiers Inbound-led sales Price cuts instead of increases Protection against viral usage spikes While Salesforce hikes prices 6% annually, PostHog proves there's room for startups that do the exact opposite of what privat",
+     "url": "https://posthog.com/about",
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "loops": 1,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "James Hawkins Founder cofounder at PostHog",
+     "quote": "James Hawkins Founder cofounder at PostHog",
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "funding_stage",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator company page explicitly states 'PostHog Founded: 2020', which directly supports the claimed founding year of 2020 for PostHog."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page lists 'Location: San Francisco' for PostHog, matching the claimed headquarters city."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.4,
+     "reasoning": "The quote 'PostHog US + EU' appears to describe where PostHog operates or serves customers, not its headquarters country. It does not explicitly state that the company's headquarters is in the US."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The Y Combinator page explicitly states 'Team Size: 150' for PostHog, directly supporting the claimed headcount."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The PostHog about page excerpt includes the phrase 'PostHog [ breaks ] every SaaS rule: Open source products Generous free tiers Inbound-led sales Price cuts instead of increases Protection against viral usage spikes...', which describes PostHog's self-described industry positioning and characterist"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.3,
+     "reasoning": "The quote from the careers page contains no information about a funding round or stage (e.g., Seed, Series A). It discusses interview stages and a co-founder's background, so it does not support the claimed funding stage of Seed."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The Y Combinator page lists 'James Hawkins Founder cofounder at PostHog' as a founder, directly supporting the claimed founder name and role."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote is just a company tagline/description ('Posthog - the all-in-one Product Analytics Suite') and does not state any funding round. The surrounding excerpt mentions a $15M raise (VentureBeat, Jun 10, 2021) and YC application history, but the quoted text itself does not explicitly name a Serie"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only references a $15M raise via VentureBeat and does not explicitly name the funding stage (e.g., Seed or Series A). The source excerpt also includes unrelated YC content and a 2025 news item, so it does not establish that the latest named round was a Series A. The $15M figure could corre"
+    }
+   ],
+   "id": "posthog",
+   "pages": [
+    {
+     "url": "https://posthog.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "sha": "409099711d456beac52a71006c39d3d0622e91ebd9be38b51fd78ef83afa561e"
+    },
+    {
+     "url": "https://posthog.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "sha": "5bf07226c0e5ef8224b9bf12148be07e96784b1a57c3b8b92d0ebfff010896c7"
+    },
+    {
+     "url": "https://posthog.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "sha": "16386f287d08f3d81a6bf65385c47437bdde05f246a275aafdc17354f4bc3305"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/posthog",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:50:31Z",
+     "sha": "c27a7e1b74f8acc08cb24345f3edae6f38362221cde2087e6c7a499be20074f1"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "scaleup",
+    "reasoning": "Stripe is a global financial infrastructure company with a comprehensive product suite (payments, billing, issuing, Connect, Radar, etc.) used by millions of businesses, including 50% of Fortune 100 companies. It has raised significant venture funding (e.g., $6.5B at a $50B valuation in 2023, with reports of a valuation topping $200B in 2026) and processes $1.9T in payments volume, indicating substantial growth and scale. While it has a product and funding, its maturity, global reach, and enterprise adoption place it beyond an early-stage startup, but it is not a traditional established SaaS company from the pre-dot-com era. The YC profile confirms it launched in Summer 2009, but age is not used as a signal here; the scale and funding trajectory support a scaleup classification.",
+    "signals_used": [
+     "product",
+     "funding",
+     "scale",
+     "enterprise adoption",
+     "global reach"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2009",
+     "quote": "Stripe Founded: 2009 Batch: Summer 2009 Team Size: 7000 Status: Active Location: San Francisco Founders Patrick Collison Founder/CEO Patrick Collison Founder/CEO John Collison Founder/President",
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "7000",
+     "quote": "Stripe Founded: 2009 Batch: Summer 2009 Team Size: 7000 Status: Active Location: San Francisco Founders Patrick Collison Founder/CEO Patrick Collison Founder/CEO John Collison Founder/President",
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "loops": 1,
+     "confidence": 0.7,
+     "verdict": "supported"
+    },
+    {
+     "attr": "industry",
+     "value": "Financial Infrastructure to Grow Your Revenue",
+     "quote": "Stripe | Financial Infrastructure to Grow Your Revenue Products Solutions Developers Resources Pricing Sign in See all products Explore our full product catalog Start now Contact sales Back Sign in Contact sales Global GDP running on Stripe: Financial infrastructure to grow your revenue. Accept payments, handle business banking, 1 and implement custom revenue models—from your first transaction to your billionth. Financial infrastructure to grow your revenue. Accept payments, handle business banking, 1 and implement custom revenue models—from your first transaction to your billionth. Get started Sign up with Google Flexible solutions for every business model. Grow your business with a compreh",
+     "url": "https://stripe.com",
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "loops": 1,
+     "confidence": 0.98,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Patrick Collison Founder/CEO Patrick Collison Founder/CEO John Collison Founder/President",
+     "quote": "Founders Patrick Collison Founder/CEO Patrick Collison Founder/CEO John Collison Founder/President",
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_country",
+     "value": "United States",
+     "quote": "United States ( English ) © 2026 Stripe, LLC.",
+     "url": "https://stripe.com/about",
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "loops": 2,
+     "confidence": 0.7,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "hq_location",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "funding_stage",
+    "total_funding_usd"
+   ],
+   "verifier_log": [
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Stripe Founded: 2009' on the Y Combinator company page for Stripe, so it directly supports the claimed founding year of 2009 for this company."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.7,
+     "reasoning": "The quote explicitly states 'Team Size: 7000' on the Y Combinator page for Stripe, so it directly supports the claimed headcount of 7000. However, this is a third-party directory listing and may be stale or not the company's own most recent headcount, so confidence is moderate."
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.98,
+     "reasoning": "The quote is from Stripe's own homepage and explicitly states 'Financial Infrastructure to Grow Your Revenue' as the company's description, matching the claimed value."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly lists the founders as Patrick Collison (Founder/CEO) and John Collison (Founder/President) on the Y Combinator page for Stripe, matching the claimed value."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "supported",
+     "confidence": 0.7,
+     "reasoning": "The quote includes 'United States' in the footer/language selector for stripe.com/about, and the source is Stripe's own about page. This supports the claim that Stripe's headquarters country is the United States, though the footer alone is weak evidence and does not explicitly say 'headquarters'."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    }
+   ],
+   "id": "stripe",
+   "pages": [
+    {
+     "url": "https://stripe.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "sha": "ad33b599274eb1cf45d7c77cdcf5904243f93cb3920c86c305321ea362aafff4"
+    },
+    {
+     "url": "https://stripe.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "sha": "90dd8108aed1528edfdbd0110578f252fa4429dafdb32408635d3a4f256e29ba"
+    },
+    {
+     "url": "https://stripe.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "sha": "9588f60d53b3f86937903cf55b92038757197ff2aade57f37146cb3b75e83912"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/stripe",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:00Z",
+     "sha": "027e5625d1519255ff812abc4b1124a23ef535401c2e998b2d7fcea25582b745"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "established_saas",
+    "reasoning": "Zapier is a mature, product-led SaaS workflow automation platform with a large app integration ecosystem, enterprise sales options, and a long operating history (founded 2011, YC Summer 2012). It offers a concrete product (Zaps, integrations, tables, MCP/AI workflow features) used by many businesses, and its scale and established commercial presence point beyond an early-stage startup. Age alone is not used as a signal; the decisive factors are an established SaaS product, broad customer base, and multiple go-to-market/enterprise offerings.",
+    "signals_used": [
+     "workflow automation SaaS product",
+     "10,000+ app integrations",
+     "enterprise contact sales and plans/pricing",
+     "founded 2011 / YC Summer 2012",
+     "small and mid-sized business focus"
+    ]
+   },
+   "claims": [
+    {
+     "attr": "founded_year",
+     "value": "2011",
+     "quote": "Founded in 2011, Zapier is the #1 workflow automation platform for small and mid-sized businesses.",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.95,
+     "verdict": "supported"
+    },
+    {
+     "attr": "hq_location",
+     "value": "San Francisco",
+     "quote": "Zapier Founded: 2011 Batch: Summer 2012 Team Size: 700 Status: Active Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "team_size",
+     "value": "700",
+     "quote": "Zapier Founded: 2011 Batch: Summer 2012 Team Size: 700 Status: Active Location: San Francisco",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.85,
+     "verdict": "supported"
+    },
+    {
+     "attr": "funding_stage",
+     "value": "seed",
+     "quote": "In the end, we raised our only round of funding, $1.3 million in seed funding from YC and Bessemer Venture Partners",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "total_funding_usd",
+     "value": "$1.3 million",
+     "quote": "In the end, we raised our only round of funding, $1.3 million in seed funding from YC and Bessemer Venture Partners",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    },
+    {
+     "attr": "founder_names",
+     "value": "Bryan, Mike, and I co-founded Zapier",
+     "quote": "Bryan, Mike, and I co-founded Zapier in 2011 while living in Columbia, Missouri.",
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "loops": 1,
+     "confidence": 0.9,
+     "verdict": "supported"
+    }
+   ],
+   "unsure": [
+    {
+     "attr": "industry",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "hq_country",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [
+    {
+     "attr": "hq_country",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "industry",
+     "loop": 1,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.95,
+     "reasoning": "The quote explicitly states 'Founded in 2011, Zapier...' from the Y Combinator company page for Zapier, directly supporting the claimed founding year of 2011 for this company."
+    },
+    {
+     "attr": "hq_location",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote from the Y Combinator page states 'Location: San Francisco' for Zapier, directly supporting the claimed headquarters city of San Francisco. Note: this is from a third-party profile (YC), not necessarily Zapier's own page, but it is a direct statement of location for this company."
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.85,
+     "reasoning": "The quote from the Y Combinator page states 'Team Size: 700' for Zapier, directly supporting the claimed headcount of 700. However, this may be stale as it is from a third-party profile and not necessarily the most recent headcount."
+    },
+    {
+     "attr": "funding_stage",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote states 'we raised our only round of funding, $1.3 million in seed funding from YC and Bessemer Venture Partners', explicitly naming the funding stage as seed. This supports the claimed value of seed for the latest round explicitly named on this source."
+    },
+    {
+     "attr": "total_funding_usd",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote states 'we raised our only round of funding, $1.3 million in seed funding', directly supporting the claimed total funding of $1.3 million as written. Note: the source says this was their 'only round', so this is the total per this source."
+    },
+    {
+     "attr": "founder_names",
+     "loop": 1,
+     "verdict": "supported",
+     "confidence": 0.9,
+     "reasoning": "The quote 'Bryan, Mike, and I co-founded Zapier in 2011 while living in Columbia, Missouri.' names Bryan and Mike as co-founders, with 'I' referring to the speaker (likely Wade Foster, as indicated elsewhere in the excerpt). This supports the claimed founder names as written in the source."
+    },
+    {
+     "attr": "hq_country",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote describes Zapier as a remote, distributed team across 40 countries, but it does not state where the headquarters is located. A distributed team spanning many countries does not establish the headquarters country, so the claim that the HQ is in the United States is not supported by this exc"
+    },
+    {
+     "attr": "industry",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "industry",
+     "loop": 3,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "hq_country",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote only states 'Location: San Francisco'. San Francisco is a city, not a country, so it does not directly establish the headquarters country. While San Francisco is in the USA, the quote itself does not state the country, and it may refer to a location rather than explicitly the headquarters "
+    }
+   ],
+   "id": "zapier",
+   "pages": [
+    {
+     "url": "https://zapier.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "sha": "2d0ffb60f81613a4b1fb1dfdb4a8b603e26287305fbf7ae27f21ca9a573efded"
+    },
+    {
+     "url": "https://zapier.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "sha": "97d19830910c9f19078f23894b187d5207696fb403ba01434b01a5de6aa751e4"
+    },
+    {
+     "url": "https://zapier.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/zapier",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:10Z",
+     "sha": "b1d325ba16a6b7dc9263ad5233f458d639fa4f8c63906ed1fae5f840bedafaa6"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "startup",
+    "reasoning": "Zillabyte is described as a cloud platform for data analysis, with a product offering components and a CLI for building apps. It was part of Y Combinator's Winter 2012 batch and is marked Inactive, indicating an early-stage, venture-backed startup rather than an established SaaS company or agency. The presence of a defined product and accelerator participation supports the startup classification.",
+    "signals_used": [
+     "product",
+     "funding",
+     "accelerator_batch",
+     "early_stage"
+    ]
+   },
+   "claims": [],
+   "unsure": [
+    {
+     "attr": "founded_year",
+     "status": "unsure",
+     "loops": 3
+    },
+    {
+     "attr": "team_size",
+     "status": "unsure",
+     "loops": 3
+    }
+   ],
+   "conflicts": [],
+   "declared_unknown": [
+    "hq_location",
+    "hq_country",
+    "industry",
+    "funding_stage",
+    "total_funding_usd",
+    "founder_names"
+   ],
+   "verifier_log": [
+    {
+     "attr": "founded_year",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote is just a website navigation/footer string ('1999 Books Thoughts Jobs Updates Podcast Supply Dev Policies'). The '1999' appears as a navigation label or date artifact, not as an explicit statement that 37signals was founded in 1999. It does not state the company's founding year, so it cann"
+    },
+    {
+     "attr": "team_size",
+     "loop": 1,
+     "verdict": "insufficient",
+     "confidence": null,
+     "reasoning": ""
+    },
+    {
+     "attr": "founded_year",
+     "loop": 2,
+     "gate": "quote_not_in_excerpt"
+    },
+    {
+     "attr": "team_size",
+     "loop": 2,
+     "verdict": "insufficient",
+     "confidence": 0.95,
+     "reasoning": "The quote says '23 years and running,' which refers to how long the company/product has existed, not its headcount. It does not state a team size of 23, so it cannot support the claimed value of 23 employees."
+    },
+    {
+     "attr": "founded_year",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.6,
+     "reasoning": "The quote says Jason Fried has been running 37signals for 27 years, but it does not state a founding year. It is also potentially stale/ambiguous: 27 years before the quote's date would not necessarily equal 1999, and the excerpt gives no date or explicit founding-year claim. It cannot by itself sup"
+    },
+    {
+     "attr": "team_size",
+     "loop": 3,
+     "verdict": "insufficient",
+     "confidence": 0.7,
+     "reasoning": "The quote only says Basecamp is designed, built, and backed by 37signals, the people behind HEY and Fizzy. It does not state a headcount or any number of employees, so it cannot support a team size of 37. It is not contradicted either, but it is simply irrelevant to the claimed value."
+    }
+   ],
+   "id": "37signals",
+   "pages": [
+    {
+     "url": "https://37signals.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:29Z",
+     "sha": "9c597ea2afe524150e660e60e8f0ee460197d76509528071039bb90e031bde4a"
+    },
+    {
+     "url": "https://37signals.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:30Z",
+     "sha": "351734356a220652ffa5cab9f8bb99ac0504d70a8699705af7ca29b9c9c1ceb4"
+    },
+    {
+     "url": "https://37signals.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/37signals",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:30Z",
+     "sha": "4f500e3779353c021f3a9ef86e597365b91f3874adbbe8add63ec4b7704164a2"
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "agency",
+    "reasoning": "IDEO is a design and innovation consultancy that works with clients on human-centered strategies, products, services, and organizational transformations. Its content emphasizes applied design services, case studies with companies like Sephora, Eli Lilly, H&M, Ford, and Boom Supersonic, and a founder quote about applying a process to make ideas real. This service-led, project-based consulting model fits an agency rather than a product company, scaleup, or fund.",
+    "signals_used": [
+     "consulting/design services",
+     "client case studies",
+     "project-based engagement model",
+     "founder quote about making ideas real",
+     "no product or funding signals"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "ideo",
+   "pages": [
+    {
+     "url": "https://www.ideo.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:33Z",
+     "sha": "118ba1b465dbf105f1a6959b1a6e0abd4eb8ecea570828a478952c1b413f5f15"
+    },
+    {
+     "url": "https://www.ideo.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:33Z",
+     "sha": "3a42c30d779b62587fcd573e018a9015b11cd7d97f1de2f7fcf467afba74bc65"
+    },
+    {
+     "url": "https://www.ideo.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:33Z",
+     "sha": "a925b848409afc8e38f26e9fbac7b94b8bcc46e7225d3abe9a3c83b30470cbc2"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/ideo",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "agency",
+    "reasoning": "Pentagram is described as the world's largest independent design consultancy, and the site content centers on client work across brand identity, campaigns, digital experiences, industrial design, and other disciplines. This indicates a design/brand consultancy serving clients rather than a software product company, startup, scaleup, or fund. The presence of a broad portfolio of commissioned projects and design services strongly points to an agency.",
+    "signals_used": [
+     "independent design consultancy",
+     "client work portfolio",
+     "brand identity and design services",
+     "agency-style service offerings"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "pentagram",
+   "pages": [
+    {
+     "url": "https://www.pentagram.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:36Z",
+     "sha": "9162bf940b807fd6df3f614b9a900fc347aefce27180f7595f5a61d3e212087b"
+    },
+    {
+     "url": "https://www.pentagram.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:35Z",
+     "sha": "87c3d6ea9cbd2c0e5342222fba4e2b24472d7f5dd54e1a7f050bef35b1142c88"
+    },
+    {
+     "url": "https://www.pentagram.com/careers",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:35Z",
+     "sha": "39652edc3c9e18c7dcab4bb179b23d9c4c14b0eadada51017c0d077d3ce4d36a"
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/pentagram",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "agency",
+    "reasoning": "thoughtbot describes itself as a design and development agency that builds web and mobile products for clients, offering services such as Ruby on Rails, Hotwire, AI/ML, mobile, design, and team augmentation. Its content emphasizes client engagements, case studies, and partnership-based delivery rather than a single proprietary SaaS product. While it has resources and a beta product called ReadySetGo, the core business is clearly services-based consulting and development, which fits the agency category.",
+    "signals_used": [
+     "design and development agency",
+     "client services",
+     "case studies",
+     "team augmentation",
+     "consulting delivery"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "thoughtbot",
+   "pages": [
+    {
+     "url": "https://thoughtbot.com",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:43Z",
+     "sha": "239f6e322f88dbd8692083f7eca7f8870f714c09672d7ae20d43930143b9050d"
+    },
+    {
+     "url": "https://thoughtbot.com/about",
+     "status": 200,
+     "fetched_at": "2026-12-25T19:51:43Z",
+     "sha": "af7075feccdd63d993493a44ccaa1d82585d87f6da1599099dbf8ae71d774364"
+    },
+    {
+     "url": "https://thoughtbot.com/careers",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    },
+    {
+     "url": "https://www.ycombinator.com/companies/thoughtbot",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "spv_fund",
+    "reasoning": "Granada Anthropic SPV is described as a Series of Decile SPV, LLC, indicating it is a special purpose vehicle used to hold investments rather than a product or service business. The name and structure point to an investment vehicle, and the absence of a homepage or product description provides no evidence of a startup, scaleup, or agency offering. Therefore, the best fit is spv_fund.",
+    "signals_used": [
+     "SPV structure",
+     "Series of Decile SPV, LLC",
+     "no homepage",
+     "no product or service description"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "granada-anthropic-spv",
+   "pages": [
+    {
+     "url": "https://www.ycombinator.com/companies/granada-anthropic-spv",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "spv_fund",
+    "reasoning": "The entity is named as an SPV (special purpose vehicle) within a fund structure (CGF2021 LLC), which indicates it is a vehicle used for investing rather than a product or service business. The absence of a homepage and the 'None' descriptor further suggest it is not an operating company with a public-facing product. SPVs are typically created to hold investments in a single company or deal, aligning with the spv_fund category.",
+    "signals_used": [
+     "SPV structure",
+     "fund vehicle (CGF2021 LLC)",
+     "no homepage",
+     "None descriptor"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "dv-anthropic-spv-1",
+   "pages": [
+    {
+     "url": "https://www.ycombinator.com/companies/dv-anthropic-spv-1",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  },
+  {
+   "judgment": {
+    "category": "spv_fund",
+    "reasoning": "The entity is named 'ANTHROPIC SPV' and is described as having no homepage, which suggests it is a special purpose vehicle rather than an operating company. The 'SPV' designation indicates a fund-like or investment vehicle structure, typically used to hold stakes or invest on behalf of a larger entity. There is no evidence of a product, service, or customer-facing activity, so it does not fit startup, scaleup, established_saas, or agency. The most plausible category is spv_fund.",
+    "signals_used": [
+     "name contains SPV",
+     "no homepage",
+     "no product or service description",
+     "no funding or revenue details"
+    ]
+   },
+   "claims": [],
+   "unsure": [],
+   "conflicts": [],
+   "declared_unknown": [],
+   "verifier_log": [],
+   "id": "anthropic-spv",
+   "pages": [
+    {
+     "url": "https://www.ycombinator.com/companies/anthropic-spv",
+     "status": 404,
+     "fetched_at": null,
+     "sha": null
+    }
+   ]
+  }
+ ],
+ "score": {
+  "field_accuracy": 0.654639175257732,
+  "precision": 0.9202898550724637,
+  "honesty": 0.5,
+  "counts": {
+   "known": 194,
+   "correct_known": 127,
+   "published": 138,
+   "correct_published": 127,
+   "correct_unknown": 11,
+   "wrong_published": 11
+  },
+  "routing_accuracy": 1.0,
+  "routing": {
+   "hud": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "harper": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "uplane": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "pocket": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "mercura": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "beyond-reach-labs": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "lapel": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "artificial-societies": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "lucis": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "scaleup",
+    "pred_continue": true
+   },
+   "icarus": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "freya": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "altur": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "conntour": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "edexia": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "mastra": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "wafer": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "spott": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "kernel": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "autumn": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "brickanta": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "scaleup",
+    "pred_continue": true
+   },
+   "nox-metals": {
+    "gold": "startup",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "supabase": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": "scaleup",
+    "pred_continue": true
+   },
+   "posthog": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": "scaleup",
+    "pred_continue": true
+   },
+   "stripe": {
+    "gold": "scaleup",
+    "gold_continue": true,
+    "pred": "scaleup",
+    "pred_continue": true
+   },
+   "zapier": {
+    "gold": "established_saas",
+    "gold_continue": true,
+    "pred": "established_saas",
+    "pred_continue": true
+   },
+   "37signals": {
+    "gold": "established_saas",
+    "gold_continue": true,
+    "pred": "startup",
+    "pred_continue": true
+   },
+   "ideo": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": "agency",
+    "pred_continue": false
+   },
+   "pentagram": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": "agency",
+    "pred_continue": false
+   },
+   "thoughtbot": {
+    "gold": "agency",
+    "gold_continue": false,
+    "pred": "agency",
+    "pred_continue": false
+   },
+   "granada-anthropic-spv": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": "spv_fund",
+    "pred_continue": false
+   },
+   "dv-anthropic-spv-1": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": "spv_fund",
+    "pred_continue": false
+   },
+   "anthropic-spv": {
+    "gold": "spv_fund",
+    "gold_continue": false,
+    "pred": "spv_fund",
+    "pred_continue": false
+   }
+  },
+  "errors": {}
+ }
+}
